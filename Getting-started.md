@@ -15,11 +15,19 @@ So you might want to re-add the original file before opening untrusted mission f
 
 ```
 
-If you have played a previous version of DCS liberation, you might want to back up your old save if you still intend to play DCS Liberation previous version, and then remove this file to avoid an error on startup :
+**Other important note before you launch DCS Liberation :**
 
-<Saved Games>/<DCS><.openbeta>/liberation_save
+If you have played a previous version of DCS liberation, remove (and backup if needed) your DCS Liberation save file to avoid an error and crash on startup with the current version :
 
-(Save from previous DCS Liberation versions are not compatible with this newer version)
+* C:/ [...] /Saved Games/DCS.openbeta/liberation_save
+
+or 
+
+* C:/ [...] /Saved Games/DCS/liberation_save
+
+Depending on your installation.
+
+**Save file from previous DCS Liberation versions are not compatible with this newer version**
 
 ## Installation :
 
