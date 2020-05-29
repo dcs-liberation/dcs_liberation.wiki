@@ -1,5 +1,3 @@
-# Getting Started : 
-
 **Important Note before you launch DCS Liberation :**
 
 ```
@@ -17,7 +15,7 @@ So you might want to re-add the original file before opening untrusted mission f
 
 ```
 
-## Launch DCS Liberation :
+## Installation :
 
 1 - Download the latest release from this repository.
 2 - Extract the zip file to a new folder. 
@@ -27,7 +25,7 @@ DCS Liberation should launch !
 
 ![](https://i.imgur.com/hej6vu1.png)
 
-**Start a new campaign :**
+## Start your first campaign 
 
 In the top left corner, click on File/New Game to start the new campaign wizard.
 
