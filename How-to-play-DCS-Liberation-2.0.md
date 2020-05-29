@@ -1,4 +1,4 @@
-# How to play DCS liberation 2.0 : 
+# Getting Started : 
 
 **Important Note before you launch DCS Liberation :**
 
