@@ -1,5 +1,7 @@
 Now that you have started a campaign, let's go through the UI to get an understanding of what is displayed first. 
 
+## The different parts of the UI
+
 ![](https://imgur.com/5uzb0Pv.png)
 
 1 - Toolbar : Here you can start a new campaign, or save the current one
@@ -17,3 +19,7 @@ Now that you have started a campaign, let's go through the UI to get an understa
 4 - Map : is the ... map of the operation and campaign progress
 
 ![](https://imgur.com/iWnb0MA.png)
+
+## The campaing map
+
+[WIP]
