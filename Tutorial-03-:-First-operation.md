@@ -84,11 +84,18 @@ Enjoy a complex semi dynamic combat environment :
 
 Once you exit the mission in DCS World, in DCS Liberation a mission result window will appear, click on Accept results and then OK to proceed to next turn.
 
+![](https://imgur.com/FIzQWiN.png)
 
+Then click on Okay
 
-Depending on your results, the frontline will progress in your favor or not.
-So repeat until the end of the war !
+![](https://imgur.com/R72HqYk.png)
 
-More tutorials will come about how to set up SEAD, STRIKE and CAS mission, but this is already possible in the DCS Liberation mission  planner if you play around with it;
+Depending on your results, the frontline will progress in your favor or not. HEre since we destroyed way more units than the enemy while on the offensive, we made significant progress toward Senaki ! 
+
+![](https://imgur.com/47TGQdH.png)
+
+So repeat until the end of the war ! Have fun playing DCS Liberation !
+
+More tutorials will come about how to set up SEAD, STRIKE and CAS mission, but this is already possible in the DCS Liberation mission planner if you play around with it;
 
 
