@@ -27,7 +27,7 @@ or
 
 Depending on your installation.
 
-**Save file from previous DCS Liberation versions are not compatible with this newer version**
+**Save files from previous DCS Liberation versions are not compatible with this newer version**
 
 ## Installation :
 
