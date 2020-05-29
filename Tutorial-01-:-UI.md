@@ -22,4 +22,51 @@ Now that you have started a campaign, let's go through the UI to get an understa
 
 ## The campaign map
 
-[WIP]
+The first thing to know, is that you can declutter the Map if it is too busy in the display menu : 
+
+![](https://imgur.com/qSY9aPn.png)
+
+Now let's go over what is displayed on the map : 
+
+### Airbases : 
+
+Friendly airbase : 
+
+![](https://imgur.com/pkzdLcm.png)
+
+You can click on friendly airbase to open base menu, and recruit/manage units.
+
+Ennemy airbase : 
+
+![](https://imgur.com/z9Lv4DR.png)
+
+You can click on an ennemy airbase to open intel menu.
+
+### Point of interests : 
+
+There are multiple type of points of interests : 
+
+Friendly SAM sites : 
+
+![](https://imgur.com/VtgH79a.png)
+
+(You can hover the mouse over a point of interests to get details.)
+
+Enemy SAM sites : 
+
+![](https://imgur.com/LxCmJS3.png)
+
+Others items examples : 
+
+A friendly ammo depot : 
+
+![](https://imgur.com/Cgf56uj.png)
+
+Others objects are "buildings". Every enemy owned building is contributing to their unit production, so you should consider striking and destroying them.
+
+Any friendly building will also produce money for your budget every turn. So it might be worth taking the risk of capturing the enemy buildings instead of destroying them.
+
+Enemy buildings are automatically captured when the nearby airbase has been captured._
+
+
+
