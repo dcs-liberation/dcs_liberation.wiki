@@ -20,6 +20,6 @@ Now that you have started a campaign, let's go through the UI to get an understa
 
 ![](https://imgur.com/iWnb0MA.png)
 
-## The campaing map
+## The campaign map
 
 [WIP]
