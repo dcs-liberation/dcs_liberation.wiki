@@ -51,4 +51,6 @@ This will have created a waypoint in your flight plan for each enemy building lo
 
 Then click on take off to start DCS, and let's drop a GBU-38 on each waypoint !
 
+![](https://imgur.com/ip1cqIo.png)
+
 
