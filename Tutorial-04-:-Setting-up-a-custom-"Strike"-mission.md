@@ -43,9 +43,12 @@ In the selection box, type in "JAGUAR", the name of the objective we want to str
 
 Keep the "Include all objects" checkbox checked. Then click on Add 
 
-![](https://imgur.com/noPWGUw)
+![](https://imgur.com/noPWGUw.png)
 
 This will have created a waypoint in your flight plan for each enemy building located at objective "JAGUAR" : 
 
+![](https://imgur.com/0ugaKSd.png)
+
+Then click on take off to start DCS, and drop a GBU-38 on each waypoint !
 
 
