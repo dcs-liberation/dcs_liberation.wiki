@@ -53,4 +53,4 @@ Then click on take off to start DCS, and let's drop a GBU-38 on each waypoint !
 
 ![](https://imgur.com/ip1cqIo.png)
 
-
+![](https://imgur.com/uiDkorc.png)
