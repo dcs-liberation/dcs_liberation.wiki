@@ -2,6 +2,7 @@ In DCS Liberation you are responsible of some decisions regarding the course of 
 
 This is a turn based simulation, for every turn, DCS Liberation will generate a DCS World mission that you will have to fly. 
 
+
 One of your main responsability is the recruitment of new units. Indeed, in the first turn, you will start with no armored units, nor planes. So let's start by recruiting them !
 
 ## Recruitment : 
