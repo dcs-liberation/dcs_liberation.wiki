@@ -1,5 +1,6 @@
 Now that you have started a campaign, let's go through the UI to get an understanding of what is displayed first. 
 
+
 ## The different parts of the UI
 
 ![](https://imgur.com/5uzb0Pv.png)
