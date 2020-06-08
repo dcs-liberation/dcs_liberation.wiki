@@ -1,5 +1,6 @@
 Now this is turn 02, you should be able to see some messages about reinforcement received in the info panel : 
 
+
 ![](https://imgur.com/SwfcEim.png)
 
 Also make sure to save your game regularly. 
