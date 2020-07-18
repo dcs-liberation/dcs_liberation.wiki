@@ -32,8 +32,10 @@ Depending on your installation.
 
 ## Installation :
 
-1 - Download the latest release from this repository.
+1 - Download the latest release from this repository. (Releases are listed here : https://github.com/Khopa/dcs_liberation/releases)
+
 2 - Extract the zip file to a new folder. 
+
 3 - Then launch liberation_main.exe to launch DCS Liberation 2.0.
 
 DCS Liberation should launch !
