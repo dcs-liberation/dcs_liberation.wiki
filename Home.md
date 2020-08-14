@@ -1,1 +1,5 @@
-Welcome to the dcs_liberation wiki !
+Welcome to the DCS Liberation wiki !
+
+**Learning resources : **
+
+
