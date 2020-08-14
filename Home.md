@@ -6,9 +6,5 @@ I recommend you read our [Getting Started](https://github.com/Khopa/dcs_liberati
 
 *Some screenshots might be outdated*
 
-###Videos resources
-
-Some Youtubers have tried DCS Liberation, here is a list of content to watch:
-
 
 
