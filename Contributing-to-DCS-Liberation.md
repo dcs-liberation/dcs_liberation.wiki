@@ -1,4 +1,4 @@
-Hello, and thanks for your interests in contributing for DCS Liberation. 
+Hello, and thanks for your interests in contributing to DCS Liberation. 
 
 There are multiple simple ways to contribute to the project indirectly. 
 * Open an issue on the Github repo when you find one
