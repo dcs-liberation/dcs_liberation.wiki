@@ -45,7 +45,7 @@ You can run DCS Liberation from source with this configuration: (Adapt it to you
 
 You can run create a release with this configuration:
 
-![](https://imgur.com/xuVbJ2G)
+![](https://imgur.com/xuVbJ2G.png)
 
 ## Pull requests
 
