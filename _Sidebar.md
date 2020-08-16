@@ -8,4 +8,15 @@
 
 [3 - First operation](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-03-:-First-operation)
 
-[4 - Setting up a csutom Strike mission](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-04-:-Setting-up-a-custom-%22Strike%22-mission)
+[4 - Setting up a custom Strike mission](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-04-:-Setting-up-a-custom-%22Strike%22-mission)
+
+## Contributions
+
+[Contributing to DCS Liberation][https://github.com/Khopa/dcs_liberation/wiki/Contributing-to-DCS-Liberation]
+
+[Developer's Guide][https://github.com/Khopa/dcs_liberation/wiki/Contributing-to-DCS-Liberation]
+
+## Misc
+
+[Code of Conduct](https://github.com/Khopa/dcs_liberation/wiki/Code-of-Conduct)
+
