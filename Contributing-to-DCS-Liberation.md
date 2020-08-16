@@ -7,7 +7,7 @@ There are multiple simple ways to contribute to the project indirectly.
 * Answer questions on the "help wanted" channel on discord.
 * Raise awareness about the project, by making a video and/or a tutorial
 
-[![Discord](https://img.shields.io/discord/595702951800995872?label=Discord&logo=discord)](https://discord.gg/bKrtrkJ)
+You can join the discord here : [![Discord](https://img.shields.io/discord/595702951800995872?label=Discord&logo=discord)](https://discord.gg/bKrtrkJ)
 
 And last but not least, you could also help developing new features. For this please refer to the developer's guide.
 
