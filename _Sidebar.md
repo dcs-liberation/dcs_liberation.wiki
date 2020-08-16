@@ -14,7 +14,7 @@
 
 [Contributing to DCS Liberation](https://github.com/Khopa/dcs_liberation/wiki/Contributing-to-DCS-Liberation)
 
-[Developer's Guide](https://github.com/Khopa/dcs_liberation/wiki/Contributing-to-DCS-Liberation)
+[Developer's Guide](https://github.com/Khopa/dcs_liberation/wiki/Developer's-Guide)
 
 ## Misc
 
