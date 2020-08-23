@@ -16,25 +16,11 @@ So you might want to re-add the original file before opening untrusted mission f
 
 ```
 
-**Other important note before you launch DCS Liberation :**
-
-If you have played a previous version of DCS liberation, remove (and backup if needed) your DCS Liberation save file to avoid an error and crash on startup with the current version :
-
-* C:/ [...] /Saved Games/DCS.openbeta/liberation_save
-
-or 
-
-* C:/ [...] /Saved Games/DCS/liberation_save
-
-Depending on your installation.
-
-**Save files from previous DCS Liberation versions are not compatible with this newer version**
-
 ## Installation :
 
-1 - Download the latest release from this repository. (Releases are listed here : https://github.com/Khopa/dcs_liberation/releases)
+1 - Download the latest release from this repository (either the zip or exe). (Releases are listed here : https://github.com/Khopa/dcs_liberation/releases)
 
-2 - Extract the zip file to a new folder. 
+2 - Extract the zip file to a new folder where liberation will be installed. (or use the .exe installer, however you'll have a Window security warning if you use the installer)
 
 3 - Then launch liberation_main.exe to launch DCS Liberation 2.0.
 
