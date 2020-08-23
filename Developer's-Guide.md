@@ -39,7 +39,7 @@ In order to install required Python dependencies.
 
 You can run DCS Liberation from source with this configuration: (Adapt it to your env)
 
-![](https://imgur.com/xuVbJ2G.png)
+![](https://imgur.com/oXRAZpz.png)
 
 ## Making a release
 
