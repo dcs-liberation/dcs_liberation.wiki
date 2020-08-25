@@ -18,7 +18,7 @@ So you might want to re-add the original file before opening untrusted mission f
 
 ## Installation :
 
-1 - Download the latest release from this repository (either the zip or exe). (Releases are listed here : https://github.com/Khopa/dcs_liberation/releases)
+1 - Download the latest release from this repository (either the zip or exe). (Releases are listed here : https://github.com/Khopa/dcs_liberation/releases and you can find them in the Asset section)
 
 2 - Extract the zip file to a new folder where liberation will be installed. (or use the .exe installer, however you'll have a Window security warning if you use the installer)
 
