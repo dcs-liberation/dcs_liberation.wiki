@@ -7,13 +7,13 @@ Here is our campaign for instance :
 ![](https://imgur.com/J8nSJfi.png)
 
 As you know, the small red square icons are enemy buildings or air defenses. 
-There are multiple kind of building and air defenses site. 
+There are multiple kinds of buildings and air defenses sites. 
 
 Choosing a building : 
 
-Before you choose a building to destroy, you should know that some of them are more valuable to the ennemy. The more building the ennemy has, the more reinforcement he'll receive.
+Before you choose a building to destroy, you should know that some of them are more valuable to the enemy. The more building the enemy has, the more reinforcement he'll receive.
 
-The building that contribute most to the ennemy War effort are "Oil" and "Factory", while "FARP" and "FOB" contribute less to the ennemy budget.
+The buildings that contribute most to the enemy War effort are "Oil" and "Factory", while "FARP" and "FOB" contribute less to the enemy budget.
 
 So let's target the oil station near Sukhumi : 
 
@@ -29,7 +29,7 @@ Click on Add flight, and add a two-aircraft STRIKE flight. I'll use F/A-18C in t
 
 ![](https://imgur.com/ceYRiQx.png)
 
-So your flight has been created and will appear in the flight list. Add a client slot for you and head for the "Waypoints" tab in the mission planner, with your flight selected.
+So your flight has been created and will appear on the flight list. Add a client slot for you and head for the "Waypoints" tab in the mission planner, with your flight selected.
 
 ![](https://imgur.com/Nd3NQ8R.png)
 
@@ -37,7 +37,7 @@ In waypoints tab, click on add waypoint :
 
 ![](https://imgur.com/jQ2K7Vx.png)
 
-In the selection box, type in "JAGUAR", the name of the objective we want to strike, and then choose the first occurence.
+In the selection box, type in "JAGUAR", the name of the objective we want to strike, and then choose the first occurrence.
 
 ![](https://imgur.com/DwlAyyj.png)
 
@@ -49,7 +49,7 @@ This will have created a waypoint in your flight plan for each enemy building lo
 
 ![](https://imgur.com/0ugaKSd.png)
 
-Then click on take off to start DCS, and let's drop a GBU-38 on each waypoint !
+Then click on take off to start DCS, and let's drop a GBU-38 on each waypoint!
 
 ![](https://imgur.com/ip1cqIo.png)
 
