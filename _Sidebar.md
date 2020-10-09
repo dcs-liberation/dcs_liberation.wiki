@@ -1,4 +1,4 @@
-## Tutorials (outdated screenshoots and UI)
+## Tutorials
 
 [Getting Started](https://github.com/Khopa/dcs_liberation/wiki/Getting-started)
 
