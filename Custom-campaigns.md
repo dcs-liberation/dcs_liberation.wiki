@@ -128,4 +128,4 @@ Below is an example of campaign file :
 * **Step 0 :** Open DCS ME, with the map you are using
 * **Step 1 :** Place the carrier where you want it to be located
 
-* **Step 2:** Keep the mouse cursor on the carrier, and press ```right-alt+y``` multiple time, until DCS changes to X/Y coords scheme. Copy these coordinates in your campaign json file ! (Do not forget the sign, often coordinates can be negative)
+* **Step 2:** Keep the mouse cursor on the carrier, and press ```right-alt+y``` multiple time, until DCS changes to X/Y coords scheme. Copy these coordinates in your campaign json file ! (Do not forget the sign, X/Y coordinates can often be negative)
