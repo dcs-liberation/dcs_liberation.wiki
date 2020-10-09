@@ -16,9 +16,9 @@
 
 ## Modding Liberation
 
-[Custom campaigns](https://github.com/Khopa/dcs_liberation/wiki/Custom-Campaign)
+[Custom campaigns](https://github.com/Khopa/dcs_liberation/wiki/Custom-Campaigns)
 
-[Custom factions](https://github.com/Khopa/dcs_liberation/wiki/Dedicated-Server-Guide)
+[Custom factions](https://github.com/Khopa/dcs_liberation/wiki/Custom-Factions)
 
 ## Contributions
 
