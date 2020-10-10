@@ -8,12 +8,14 @@ Good news, you can mod your custom campaigns setup in liberation !
 
 Custom campaigns/theaters can be created easily with a text editor as a json file.
 
-You can put your own campaigns configuration json files in the folder **./resources/campaigns**, and restart DCS Liberation to load them.
+You can put your own campaigns configuration json files in the folder **./resources/campaigns**
 
 ![](https://imgur.com/3FDs2Ut.png)
 
-If there is no error, your custom campaign will appear in the New game wizard.
-If there is an error, with the file, please check the content of the console output, it might contains hints.
+Then restart DCS Liberation to have them loaded.
+
+If there is no error, your custom campaigns will appear in the New Game Wizard.
+If there is an error, with the file it will not appear, please check the content of the console output, it might contains hints about the error.
 
 # File format
 
