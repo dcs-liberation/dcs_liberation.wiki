@@ -24,6 +24,8 @@ I recommend you read the [Getting Started](https://github.com/Khopa/dcs_liberati
 
 [Custom factions](https://github.com/Khopa/dcs_liberation/wiki/Custom-Factions)
 
+[Lua Plugins](https://github.com/Khopa/dcs_liberation/wiki/Lua-Plugins)
+
 ## Contributions
 
 [Contributing to DCS Liberation](https://github.com/Khopa/dcs_liberation/wiki/Contributing-to-DCS-Liberation)
