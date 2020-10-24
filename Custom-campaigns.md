@@ -1,6 +1,3 @@
-
-# THIS FEATURE IS NOT AVAILABLE YET IN THE LATEST RELEASE, THIS IS A PREVIEW
-
 # Principle
 
 Ever felt frustrated by the limited choice of map settings offered by DCS Liberation ?
