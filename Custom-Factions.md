@@ -145,7 +145,7 @@ Below is an example of a factions file :
 }
 ```
 
-# Annex 1 - Possible SAM/SHORAD generators
+## Annex 1 - Possible SAM/SHORAD generators
 
 * *HawkGenerator*
 * *ZU23Generator*
@@ -175,7 +175,7 @@ Below is an example of a factions file :
 * *SA19Generator*
 * *HQ7Generator*
 
-# Annex 2 - Possible Navy group generators
+## Annex 2 - Possible Navy group generators
 
 * *SchnellbootGroupGenerator*
 * *WW2LSTGroupGenerator*
