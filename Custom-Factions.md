@@ -177,4 +177,15 @@ Below is an example of a factions file :
 
 # Annex 2 - Possible Navy group generators
 
-WIP
+* *SchnellbootGroupGenerator*
+* *WW2LSTGroupGenerator*
+* *UBoatGroupGenerator*
+* *OliverHazardPerryGroupGenerator*
+* *ArleighBurkeGroupGenerator*
+* *RussianNavyGroupGenerator*
+* *ChineseNavyGroupGenerator*
+* *GrishaGroupGenerator*
+* *MolniyaGroupGenerator*
+* *KiloSubGroupGenerator*
+* *TangoSubGroupGenerator*
+* *Type54GroupGenerator*
