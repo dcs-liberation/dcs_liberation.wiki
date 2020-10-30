@@ -13,6 +13,7 @@
 ## Dedicated Servers
 
 [Dedicated server guide](https://github.com/Khopa/dcs_liberation/wiki/Dedicated-Server-Guide)
+[WebUI for Dedicated Servers](https://github.com/Khopa/dcs_liberation/wiki/Using-noVNC-and-Liberation-as-Web-Interface)
 
 ## Modding Liberation
 
