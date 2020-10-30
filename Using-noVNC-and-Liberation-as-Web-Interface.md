@@ -37,5 +37,6 @@ Explanation:
 Change to the tab _Access Control_ and allow loopback connections
 
 ## Setting up noVNC and websockify
+``this_websocket = new WebSocket(uri, ['binary',base64']);``
 
 .. to be continued!
