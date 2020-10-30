@@ -28,12 +28,12 @@ In my particular case (1152x864 main screen / 1680x1050 second screen) that stri
 
 ``5901:1680x1020+1152+30``
 
-Explanation:
-* 5901: listening port for VNC connections
-* 1680: picture width
-* 1020: picture height (minus the windows top-bar)
-* 1152: starting point X (right of my main screen)
-* 30:   starting point Y (below the windows top-bar)
+> Explanation:
+> * 5901: listening port for VNC connections
+> * 1680: picture width
+> * 1020: picture height (minus the windows top-bar)
+> * 1152: starting point X (right of my main screen)
+> * 30:   starting point Y (below the windows top-bar)
 
 Change to the tab _Access Control_ and allow loopback connections
 
