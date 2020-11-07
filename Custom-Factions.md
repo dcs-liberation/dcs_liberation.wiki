@@ -43,7 +43,7 @@ This json file should contain a json object, with the following parameters :
 * **has_jtac** : Whether this faction has access to jtac
 * **jtac_unit** : Type of unit to use as JTAC.
 * **doctrine** : Either "modern" for modern doctrine, "coldwar" for coldwar doctrine, or "ww2" for WW2 doctrine. Doctrine controls the altitude of flights and other flight planner AI parameters.
-* **building_set** : Either "default" for default set, "ww2ally" for WW2 ally buildings, or "ww2germany" for WW2 german building.
+* **building_set** : Either "default" for default set, "ww2ally" for WW2 ally buildings, "ww2germany" for WW2 german building or "ww2free" for a ww2 building set that does not require the WW2 asset pack.
 
 
 **Note :**
