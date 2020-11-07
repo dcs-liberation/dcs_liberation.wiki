@@ -174,6 +174,10 @@ Below is an example of a factions file :
 * *SA15Generator*
 * *SA19Generator*
 * *HQ7Generator*
+* *Flak18Generator*
+* *ColdWarFlakGenerator*
+* *EarlyColdWarFlakGenerator*
+* *FreyaGenerator*
 
 ## Annex 2 - Possible Navy group generators
 
