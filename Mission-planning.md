@@ -12,6 +12,8 @@ Other mission waypoints, takeoff times, and mission start times will be planned 
 
 Flights will have their takeoff delayed long enough that all flights can arrive at their target at the assigned time.
 
+When planning a mission, if you do not care specifically when the package reaches the target but instead want to plan the mission to begin as soon as possible, use the "ASAP" button next to the TOT in the package UI.
+
 ## Rendezvous planning
 
 Some task types will rendezvous with the rest of the package before proceeding to the mission area. This is typically the case for strike/DEAD flights and their escorts. For these task types, additional waypoints will be added to the flight plan:
