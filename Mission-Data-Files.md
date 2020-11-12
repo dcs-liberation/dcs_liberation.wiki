@@ -43,13 +43,13 @@ You should pick flat land, with at least 1500ft of free field around, so there i
 
 When possible, or a strategic location that will cover either a frontline to another airbase.
 
-**Good example of location :**
+**Good location example :**
 
 ![](https://imgur.com/S200ycG.png)
 
 **Good !** There is plenty of free space around !
 
-**Bad example :** 
+**Bad location example :** 
 
 ![](https://imgur.com/iRxyqkE.png)
 
@@ -75,7 +75,7 @@ These are represented by Iranian Silkworm Missiles launcher, on the coast, with 
 
 ![](https://imgur.com/P0mEHJF.png)
 
-**Good example :**
+**Good location example :**
 
 ![](https://imgur.com/retUc2l.png)
 
