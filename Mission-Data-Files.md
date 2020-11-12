@@ -1,5 +1,8 @@
 # What are mission data (mizdata) files ?
 
+## Note : [MIZDATA files are already done for Caucasus and The Channel map.]
+
+
 These are DCS Mission Editor files in which a set of preset location have been defined. Anybody can create these, the only skill needed is the ability to place object in the mission editor.
 
 A mizdata file is associated to a DCS Liberation control point, which is usually an airbase.
