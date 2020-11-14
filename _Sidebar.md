@@ -10,6 +10,10 @@
 
 [4 - Setting up a custom Strike mission](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-04-:-Setting-up-a-custom-%22Strike%22-mission)
 
+## Manual
+
+[Mission Planning](https://github.com/Khopa/dcs_liberation/wiki/Mission-planning)
+
 ## Dedicated Servers
 
 [Dedicated server guide](https://github.com/Khopa/dcs_liberation/wiki/Dedicated-Server-Guide)
