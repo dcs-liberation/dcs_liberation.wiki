@@ -12,7 +12,7 @@ You can put your own factions configuration json files in the folder **./resourc
 Then restart DCS Liberation to have the faction loaded.
 
 If there is no error, your custom faction will appear in the New Game Wizard.
-If there is an error with the file it will not appear, please check the content of the console output, it might contains hints about the error. First please verify is the json syntax is valid.
+If there is an error with the file it will not appear, please check the content of the console output, it might contain hints about the error. First, please verify the json syntax is valid.
 
 # File format
 
