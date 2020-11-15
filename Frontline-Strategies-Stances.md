@@ -24,13 +24,13 @@
     * If friendly base is within 20 KM, regroup there and defend.
 
 ## BREAKTHROUGH
-* Units will attempt a breakthrough, rushing forward very aggresively with big group of armored units, and even less armored units will move aggresively
+* Units will attempt a breakthrough, rushing forward very aggressively with big group of armored units, and even less armored units will move aggressively
 * ### Tanks and IFVs
   * Move forward up to 35 KM
   * If Base is close enough, tanks and IFVs will attack the base.
   * Focuses on advancement over kills
 ## ELIMINATION
-* Units will progress aggresively toward anemy units, attempting to eliminate the ennemy force
+* Units will progress aggresively toward enemy units, attempting to eliminate the enemy force
   * ### Tanks and IFVs
     * Close distance and attack the three nearest enemy groups
     * Attempt to move forward up to 16 KM after killing their targets.
@@ -49,7 +49,7 @@
    * Elimination 20% chance
    * Breakthrough 20% chance
 * If player has more units available than enemy:
-  * Defenisve 60% chance
+  * Defensive 60% chance
   * Ambush 20% chance
   * Aggressive 20% chance
 * If enemy and player have same number of units:
