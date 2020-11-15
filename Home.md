@@ -18,6 +18,8 @@ I recommend you read the [Getting Started](https://github.com/Khopa/dcs_liberati
 
 [Mission Planning](https://github.com/Khopa/dcs_liberation/wiki/Mission-planning)
 
+[Frontline Stances](https://github.com/Khopa/dcs_liberation/wiki/Frontline-Strategies-Stances)
+
 ## Dedicated Servers
 
 [Dedicated server guide](https://github.com/Khopa/dcs_liberation/wiki/Dedicated-Server-Guide)
