@@ -32,6 +32,8 @@ I recommend you read the [Getting Started](https://github.com/Khopa/dcs_liberati
 
 [Lua Plugins](https://github.com/Khopa/dcs_liberation/wiki/Lua-Plugins)
 
+[Custom Loadouts](https://github.com/Khopa/dcs_liberation/wiki/Custom-Loadouts)
+
 ## Contributions
 
 [Contributing to DCS Liberation](https://github.com/Khopa/dcs_liberation/wiki/Contributing-to-DCS-Liberation)
