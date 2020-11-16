@@ -1,0 +1,11 @@
+1. Go to the DCS mission editor, put the plane you want to modify the loadout for in the editor.
+Create loadouts with the following names, for each possible tasks : "CAS", "CAP", "SEAD", "ANTISHIP", "STRIKE"
+   * Note : Even if the plane cannot run the task, please create a default loadout for it anyway.
+
+2. Once done, exit the DCS Mission Editor
+
+3. Go the the folder : "<DCS Saved Game Directory>/MissionEditor/UnitPayloads/" and locate "Su-25T.lua" for instance, if you created loadouts for the Su-25T
+
+4. Copy this file in the "<DCS Liberation Directory>/resources/customized_payloads/ folder "
+
+5. Then restart DCS Liberation, it is necessary to re-generate the mission by clicking on Take Off to get the new default loadout in the generated mission
