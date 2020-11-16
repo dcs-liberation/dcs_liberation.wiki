@@ -15,6 +15,7 @@ Flights will have their takeoff delayed long enough that all flights can arrive 
 * AI flights from the shore will be spawned uncontrolled (the plane will be parked, but no pilot will be in it) until their mission start time. This is to provide targets for airfield strikes and for ambience.
 * AI flights from the boat will be activated late (the plane will not be spawned) until their mission start time. This is to decrease congestion on the flight deck.
 * Cold start player flights from the shore will be spawned uncontrolled. The player will not be able to enter the cockpit until the mission start time. This is to prevent AI wingmen from starting their engines prematurely and wasting too much fuel before a long delayed flight.
+* All other shore player flight start types will spawn immediately. Use delayed runway and air starts with caution, as there is no way to prevent the player from being spawned into the path of another flight.
 * Player flights from the boat will spawn immediately (https://github.com/Khopa/dcs_liberation/issues/375).
 
 To prevent player flights from being delayed, use the "Never delay player flights" option in the campaign settings.
