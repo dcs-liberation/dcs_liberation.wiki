@@ -36,6 +36,14 @@ A split point is added after the egress point. This is where flights will split 
 
 Below is a list of all the currently available task types for flights. More will be added in future updates. Subscribe to [Issue 277](https://github.com/Khopa/dcs_liberation/issues/277) for updates.
 
+### Anti-ship
+
+**Note**: Anti-ship missions are new in DCS Liberation 2.3.
+
+An anti-ship mission can be planned against enemy ships. The flight will rendezvous with the rest of its package and proceed to its ingress point, where it will fire its weapons at the enemy naval group. AI flights targeting a group of ships may split their weapons across multiple ships. After firing, the flight will RTB.
+
+Many ships have significant point defenses. Large numbers of anti-ship weapons are usually needed to overwhelm the defenses.
+
 ### BAI
 
 **Note**: BAI missions are new in DCS Liberation 2.3.
