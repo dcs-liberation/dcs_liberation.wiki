@@ -46,7 +46,7 @@ A Battlefield Air Interdiction (BAI) mission can be planned at enemy objective a
 
 A BARCAP mission can be planned at any objective area, with the exception of front lines (for front line CAP, use TARCAP). Its purpose is to prevent enemy aircraft from entering the area. The flight will arrive at the target area at the package's TOT and begin a race-track pattern patrol and remain for a predefined amount of time (currently 30 minutes). The race-track will be oriented toward the nearest enemy airbase.
 
-### Changes in 2.3
+#### Changes in 2.3
 
 In DCS Liberation 2.3 BARCAP has become defensive only. BARCAP missions can only be planned on friendly areas (friendly airbases, ships, and objective areas). BARCAP for enemy areas is now done by TARCAP.
 
@@ -84,6 +84,6 @@ Note that strike packages are assigned coordinates to attack, not units. If the 
 
 A TARCAP can be assigned to a front line. TARCAP flights behave similarly to BARCAP except that it will only remain at the target area for as long as the members of the package that are requesting an escort plan to be there. If there are no other package members, the flight will patrol for a predefined amount of time (currently 30 minutes).
 
-### Changes in 2.3
+#### Changes in 2.3
 
 In DCS Liberation 2.3 TARCAP is now available on any enemy objective. The behavior from previously releases remains the same, except TARCAP flights will arrive to the objective area two minutes ahead of the rest of the package to clear the area if needed.
