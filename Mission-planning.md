@@ -36,6 +36,12 @@ A split point is added after the egress point. This is where flights will split 
 
 Below is a list of all the currently available task types for flights. More will be added in future updates. Subscribe to [Issue 277](https://github.com/Khopa/dcs_liberation/issues/277) for updates.
 
+### BAI
+
+**Note**: BAI missions are new in DCS Liberation 2.3.
+
+A Battlefield Air Interdiction (BAI) mission can be planned at enemy objective areas with ground vehicles. Its purpose is similar to CAS, but instead of supporting friendly troops it eliminates enemy forces before they can reach the front line. The flight will rendezvous with the rest of its package and proceed to its ingress point, where it will begin to search for its assigned targets.
+
 ### BARCAP
 
 A BARCAP mission can be planned at any objective area, with the exception of front lines (for front line CAP, use TARCAP). Its purpose is to prevent enemy aircraft from entering the area. The flight will arrive at the target area at the package's TOT and begin a race-track pattern patrol and remain for a predefined amount of time (currently 30 minutes). The race-track will be oriented toward the nearest enemy airbase.
