@@ -78,6 +78,20 @@ Note that the escort flight will not remain in the target area even if the rest 
 
 A fighter sweep mission can be planned against an enemy objective. Its purpose is to clear the target area of enemy fighters before the rest of the package arrives. The flight will move to a point near the package's join point and then proceed to engage enemy fighters on its way to the target area. The flight will RTB when it is bingo, winchester, or reaches the target area without encountering any fighters.
 
+### OCA strike
+
+**Note**: OCA strike missions are new in DCS Liberation 2.3.
+
+An OCA strike mission can be planned against an enemy airfield. Its purpose is to destroy aircraft on the ground. The flight will rendezvous with the rest of its package and proceed to its ingress point, where it will begin to search for and attack grounded aircraft at the target airfield.
+
+### Runway attack
+
+**Note**: Runway attack missions are new in DCS Liberation 2.3.
+
+A runway attack mission can be planned against an enemy airfield. Its purpose is to damage the runway to prevent the enemy from using the airbase to launch future missions. The flight will rendezvous with the rest of its package and proceed to its ingress point before lining up with and bombing the runway.
+
+**Runway damage is not currently persistent across turns, but will prevent future missions planned for the same turn.** Subscribe to [Issue 432](https://github.com/Khopa/dcs_liberation/issues/432) for updates.
+
 ### SEAD
 
 A SEAD mission protects other flights from SAMs. In contrast to DEAD, it will engage air defenses near the target area and not just the target itself. The flight will rendezvous with the rest of its package and begin to search for and suppress any enemy air defenses within a predefined range. After releasing its weapons the flight will RTB.
