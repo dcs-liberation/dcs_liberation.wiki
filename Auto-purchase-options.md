@@ -28,6 +28,6 @@ Aircraft will be purchased to fulfill any missions that could not be planned due
 
 When attempting to fulfill an order for a mission, the purchase will be attempted at the airfield in range if the target, with parking available, closest to the mission target.
 
-Aircraft selection is partly random. Liberation maintains a preferred list of aircraft for each mission type as well as a list of all capable aircraft. A random selection will be made from the preferred list first, but if empty or too expensive the capable list will be used.
+Aircraft are selected to fit the unfulfilled missions. Liberation maintains a preferred list of aircraft for each mission type as well as a list of all capable aircraft. A random selection will be made from the preferred list first, but if empty or too expensive the capable list will be used.
 
 If no capable aircraft in range can be purchased, the remaining budget will roll over to the next turn.
