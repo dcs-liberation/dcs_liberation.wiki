@@ -16,6 +16,8 @@
 
 [Frontline Stances](https://github.com/Khopa/dcs_liberation/wiki/Frontline-Strategies-Stances)
 
+[Performance Options](https://github.com/Khopa/dcs_liberation/wiki/Performance-Options)
+
 ## Dedicated Servers
 
 [Dedicated server guide](https://github.com/Khopa/dcs_liberation/wiki/Dedicated-Server-Guide)
