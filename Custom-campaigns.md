@@ -213,5 +213,5 @@ To define a required medium range SAM location, place a CJTF **Red** unit of any
   * S-300PS SR 64H6E
 * #### EWR (CJTF Blue):
   * EWR 55G6
-* #### FOB (CJTF Blue):
+* #### FOB (CJTF Blue/CJTF Red):
   * CP_SKP_11_ATC_Mobile_Command_Post
