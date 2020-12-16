@@ -47,6 +47,12 @@ To create a point where aircraft from other theaters can be spawned into the mis
 
 The altitude of the unit is not currently relevant, as the spawn altitude of units in Liberation depends on the faction's doctrine and the unit type.
 
+#### Forward Operating Bases
+
+A FOB a a capturable point that can spawn ground units but not aircraft. A FOB is defined by placing a CJTF Blue CP_SKP_11_ATC_Mobile_Command_Post.
+
+The group name of the unit is used to name the FOB.
+
 #### Importance
 
 Control points can be assigned an "importance", which determines the proportion of their forces that the AI commander will assign to the control point. This value is set using the `Periodicity` property of the control point's warehouse. This applies to airbases only.
@@ -185,15 +191,6 @@ To define a required medium range SAM location, place a CJTF **Red** unit of any
 * SAM Hawk LN M192
 * SAM SA-2 LN SM-90
 * SAM SA-3 S-125 LN 5P73
-
-### Forward Operating Bases
-
-A FOB is defined by placing a CJTF Blue CP_SKP_11_ATC_Mobile_Command_Post.
-
-The group name of the unit is used to name the FOB.
-
-**Note:** FOBs are a control point just like an airbase, and can have frontlines drawn to them as well as locations for garrisons and air defenses.
-
 
 ## Unit Type Quick Reference:
 * #### Required Long Range SAMs (CJTF Red):
