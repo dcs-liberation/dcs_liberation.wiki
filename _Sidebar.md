@@ -18,6 +18,8 @@
 
 [Performance Options](https://github.com/Khopa/dcs_liberation/wiki/Performance-Options)
 
+[Auto purchase options](https://github.com/Khopa/dcs_liberation/wiki/Auto-purchase-options)
+
 ## Dedicated Servers
 
 [Dedicated server guide](https://github.com/Khopa/dcs_liberation/wiki/Dedicated-Server-Guide)
