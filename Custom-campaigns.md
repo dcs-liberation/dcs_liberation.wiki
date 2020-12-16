@@ -49,7 +49,7 @@ The altitude of the unit is not currently relevant, as the spawn altitude of uni
 
 #### Forward Operating Bases
 
-A FOB a a capturable point that can spawn ground units but not aircraft. A FOB is defined by placing a CJTF Blue CP_SKP_11_ATC_Mobile_Command_Post.
+A FOB a a capturable point that can spawn ground units but not aircraft. A FOB is defined by placing a CP_SKP_11_ATC_Mobile_Command_Post. A CJTF Blue group will create a FOB that begins owned by blue and a CJTF Red group will begin owned by red.
 
 The group name of the unit is used to name the FOB.
 
