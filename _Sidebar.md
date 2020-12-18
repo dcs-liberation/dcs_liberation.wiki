@@ -36,11 +36,13 @@
 
 [Custom Loadouts](https://github.com/Khopa/dcs_liberation/wiki/Custom-Loadouts)
 
-## Contributions
+## For developers
 
 [Contributing to DCS Liberation](https://github.com/Khopa/dcs_liberation/wiki/Contributing-to-DCS-Liberation)
 
 [Developer's Guide](https://github.com/Khopa/dcs_liberation/wiki/Developer's-Guide)
+
+[Release process](https://github.com/Khopa/dcs_liberation/wiki/Release-process)
 
 ## Misc
 
