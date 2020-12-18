@@ -4,7 +4,7 @@
 
 [1 - DCS Liberation UI](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-01-:-UI)
 
-[2 - First turn](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-02:-Turn-Zero)
+[2 - Turn Zero](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-02:-Turn-Zero)
 
 [3 - First operation](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-03-:-First-operation)
 
