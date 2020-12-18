@@ -1,5 +1,6 @@
-Now that you have started a campaign, let's go through the UI to get an understanding of what is displayed first. 
+**Note:** This guide was written for a previous version of DCS Liberation, so the screenshots look quite different compared to the current UI.
 
+Now that you have started a campaign, let's go through the UI to get an understanding of what is displayed first. 
 
 ## The different parts of the UI
 
