@@ -1,49 +1,5 @@
-Welcome to the DCS Liberation wiki !
+Welcome to the DCS Liberation wiki!
 
 I recommend you read the [Getting Started](https://github.com/Khopa/dcs_liberation/wiki/Getting-started) guide first.
 
-## Tutorials
-
-[Getting Started](https://github.com/Khopa/dcs_liberation/wiki/Getting-started)
-
-[1 - DCS Liberation UI](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-01-:-UI)
-
-[2 - Turn Zero](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-02:-Turn-Zero)
-
-[3 - First operation](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-03-:-First-operation)
-
-[4 - Setting up a custom Strike mission](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-04-:-Setting-up-a-custom-%22Strike%22-mission)
-
-## Manual
-
-[Mission Planning](https://github.com/Khopa/dcs_liberation/wiki/Mission-planning)
-
-[Frontline Stances](https://github.com/Khopa/dcs_liberation/wiki/Frontline-Strategies-Stances)
-
-## Dedicated Servers
-
-[Dedicated server guide](https://github.com/Khopa/dcs_liberation/wiki/Dedicated-Server-Guide)
-
-## Modding Liberation
-
-[Custom campaigns](https://github.com/Khopa/dcs_liberation/wiki/Custom-Campaigns)
-
-[Custom factions](https://github.com/Khopa/dcs_liberation/wiki/Custom-Factions)
-
-[Lua Plugins](https://github.com/Khopa/dcs_liberation/wiki/Lua-Plugins)
-
-[Custom Loadouts](https://github.com/Khopa/dcs_liberation/wiki/Custom-Loadouts)
-
-## Contributions
-
-[Contributing to DCS Liberation](https://github.com/Khopa/dcs_liberation/wiki/Contributing-to-DCS-Liberation)
-
-[Developer's Guide](https://github.com/Khopa/dcs_liberation/wiki/Developer's-Guide)
-
-## Misc
-
-[Code of Conduct](https://github.com/Khopa/dcs_liberation/wiki/Code-of-Conduct)
-
-
-
-
+For other tutorials and information, see the navigation bar at the right side of the wiki.
