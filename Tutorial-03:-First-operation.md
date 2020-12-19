@@ -85,14 +85,14 @@ This was a BARCAP mission, so follow your flight plan to the mission location an
 
 Once you exit the mission in DCS World, in DCS Liberation a mission result window will appear, click on Accept results and then OK to proceed to next turn.
 
-![mission complete window](https://imgur.com/FIzQWiN.png)
+![Mission complete window](https://user-images.githubusercontent.com/315852/102678870-1468a400-4160-11eb-8d3d-1c5fa4a150e3.png)
 
 Then click on Okay
 
-![Debriefing window](https://imgur.com/R72HqYk.png)
+![Debriefing window](https://user-images.githubusercontent.com/315852/102678875-24808380-4160-11eb-98e7-b4bc498c0129.png)
 
 Depending on your results, the frontline will progress in your favor or not. Here since we destroyed way more units than the enemy while on the offensive, we made significant progress toward Senaki!
 
-![Map view for the next turn](https://imgur.com/47TGQdH.png)
+![Map view for the next turn](https://user-images.githubusercontent.com/315852/102678899-4aa62380-4160-11eb-9336-d319eca93b5d.png)
 
 Now repeat until the end of the war! Have fun playing DCS Liberation!
