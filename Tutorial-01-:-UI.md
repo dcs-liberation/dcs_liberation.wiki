@@ -38,11 +38,11 @@ Now let's go over what is displayed on the map :
 
 You can click on friendly airbase to open base menu, and recruit/manage units.
 
-**Ennemy airbase :**
+**Enemy airbase :**
 
 ![](https://imgur.com/z9Lv4DR.png)
 
-You can click on an ennemy airbase to open intel menu.
+You can click on an enemy airbase to open intel menu.
 
 ### Point of interests : 
 
@@ -64,7 +64,7 @@ _A friendly ammo depot :_
 
 ![](https://imgur.com/Cgf56uj.png)
 
-_An ennemy factory :_
+_An enemy factory :_
 
 ![](https://imgur.com/bqnfcG2.png)
 
@@ -78,7 +78,7 @@ Enemy buildings are automatically captured when the nearby airbase has been capt
 
 ![](https://imgur.com/iaKrN0x.png)
 
-The frontline let you now how close the ennemy are from you airbase.
+The frontline let you now how close the enemy are from you airbase.
 
 
 
