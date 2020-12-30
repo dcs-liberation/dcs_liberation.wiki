@@ -1,5 +1,5 @@
 1. Go to the DCS mission editor, put the plane you want to modify the loadout for in the editor.
-Create loadouts with the following names, for each possible tasks : "CAS", "CAP", "SEAD", "ANTISHIP", "STRIKE" (additional tasks since 2.3: "INTERCEPT", "RUNWAY_ATTACK", "BAI", "OCA").
+Create loadouts with the following names, for each possible tasks : "CAS", "CAP", "SEAD", "ANTISHIP", "STRIKE" (additional tasks since 2.3: "INTERCEPT", "RUNWAY_ATTACK", "BAI", "OCA"). You can read more about tasks [at this page](https://github.com/Khopa/dcs_liberation/wiki/Mission-planning#task-types).
    * Note : Even if the plane cannot run the task, please create a default loadout for it anyway.
 
 2. Once done, exit the DCS Mission Editor
