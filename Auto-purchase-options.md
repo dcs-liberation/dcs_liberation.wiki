@@ -31,3 +31,11 @@ When attempting to fulfill an order for a mission, the purchase will be attempte
 Aircraft are selected to fit the unfulfilled missions. Liberation maintains a preferred list of aircraft for each mission type as well as a list of all capable aircraft. A random selection will be made from the preferred list first, but if empty or too expensive the capable list will be used.
 
 If no capable aircraft in range can be purchased, the remaining budget will roll over to the next turn.
+
+### Changes in DCS Liberation 2.4
+
+Airbases outside the enemy's threat zone will be preferred. This will result in more regular, safer, albeit longer flight plans.
+
+The best aircraft for the job will be purchased, with a random change of making a suboptimal decision to maintain unit variety. The preferences for each task type are defined in https://github.com/Khopa/dcs_liberation/blob/develop/gen/flights/ai_flight_planner_db.py.
+
+(Work in progress) A reserve of aircraft for airbase defense BARCAP and CAS missions will be maintained before aircraft are purchased for other missions. The reserves will remain at the airbase. This ensures that even if every planned flight is destroyed the critical missions can still be deployed on the next turn.
