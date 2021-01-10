@@ -125,7 +125,7 @@ In each case, if not enough preset locations are available for the given type, t
 
 #### Strike targets
 
-Strike targets make up the bulk of the objective locations and will be spawned connected to airbases. These come in a variety of types depending on the faction:
+Strike targets make up the bulk of the objective locations and will be spawned connected to control points (airbases and FOBs). These come in a variety of types depending on the faction:
 
 * SAMs
 * Power plants
