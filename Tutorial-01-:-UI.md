@@ -1,4 +1,4 @@
-**Note:** This guide was written for a previous version of DCS Liberation. The screenshots and information are out of date.
+**Note: This guide was written for a previous version of DCS Liberation. The screenshots and information are out of date.**
 
 Now that you have started a campaign, let's go through the UI to get an understanding of what is displayed first. 
 
