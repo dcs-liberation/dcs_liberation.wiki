@@ -59,7 +59,7 @@ FOB defenses function similarly to airbase defenses and their spawn positions ar
 *The first group has 1/2 chance of being a SHORAD and a 1/2 chance of being a garrison.
 *All further groups have a 1/3 chance of being a SHORAD and a 2/3 chance of being a garrison.
 
-Note that a FOB will not generate strike targets as an airbase would.
+Note that a FOB will not generate objective locations as an airbase would.
 
 #### Importance
 
@@ -121,7 +121,7 @@ Garrisons are ground units placed at the airbase that defend against the encroac
 
 ### Objective locations
 
-The campaign generator will automatically generate a number of objective locations attached to each control point. The quantities and types of objectives depends on the faction, the player's options, and random chance.
+The campaign generator will automatically generate a number of objective locations attached to each control point (airbases only). The quantities and types of objectives depends on the faction, the player's options, and random chance.
 
 Objective locations are automatically associated with their closest control point.
 
