@@ -59,6 +59,8 @@ FOB defenses function similarly to airbase defenses and their spawn positions ar
 *The first group has 1/2 chance of being a SHORAD and a 1/2 chance of being a garrison.
 *All further groups have a 1/3 chance of being a SHORAD and a 2/3 chance of being a garrison.
 
+Note that a FOB will not generate strike targets as an airbase would.
+
 #### Importance
 
 Control points can be assigned an "importance", which determines the proportion of their forces that the AI commander will assign to the control point. This value is set using the `Periodicity` property of the control point's warehouse. This applies to airbases only.
