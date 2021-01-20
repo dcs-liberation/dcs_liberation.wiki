@@ -15,6 +15,7 @@
 [Mission Planning](https://github.com/Khopa/dcs_liberation/wiki/Mission-planning)
 
 [Frontline Stances](https://github.com/Khopa/dcs_liberation/wiki/Frontline-Strategies-Stances)
+
 [Base Capture] (https://github.com/Khopa/dcs_liberation/wiki/Base-Capture)
 
 [Performance Options](https://github.com/Khopa/dcs_liberation/wiki/Performance-Options)
