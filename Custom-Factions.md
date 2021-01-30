@@ -178,6 +178,13 @@ Below is an example of a factions file :
 * *FreyaGenerator*
 * *AllyWW2FlakGenerator*
 * *ZSU57Generator*
+* *KS19Generator* (Requires High Digit Sam Mode)
+* *SA10BGenerator* (Requires High Digit Sam Mode)
+* *SA12Generator* (Requires High Digit Sam Mode)
+* *SA17Generator* (Requires High Digit Sam Mode)
+* *SA20Generator* (Requires High Digit Sam Mode)
+* *SA20BGenerator* (Requires High Digit Sam Mode)
+* *SA23Generator* (Requires High Digit Sam Mode)
 
 ## Annex 2 - Possible Navy group generators
 
