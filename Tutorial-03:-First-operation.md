@@ -83,7 +83,7 @@ This was a BARCAP mission, so follow your flight plan to the mission location an
 
 **Note:** This section was written for an older version of DCS Liberation. The text is accurate, but the screenshots are out of date.
 
-Once you exit the mission in DCS World, in DCS Liberation a mission result window will appear, click on Accept results and then OK to proceed to next turn.
+Once you exit the mission in DCS World, in DCS Liberation a mission result window will appear, click on Accept results and then OK to proceed to next turn. If Liberation hasn't detected that the mission has ended, click on the Manually Submit button, then select the state.json file (it should be within the Liberation folder by default).
 
 ![Mission complete window](https://user-images.githubusercontent.com/315852/102678870-1468a400-4160-11eb-8d3d-1c5fa4a150e3.png)
 
