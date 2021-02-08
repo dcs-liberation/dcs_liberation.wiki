@@ -49,3 +49,10 @@ In addition to unit culling and budget management, the mission generator page in
 
 Using Skynet can actually help improve performance as it manages most of the SAMs in the campaign and keeps them shut off until an enemy unit is within a pre-determined firing range. In doing so, it helps by saving some processing power that would otherwise be used to keep all the SAMs operating all the time.
 
+# Tacview
+
+Disabling Tacview has resulted in a minor framerate increase for a number of Liberation users. Consider turning tacview off when running Liberation missions if you have already exhausted all other options and still need a few more frames to make your campaign playable.
+
+# Use a Dedicated Server
+
+Users have also reported that setting up a dedicated server even on a local machine has helped improve their performance. Refer to the [Dedicated Server Guide wiki page](https://github.com/Khopa/dcs_liberation/wiki/Dedicated-Server-Guide) for more information on how to set a server up.
