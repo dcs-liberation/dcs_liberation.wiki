@@ -11,7 +11,7 @@ The goal of the campaign is to capture all the enemy control points. To do so, y
 * Destroy enemy buildings (they provide the enemy with income).
 * Destroy enemy air defenses.
 
-On the map, you can the frontline between Gudata and Sochi Adler is active.
+On the map, you can see that the frontline between Gudata and Sochi Adler is active.
 
 ![Gudata/Sochi front line](https://user-images.githubusercontent.com/315852/102669351-3273db80-4143-11eb-9181-b6e7c21f8828.png)
 
