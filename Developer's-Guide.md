@@ -31,7 +31,10 @@ When you install Python, make sure to install pip for dependencies management.
 
 Run
 
-```pip install -r requirements.txt```
+```
+pip install -r requirements.txt
+pre-commit install
+```
 
 In order to install required Python dependencies.
 
