@@ -38,6 +38,8 @@
 
 [Custom Loadouts](https://github.com/Khopa/dcs_liberation/wiki/Custom-Loadouts)
 
+[Modded aircraft support](https://github.com/Khopa/dcs_liberation/wiki/Modded-Aircraft-Support)
+
 ## For developers
 
 [Contributing to DCS Liberation](https://github.com/Khopa/dcs_liberation/wiki/Contributing-to-DCS-Liberation)
