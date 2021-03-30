@@ -11,6 +11,7 @@ Here is how to do it :
 
 * A development environment for DCS Liberation, see https://github.com/Khopa/dcs_liberation/wiki/Developer's-Guide
 * Basic Python programming knowledge
+* Basic Lua programming knowledge
 * A DCS World open beta installation
 
 ## Step 1 : Pydcs extensions injection : 
