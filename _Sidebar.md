@@ -22,6 +22,8 @@
 
 [Auto purchase options](https://github.com/Khopa/dcs_liberation/wiki/Auto-purchase-options)
 
+[Unit Transfers](https://github.com/Khopa/dcs_liberation/wiki/Unit-Transfers)
+
 ## Dedicated Servers
 
 [Dedicated server guide](https://github.com/Khopa/dcs_liberation/wiki/Dedicated-Server-Guide)
