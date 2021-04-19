@@ -183,13 +183,17 @@ To define a potential missile site place a CJTF Blue SRBM SS-1C Scud-B 9K72 LN 9
 
 ### IADS
 
-To guarantee that each faction begins with a strong IADS, SAMs can be forced to spawn at specific locations. These will take the place of the randomly generated SAM objectives when they exist, but are not required. They are strongly recommended as random SAM placement will lead to more easily defeated air defenses.
+To guarantee that each faction begins with a strong IADS, SAMs and EWRs can be forced to spawn at specific locations. These will take the place of the randomly generated SAM and EWR objectives when they exist, but are not required. They are strongly recommended as random IADS placement will lead to more easily defeated air defenses.
 
-Required SAM locations are automatically associated with the control point closest to them.
+Required IADS locations are automatically associated with the control point closest to them.
 
 Required SAM locations are split into two types: long and medium range. Long range positions will only be filled by long range SAMs, and medium range positions will only be filled by medium range SAMs.
 
-Note that the exact type of SAM that will be placed depends on the faction data. However, when designing a campaign with specific factions in mind (such as Syria defending on the Syria map), this allows the designer to see the coverage of the SAMs used by the intended faction. This way the designer can be sure that sufficient coverage will be present in the campaign when a faction using a specific type of SAM is used.
+Note that the exact type of SAM or EWR that will be placed depends on the faction data. However, when designing a campaign with specific factions in mind (such as Syria defending on the Syria map), this allows the designer to see the coverage of the SAMs used by the intended faction. This way the designer can be sure that sufficient coverage will be present in the campaign when a faction using a specific type of SAM is used.
+
+#### Early Warning Radars
+
+To define a required EWR location, place a CJTF **Red** EWR 1L13.
 
 #### Long range SAMs
 
