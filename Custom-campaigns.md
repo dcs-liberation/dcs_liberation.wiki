@@ -103,7 +103,7 @@ Then the generator will create between 2 and 5 (evenly weighted) additional defe
 
 This means that if the campaign designer wishes to avoid randomly positioned base defenses, they must define at least:
 
-* 7 EWR location
+* 7 EWR locations
 * 7 air defense locations (SAMs and SHORADs differ by unit type but share placement locations)
 * 6 garrison locations
 
@@ -146,6 +146,7 @@ In each case, if not enough preset locations are available for the given type, t
 Strike targets make up the bulk of the objective locations and will be spawned connected to control points (airbases and FOBs). These come in a variety of types depending on the faction:
 
 * SAMs
+* EWRs
 * Power plants
 * Ammo depots
 * Fuel depots
@@ -231,5 +232,7 @@ To define a required medium range SAM location, place a CJTF **Red** unit of any
   * S-300PS SR 64H6E
 * #### EWR (CJTF Blue):
   * EWR 55G6
+* #### Required EWR (CJTF Red):
+  * EWR 1L13
 * #### FOB (CJTF Blue/CJTF Red):
   * CP_SKP_11_ATC_Mobile_Command_Post
