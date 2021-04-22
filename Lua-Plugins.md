@@ -86,7 +86,7 @@ For LotATC 2.2+ both are accepted but the first is recommended.
 
 #### Local generation
 
-For local generation of the drawings it is enough to generate the "next turn" by pressing "Take Off", load the .miz file in DCS and quit again. The drawings are generated either to the path of `LOTATC_DRAWINGS_DIR` or as fallback to `Saved Games\DCS(instance)\Mods\services\LotAtc\userdb\drawings\`. These drawings can then be manually loaded in the LotATC client.
+For local generation of the drawings it is enough to generate the "next turn" by pressing "Take Off", start the mission in DCS and quit again. The drawings are generated either to the path of `LOTATC_DRAWINGS_DIR` or as fallback to `Saved Games\DCS(instance)\Mods\services\LotAtc\userdb\drawings\`. These drawings can then be manually loaded in the LotATC client.
 
 #### NATO names
 
