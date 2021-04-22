@@ -90,7 +90,7 @@ For local generation of the drawings it is enough to generate the "next turn" by
 
 #### NATO names
 
-The names generated for a SAM site always include the group name from the campaign. E.g. for the SA-10 site "LYNX" the generated LotATC label will contain `LYNX|SAM`. By default it is not possible to generate the threat type because a SAM group consist of many different units and there is no one that is called "SA-10". But the exporter can infer the NATO name of the threat site with `SKYNET`. So if the `SKYNET` is active in the options it is very likely that the LotATC label will be `LYNX|SAM|SA-10`.
+The names generated for a SAM site always includes the group name from the campaign. E.g. for the SA-10 site "LYNX" the generated LotATC label will contain `LYNX|SAM`. By default it is not possible to generate the threat type because a SAM group consist of many different units and there is no one that is called "SA-10". But the exporter can infer the NATO name of the threat site with `SKYNET` plugin. So if `SKYNET` is active in the settings, it is very likely that the LotATC label will be `LYNX|SAM|SA-10`.
 
 #### Plugin options
 
