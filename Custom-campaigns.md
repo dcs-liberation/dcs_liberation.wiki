@@ -113,7 +113,7 @@ Base defense locations will automatically be associated with the closest control
 
 #### EWR
 
-To define a potential EWR location, place a CJTF Blue EWR 55G6.
+To define a potential EWR location, place a CJTF Blue EWR 55G6. If the unit is more than 2NM away from a control point, it will become a strike EWR target.  If the unit is within 2NM from a control point, it will become a potential base EWR target.
 
 NOTE: One EWR will always be assigned to each control point itself. Once that assignment is filled the rest of the EWRs will generate as strike targets.
 
