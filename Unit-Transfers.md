@@ -19,7 +19,6 @@ Units transferring by ground will be present as a convoy in the mission. The con
 Units transferring by airlift will not be directly present in the mission but will be represented by helicopters and cargo planes flying between the origin and destination. Shooting down transport aircraft will destroy the carried units, preventing those reinforcements from reaching the front line.
 
 Further work that's planned for 2.6:
-* Automatic purchase of transport aircraft by the procurement AI:  https://github.com/Khopa/dcs_liberation/issues/825
 * Redeployment of reserves from non-front line bases: https://github.com/Khopa/dcs_liberation/issues/823
 * Transfer via ship to cross bodies of water without using airlift resources: https://github.com/Khopa/dcs_liberation/issues/826
 * Transfer via rail for alternate ground transportation networks: https://github.com/Khopa/dcs_liberation/issues/826
