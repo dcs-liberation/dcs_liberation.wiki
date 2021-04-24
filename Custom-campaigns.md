@@ -115,9 +115,9 @@ Base defense locations will automatically be associated with the closest control
 
 To define a potential EWR location, place a CJTF Blue EWR 55G6.
 
-One EWR will always be placed at each control point.
+NOTE: One EWR will always be assigned to each control point itself. Once that assignment is filled the rest of the EWRs will generate as strike targets.
 
-To define a required EWR location, place a CTJF Red EWR 1L13.  Required EWRs will always be generated.
+To define an EWR location that will always be generated, place a CTJF Red EWR 1L13. This can be placed anywhere and does not need to be within 2NM of a base.
 
 #### Air defenses
 
