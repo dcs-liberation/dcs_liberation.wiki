@@ -32,6 +32,8 @@ Aircraft are selected to fit the unfulfilled missions. Liberation maintains a pr
 
 If no capable aircraft in range can be purchased, the remaining budget will roll over to the next turn.
 
+**New in 3.0** Transport aircraft will be purchased to support airlift missions at every control point with a factory to a minimum of four aircraft.
+
 ### Changes in DCS Liberation 2.4
 
 Airbases outside the enemy's threat zone will be preferred. This will result in more regular, safer, albeit longer flight plans.
