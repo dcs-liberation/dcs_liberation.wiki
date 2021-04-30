@@ -51,7 +51,7 @@ Using Skynet can actually help improve performance as it manages most of the SAM
 
 # Tacview
 
-Disabling Tacview has resulted in a minor framerate increase for a number of Liberation users. Consider turning tacview off when running Liberation missions if you have already exhausted all other options and still need a few more frames to make your campaign playable.
+Disabling Tacview has resulted in framerate increases for a number of Liberation users. Most users report single digit frame increases but a few users have also experienced double digit gains. Consider turning Tacview off when running Liberation missions if you have already exhausted all other options and still need a few more frames to make your campaign playable.
 
 # Use a Dedicated Server
 
