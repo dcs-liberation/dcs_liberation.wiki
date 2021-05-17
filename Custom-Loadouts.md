@@ -9,3 +9,9 @@ Create loadouts with the following names, for each possible tasks : "CAS", "CAP"
 4. Copy this file in the "<DCS Liberation Directory>/resources/customized_payloads/ folder "
 
 5. Then restart DCS Liberation, it is necessary to re-generate the mission by clicking on Take Off to get the new default loadout in the generated mission
+
+### DCS Liberation 3.0
+
+All DCS loadout are selectable from the flight edit UI.
+
+To create default loadouts, create a loadout for the aircraft in the DCS mission editor. Name the loadout `Liberation <mission type>`, where `<mission type>` is the exact name of the mission type shown in the UI. For example, "Liberation OCA/Aircraft".
