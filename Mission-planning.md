@@ -1,4 +1,4 @@
-**Note**: The contents of this page apply to DCS Liberation 2.2 and later.
+**Note**: The [Tips for AI Handling page](https://github.com/dcs-liberation/dcs_liberation/wiki/Tips-for-AI-Handling) contains advice on which AI aircraft are best for each task. The auto-planner follows priorities for the best aircraft for the job when it can, but that guide may be useful to players planning their own AI missions.
 
 Each air mission is defined by a "package". A package is a group of one or more flights all working toward the same goal. The flights of the package can perform different tasks, at different times, and depart from different airports. For example, a strike mission attacking a factory will include a strike flight whose task is to attack the factory, but it can also include a SEAD flight to suppress any SAMs the package encounters, and an escort flight to protect the package from enemy aircraft.
 
