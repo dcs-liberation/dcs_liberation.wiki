@@ -244,38 +244,19 @@ To define a AAA location, place a unit (red or blue) of any of the following typ
 * SPAAA ZSU-23-4 Shilka "Gun Dish"
 
 ## Unit Type Quick Reference:
-* #### EWR (CJTF Red):
-  * EWR 1L13
-* #### Long Range SAMs (CJTF Red):
-  * SAM Patriot LN M901
-  * SAM SA-10 S-300PS LN 5P85C
-  * SAM SA-10 S-300PS LN 5P85D
-* #### Medium Range SAMs (CJTF Red):
-  * SAM Hawk LN M192
-  * SAM SA-2 LN SM-90
-  * SAM SA-3 S-125 LN 5P73
-* #### Short Range SAMs (CJTF Red):
-  * SAM Avenger (Stinger)
-  * SAM Rapier LN
-  * SAM SA-19 Tunguska "Grison"
-  * SAM SA-9 Strela 1 "Gaskin" TEL
-* #### AAA:
-  * AAA 8,8cm Flak 18
-  * SPAAA Vulcan M163
-  * SPAAA ZSU-23-4 Shilka "Gun Dish"
-* #### Factory
-  * Workshop A
-* #### Strike target
-  * Tech combine
-* #### Offshore Strike Target (CJTF Red):
-  * Oil Platform
-* #### Missile Sites (CJTF Red):
-  * SSM SS-1C Scud-B
-* #### Coastal defenses (CJTF Red):
-  * AShM SS-N-2 Silkworm
-* #### Ship (CJTF Red):
-  * Arleigh Burke IIa
-* #### Armor group:
-  * MBT M1A2 Abrams
-* #### FOB:
-  * Truck SKP-11 Mobile ATC
+
+Objective type | Coalition | Unit types
+-|-|-
+EWR | Red | EWR 1L13
+Long range SAM | Red | SAM Patriot LN M901<br />SAM SA-10 S-300PS LN 5P85C<br />SAM SA-10 S-300PS LN 5P85D
+Medium range SAM | Red | SAM Hawk LN M192<br />SAM SA-2 LN SM-90<br />SAM SA-3 S-125 LN 5P73
+Short range SAM | Red | SAM Avenger (Stinger)<br />SAM Rapier LN<br />SAM SA-19 Tunguska "Grison"<br />SAM SA-9 Strela 1 "Gaskin" TEL
+AAA | Either | AAA 8,8cm Flak 18<br />SPAAA Vulcan M163<br />SPAAA ZSU-23-4 Shilka "Gun Dish"
+Factory | Blue| Workshop A
+Strike target | Either | Tech combine
+Offshore strike target | Red | Oil Platform
+Missile Sites | Red | SSM SS-1C Scud-B
+Coastal defenses | Red | AShM SS-N-2 Silkworm
+Ship | Red | Arleigh Burke IIa
+Armor group | Either | MBT M1A2 Abrams
+FOB | Either | Truck SKP-11 Mobile ATC
