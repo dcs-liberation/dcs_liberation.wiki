@@ -200,6 +200,7 @@ Below is an example of a factions file :
 * *KiloSubGroupGenerator*
 * *TangoSubGroupGenerator*
 * *Type54GroupGenerator*
+* *LaCombattanteIIGroupGenerator*
 
 ## Annex 3 - Possible EWR generators
 
