@@ -14,4 +14,4 @@ Create loadouts with the following names, for each possible tasks : "CAS", "CAP"
 
 All DCS loadout are selectable from the flight edit UI.
 
-To create default loadouts, create a loadout for the aircraft in the DCS mission editor. Name the loadout `Liberation <mission type>`, where `<mission type>` is the exact name of the mission type shown in the UI. For example, "Liberation OCA/Aircraft".
+To create custom default loadouts, create a loadout for the aircraft in the DCS mission editor. Name the loadout `Liberation <mission type>`, where `<mission type>` is the exact name of the mission type shown in the UI. For example, "Liberation OCA/Aircraft".
