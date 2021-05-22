@@ -60,6 +60,8 @@ A CAS mission can be planned at a front line. Its purpose is to provide support 
 
 A DEAD mission can be planned against enemy air defenses. Its purpose is to destroy enemy air defenses. The flight will rendezvous with the rest of its package and aim to have weapons on the target at the package's TOT. After releasing its weapons, the flight will RTB.
 
+**Note for DCS Liberation 3.0:** DEAD loadouts may now differ from SEAD loadouts, and SEAD is now the preferred mission type for suppressing SAMs with HARMs or decoys. When picking loadouts for DEAD missions, prefer bombs and missiles that can kill every unit at the target, not just emitters.
+
 ### Escort
 
 An escort mission protects any other flights that are requesting an escort. Most mission types (CAP types are the exception) will request escorts for their mission. An escort will fly a flight plan similar to the rest of the package and RTB.
