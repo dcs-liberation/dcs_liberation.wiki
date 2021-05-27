@@ -16,7 +16,7 @@ AI pilots gain skill after completing missions. Every four missions completed co
 
 ### Names
 
-Pilot names are generated randomly (user-defined names will be added later). The generated names are localized based on the `locales` field of the faction definition. For example:
+Pilot names are generated randomly when the squadron has exhausted all of its pre-defined names. The generated names are localized based on the `locales` field of the faction definition. For example:
 
 ```json
 {
