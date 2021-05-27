@@ -24,6 +24,8 @@
 
 [Unit Transfers](https://github.com/Khopa/dcs_liberation/wiki/Unit-Transfers)
 
+[Squadrons and pilots](https://github.com/dcs-liberation/dcs_liberation/wiki/Squadrons-and-pilots)
+
 ## Dedicated Servers
 
 [Dedicated server guide](https://github.com/Khopa/dcs_liberation/wiki/Dedicated-Server-Guide)
