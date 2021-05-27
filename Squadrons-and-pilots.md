@@ -1,6 +1,6 @@
 **This feature is new in DCS Liberation 3.0.**
 
-This feature is a [aork in progress](https://github.com/dcs-liberation/dcs_liberation/issues/276). This documentation will be improve as the feature nears completion.
+This feature is a [work in progress](https://github.com/dcs-liberation/dcs_liberation/issues/276). This documentation will be improve as the feature nears completion.
 
 ## Pilot names
 
