@@ -85,7 +85,7 @@ The supply route will follow the _waypoints_ of the vehicle group (not the path,
 
 **New in DCS Liberation 3.0:** Shipping lanes define routes for transporting units between control points via cargo ships.
 
-To define a shipping lane, place a Bulker Handy Wind. Shipping lanes should begin in port areas that are navigable by ships and have a route to another port area. DCS ships *will not* avoid driving into islands, so ensure that their waypoints plot a navigable route.
+To define a shipping lane, place a CJTF Blue Bulker Handy Wind. Shipping lanes should begin in port areas that are navigable by ships and have a route to another port area. DCS ships *will not* avoid driving into islands, so ensure that their waypoints plot a navigable route.
 
 ### Base defenses
 
