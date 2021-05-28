@@ -1,7 +1,5 @@
 **This feature is new in DCS Liberation 3.0.**
 
-This feature is a [work in progress](https://github.com/dcs-liberation/dcs_liberation/issues/276). This documentation will be improve as the feature nears completion.
-
 ## Pilots
 
 Each aircraft in the mission will be assigned one pilot. Each pilot belongs to a squadron. Pilots are assigned to aircraft using the flight edit dialog (later they will be assignable when creating flights).
