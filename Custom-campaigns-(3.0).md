@@ -142,7 +142,7 @@ Create a property for the objective definition with the value field set to any o
 
 Each **structure** will generate its own income, not each **group**. This means that large groups of structures will generate large amounts of income. 
 
-Note that `factory` has different behavior. See the documentation on factories below.
+Note that `factory` and `ammo` have different behavior. See the documentation on factories and ammunition depots below.
 
 **Map Object Limitations:**
 * Objective group definitions (blue trigger zones) cannot overlap.
@@ -165,6 +165,18 @@ Recommendations for factory placement:
 * Defend factories with IADS and (if accessible by the front line), armor groups.
 
 Note that map objects (defined in the previous section) may be used as factories. Use the `factory` category.
+
+#### Ammunition Depots
+Ammunition Depots provide control over how many ground units are available to be deployed to the front line from it's closest control point.  This directly effects how many ground units may be deployed on a front line.
+
+Each control point has a free `15` deploy-able ground units available to it before ammunition depot buildings are required to raise the limit of how many ground units may be deployed.  Each additional ammunition depot building raises the limit by `12` units.
+
+Ammunition Depots are placed in a campaign using the `Ammunition Depot` warehouse object to spawn the default template of one `Ammunition Depot` and two `Hangar B`s.  Each ammunition depot template will raise the front line ground unit limit by `36` units.
+
+Alternatively, scenery objectives may be used with the `ammo` category to define an ammunition depot objective.
+
+Recommendations for Ammunition Depot placement:
+* Defend your ammunition depots with IADS and ground units.
 
 #### Ships
 
