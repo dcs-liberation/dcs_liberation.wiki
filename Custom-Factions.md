@@ -5,13 +5,13 @@ Good news, you can now mod factions in liberation !
 
 And these custom factions can be created easily with a text editor as a json file.
 
-You can put your own factions configuration json files in the folder **./resources/factions** or modify existing ones.
+You can put your own factions configuration json files in the folder **.\resources\factions** or modify existing ones. Also you may place new faction files in your DCS Saved Games folder. **C:\users\<your username>\Saved Games\DCS\Liberation\Factions The Liberation\Factions folder will have to be created as it is not created when setting up liberation. This is the same location that you point Liberation too when setting it up for the first time.
 
 ![](https://imgur.com/hiqrYEh.png)
 
 Then restart DCS Liberation to have the faction loaded.
 
-If there is no error, your custom faction will appear in the New Game Wizard.
+If there is no error, your custom faction will appear in the New Game Wizard. Please note that factions saved in your DCS saved games folder will appear at the bottom of the list and not in alphabetical order.
 If there is an error with the file it will not appear, please check the content of the console output, it might contain hints about the error. First, please verify the json syntax is valid.
 
 # File format
