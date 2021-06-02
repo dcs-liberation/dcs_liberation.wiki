@@ -102,7 +102,6 @@ Objective locations are automatically associated with their closest control poin
 Strike targets are buildings that generate income for the owning coalition. These come in a variety of types depending on the faction:
 
 * Power plants
-* Ammo depots
 * Fuel depots
 * Warehouses
 * FARPs
@@ -133,7 +132,6 @@ Create a property for the objective definition with the value field set to any o
 * `power`
 * `ware`
 * `fuel`
-* `ammo`
 * `farp`
 * `fob`
 * `comms`
