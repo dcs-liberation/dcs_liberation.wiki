@@ -265,6 +265,7 @@ Medium range SAM | Red | SAM Hawk LN M192<br />SAM SA-2 LN SM-90<br />SAM SA-3 S
 Short range SAM | Red | SAM Avenger (Stinger)<br />SAM Rapier LN<br />SAM SA-19 Tunguska "Grison"<br />SAM SA-9 Strela 1 "Gaskin" TEL
 AAA | Either | AAA 8,8cm Flak 18<br />SPAAA Vulcan M163<br />SPAAA ZSU-23-4 Shilka "Gun Dish"
 Factory | Blue| Workshop A
+Ammo Depot | Either | Ammunition depot
 Strike target | Either | Tech combine
 Offshore strike target | Red | Oil Platform
 Missile Sites | Red | SSM SS-1C Scud-B
