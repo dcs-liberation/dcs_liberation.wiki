@@ -11,11 +11,11 @@ The goal of the campaign is to capture all the enemy control points. To do so, y
 * Destroy enemy buildings (they provide the enemy with income).
 * Destroy enemy air defenses.
 
-On the map, you can see that the frontline between Gudata and Sochi Adler is active.
+On the map, you can see that the frontline between Gudauta and Sochi Adler is active.
 
 ![Gudata/Sochi front line](https://user-images.githubusercontent.com/315852/102669351-3273db80-4143-11eb-9181-b6e7c21f8828.png)
 
-Ground units purchased at Gudata will be positioned along this front line. By default your ground units will adopt a defensive stance and wait for the enemy. To push toward Sochi, set their stance in the Ground Forces HQ (discussed in the previous tutorial)
+Ground units purchased at Gudauta will be positioned along this front line. By default your ground units will adopt a defensive stance and wait for the enemy. To push toward Sochi, set their stance in the Ground Forces HQ (discussed in the previous tutorial)
 
 ![Front line stance selection](https://user-images.githubusercontent.com/315852/102669440-6c44e200-4143-11eb-9c11-c6cc73acb7f0.png)
 
@@ -25,7 +25,7 @@ See the [Front line stances guide](https://github.com/Khopa/dcs_liberation/wiki/
 
 Planning your own missions is covered in the next tutorial, but you still need to choose a flight to play as. This is done by adding "client slots" to a flight.
 
-To add a client slot, choose a package in the Air Tasking Order (ATO) panel on the left, and then double click the group you want to fly. In this example I've selected a BARCAP flight protecting Gudata.
+To add a client slot, choose a package in the Air Tasking Order (ATO) panel on the left, and then double click the group you want to fly. In this example I've selected a BARCAP flight protecting Gudauta.
 
 ![ATO panel](https://user-images.githubusercontent.com/315852/102671854-90ed8980-4144-11eb-8c4c-5f36dd0d0a00.png)
 
