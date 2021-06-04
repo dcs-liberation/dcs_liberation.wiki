@@ -10,7 +10,7 @@ Caucasus | Black Sea | @DanAlbert
 Caucasus | Russia Small | @Khopa
 NTTR | Operation Vegas Nerve | @Starfire13
 Persian Gulf | Battle of Abu Dhabi | @DanAlbert
-Syria | Operation Mole Cricket | @Mustang-25
+Syria | Operation Mole Cricket 2010 | @Mustang-25
 Syria | Operation Peace Spring | @Starfire13
 
 ### Unsupported campaigns
