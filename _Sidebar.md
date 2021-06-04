@@ -44,9 +44,11 @@
 
 [Modded aircraft support](https://github.com/Khopa/dcs_liberation/wiki/Modded-Aircraft-Support)
 
-## For developers
+## Contributing
 
 [Contributing to DCS Liberation](https://github.com/Khopa/dcs_liberation/wiki/Contributing-to-DCS-Liberation)
+
+[Campaign maintenance](https://github.com/dcs-liberation/dcs_liberation/wiki/Campaign-maintenance)
 
 [Developer's Guide](https://github.com/Khopa/dcs_liberation/wiki/Developer's-Guide)
 
