@@ -26,6 +26,10 @@
 
 [Squadrons and pilots](https://github.com/dcs-liberation/dcs_liberation/wiki/Squadrons-and-pilots)
 
+## Additional content
+
+[Community campaigns](https://github.com/dcs-liberation/dcs_liberation/wiki/Community-campaigns)
+
 ## Dedicated Servers
 
 [Dedicated server guide](https://github.com/Khopa/dcs_liberation/wiki/Dedicated-Server-Guide)
