@@ -2,4 +2,13 @@ This is a list of campaigns created by the community. Feel free to edit this pag
 
 Map | Campaign name | Liberation version | Author | Description | Download link
 --- | --- | --- | --- | --- | ---
-Caucasus | Some campaign | 2.5 | Someone | Describe your campaign. Include a screenshot if you want. Is it large or small? What part of the map does it take place on? | The easiest way to upload a campaign for the wiki is to: <ol><li>Zip the json and miz file together</li><li>Begin filing a bug (do not actually submit the bug!)</li><li>Drag and drop the zip into the bug text box</li><li>Copy the URL that the upload created in the bug and paste it here</li>
+Caucasus | Some campaign | 2.5 | Someone | Describe your campaign. Include a screenshot if you want. Is it large or small? What part of the map does it take place on? | Upload your mission to a file sharing service and share the link here
+
+You can (with some effort) use GitHub for file uploads:
+
+1. Zip the json and miz file together
+2. Begin filing a bug (do not actually submit the bug!)
+3. Drag and drop the zip into the bug text box
+4. Copy the URL that the upload created in the bug and paste it here
+
+Other options like Dropbox and Google Drive may be easier, just make sure the files are accessible to anyone.
