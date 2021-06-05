@@ -20,6 +20,8 @@ Up to half of the budget remaining after repairing runways will be spent on unit
 
 Reinforcements will first be purchased at control points with active front lines that have fewer than 30 units. Once all active front lines have at least 30 units, additional units will be assigned to all control points at random.
 
+**Changes in DCS Liberation 3.0**: The proportion of the budget allocated to ground units scales based on the investment balance of existing air and ground units. E.g. if ground units are over-invested, more of the funds for the turn will be allocated for air units.
+
 ## Aircraft reinforcement
 
 Any remaining budget will be used to purchase aircraft.
