@@ -9,8 +9,8 @@ Map | Name | Owner (GitHub user name)
 Caucasus | Black Sea | @DanAlbert
 Caucasus | Russia Small | @Khopa
 Caucasus | Operation Vectron's Claw | @Starfire13
-NTTR | Exercise Vegas Nerve | @Starfire13
 Normandy | From Caen to Evreux | @Khopa
+NTTR | Exercise Vegas Nerve | @Starfire13
 Persian Gulf | Battle of Abu Dhabi | @DanAlbert
 Persian Gulf | Battle for the UAE | @Mustang-25
 Syria | Operation Mole Cricket 2010 | @Mustang-25
