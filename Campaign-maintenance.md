@@ -15,6 +15,7 @@ Persian Gulf | Battle for the UAE | @Mustang-25
 Syria | Operation Mole Cricket 2010 | @Mustang-25
 Syria | Operation Peace Spring | @Starfire13
 Syria | Golan Heights | @Khopa
+Syria | Full Map | @Plob
 
 ### Unsupported campaigns
 
