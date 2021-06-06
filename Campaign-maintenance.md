@@ -8,7 +8,7 @@ Map | Name | Owner (GitHub user name)
 --- | --- | ---
 Caucasus | Black Sea | @DanAlbert
 Caucasus | Russia Small | @Khopa
-Causasus | Operation Vectron's Claw | @Starfire13
+Caucasus | Operation Vectron's Claw | @Starfire13
 NTTR | Exercise Vegas Nerve | @Starfire13
 Persian Gulf | Battle of Abu Dhabi | @DanAlbert
 Persian Gulf | Battle for the UAE | @Mustang-25
