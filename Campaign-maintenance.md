@@ -6,18 +6,20 @@ These campaigns have owners that will to keep them up to date for each release o
 
 Map | Name | Owner (GitHub user name)
 --- | --- | ---
+Caucasus | Around the Mountain | @DillieKoe
 Caucasus | Black Sea | @DanAlbert
-Caucasus | Russia Small | @Khopa
 Caucasus | Operation Vectron's Claw | @Starfire13
+Caucasus | Russia Small | @Khopa
 Normandy | From Caen to Evreux | @Khopa
 NTTR | Exercise Vegas Nerve | @Starfire13
 Persian Gulf | Battle of Abu Dhabi | @DanAlbert
 Persian Gulf | Battle for the UAE | @Mustang-25
+Syria | Full Map | @Plob
+Syria | Golan Heights | @Khopa
+Syria | Humble Helper | @Sir-Headiii
+Syria | Operation Allied Sword | @sgtfuzzle17
 Syria | Operation Mole Cricket 2010 | @Mustang-25
 Syria | Operation Peace Spring | @Starfire13
-Syria | Golan Heights | @Khopa
-Syria | Full Map | @Plob
-Syria | Humble Helper | @Sir-Headiii
 
 ### Unsupported campaigns
 
