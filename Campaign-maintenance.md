@@ -24,6 +24,7 @@ Syria | Humble Helper | @Sir-Headiii
 Syria | Operation Allied Sword | @sgtfuzzle17
 Syria | Operation Mole Cricket 2010 | @Mustang-25
 Syria | Operation Peace Spring | @Starfire13
+Caucasus | Northern Russia | @Plob
 
 ### Unsupported campaigns
 
@@ -35,7 +36,7 @@ These campaigns are broken and have no owner to fix them, so they have been remo
 
 Map | Name | Last included in
 --- | --- | ---
-Caucasus | North Caucasus | 2.5
+
 
 ## Becoming a campaign maintainer
 
