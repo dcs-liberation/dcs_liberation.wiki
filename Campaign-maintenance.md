@@ -8,12 +8,16 @@ Map | Name | Owner (GitHub user name)
 --- | --- | ---
 Caucasus | Around the Mountain | @DillieKoe
 Caucasus | Black Sea | @DanAlbert
+Caucasus | Full | @docofmur
+Caucasus | Multi-Part Georgia | @docofmur
+Caucasus | Multi-Part Russia | @docofmur
 Caucasus | Operation Vectron's Claw | @Starfire13
 Caucasus | Russia Small | @Khopa
 Normandy | From Caen to Evreux | @Khopa
 NTTR | Exercise Vegas Nerve | @Starfire13
 Persian Gulf | Battle of Abu Dhabi | @DanAlbert
 Persian Gulf | Battle for the UAE | @Mustang-25
+Persian Gulf | Road to Dubai | @docofmur
 Syria | Full Map | @Plob
 Syria | Golan Heights | @Khopa
 Syria | Humble Helper | @Sir-Headiii
