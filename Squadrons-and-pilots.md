@@ -53,6 +53,8 @@ If the faction has no locales defined, names will be generated using `en_US` (th
 
 ## Squadrons
 
+Squadrons define a group of pilots that fly a single type of aircraft and perform a predefined set of missions. The types of missions that are automatically assigned during mission planning can be chosen in the squadron menu. The squadron has a fixed livery.
+
 ### Predefined squadrons
 
 Predefined squadrons are loaded from `resources\squadrons\*\*.yaml` (for built-in squadrons) and from `<DCS saved games directory>\Liberation\Squadrons\*\*.yaml` (for user-defined squadrons).
