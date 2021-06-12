@@ -92,6 +92,8 @@ A SEAD mission protects other flights from SAMs. In contrast to DEAD, it will en
 
 SEAD flights will be planned to accompany DEAD packages. When the SEAD flight uses HARMs it is quite likely that they will destroy the emitters (when not using Skynet), but they will never kill launchers/TELs without their own radar. DEAD will often carry bombs rather than ARMs or decoys so they can destroy the non-emitting parts of the SAM as well.
 
+**Note:** SEAD flights have a ToT 1 minute ahead of the rest of the package.
+
 ### SEAD Escort
 
 **New in DCS Liberation 3.0**
