@@ -83,7 +83,7 @@ At one point, you'll want to *fly* a mission. When you press the *Take off* butt
 
 Now, you can simply copy the mission file to your server and run it.
 
-Note: It was previously the case that multiplayer .miz turns had to be opened and saved in the mission editor prior to use. This is NO longer required.
+**Note: It was previously the case that multiplayer .miz turns had to be opened and saved in the mission editor prior to use. This is NO longer required.**
 
 ## Getting the result of the mission
 
