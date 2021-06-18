@@ -81,12 +81,9 @@ After installing dcs-liberation on a computer (let's call it the mission compute
 
 At one point, you'll want to *fly* a mission. When you press the *Take off* button in dcs-liberation, it'll generate a mission : `<saved games>\dcs\missions\liberation_nextturn.miz`.
 
-At the moment, it is mandatory to open the mission in the mission editor (on the mission computer), and save it. 
-
-**If you skip this step, the mission will not be playable on a dedicated DCS server !**
-
-
 Now, you can simply copy the mission file to your server and run it.
+
+Note: It was previously the case that multiplayer .miz turns had to be opened and saved in the mission editor prior to use. This is NO longer required.
 
 ## Getting the result of the mission
 
