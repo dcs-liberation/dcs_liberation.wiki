@@ -6,7 +6,6 @@ These campaigns have owners that will to keep them up to date for each release o
 
 Map | Name | Owner (GitHub user name)
 --- | --- | ---
-Caucasus | Around the Mountain | @DillieKoe
 Caucasus | Black Sea | @DanAlbert
 Caucasus | Full | @docofmur
 Caucasus | Multi-Part Georgia | @docofmur
