@@ -61,7 +61,7 @@ Squadrons define a group of pilots that fly a single type of aircraft and perfor
 
 Squadrons cannot be added after the game has started.
 
-**Changes in DCS Liberation 4.0**: Squadrons have a maximum size (currently 12). Once a squadron reaches its limit no new pilots will be recruited until pilots are either killed or sent on leave. Each understaffed squadron will replenish pilots at a limited rate (currently one pilot per squadron) at the end of each turn.
+**Changes in DCS Liberation 4.0**: Squadrons have a maximum size (currently 24). Once a squadron reaches its limit no new pilots will be recruited until pilots are either killed or sent on leave. Each understaffed squadron will replenish pilots at a limited rate (currently four pilots per squadron) at the end of each turn. Both the limit and the replenishment rate are configurable in the game settings.
 
 ### Predefined squadrons
 
