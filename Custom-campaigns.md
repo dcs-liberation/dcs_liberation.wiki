@@ -275,4 +275,4 @@ Missile Sites | Red | SSM SS-1C Scud-B | 800ft
 Coastal defenses | Red | AShM SS-N-2 Silkworm | 800ft
 Ship | Red | Arleigh Burke IIa | 5000ft
 Armor group | Either | MBT M1A2 Abrams | 500ft
-FOB | Either | Truck SKP-11 Mobile ATC | Building should fit
+FOB | Either | Truck SKP-11 Mobile ATC | 100ft
