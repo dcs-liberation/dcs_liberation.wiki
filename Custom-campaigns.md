@@ -260,19 +260,19 @@ To define a AAA location, place a unit (red or blue) of any of the following typ
 
 ## Unit Type Quick Reference:
 
-Objective type | Coalition | Unit types
--|-|-
-EWR | Red | EWR 1L13
-Long range SAM | Red | SAM Patriot LN M901<br />SAM SA-10 S-300PS LN 5P85C<br />SAM SA-10 S-300PS LN 5P85D
-Medium range SAM | Red | SAM Hawk LN M192<br />SAM SA-2 LN SM-90<br />SAM SA-3 S-125 LN 5P73
-Short range SAM | Red | SAM Avenger (Stinger)<br />SAM Rapier LN<br />SAM SA-19 Tunguska "Grison"<br />SAM SA-9 Strela 1 "Gaskin" TEL
-AAA | Either | AAA 8,8cm Flak 18<br />SPAAA Vulcan M163<br />SPAAA ZSU-23-4 Shilka "Gun Dish"
-Factory | Blue| Workshop A
-Ammo Depot | Either | Ammunition depot
-Strike target | Either | Tech combine
-Offshore strike target | Red | Oil Platform
-Missile Sites | Red | SSM SS-1C Scud-B
-Coastal defenses | Red | AShM SS-N-2 Silkworm
-Ship | Red | Arleigh Burke IIa
-Armor group | Either | MBT M1A2 Abrams
-FOB | Either | Truck SKP-11 Mobile ATC
+Objective type | Coalition | Unit types | Clearance
+-|-|-|-
+EWR | Red | EWR 1L13 | 50ft
+Long range SAM | Red | SAM Patriot LN M901<br />SAM SA-10 S-300PS LN 5P85C<br />SAM SA-10 S-300PS LN 5P85D | 1000ft
+Medium range SAM | Red | SAM Hawk LN M192<br />SAM SA-2 LN SM-90<br />SAM SA-3 S-125 LN 5P73 | 800ft
+Short range SAM | Red | SAM Avenger (Stinger)<br />SAM Rapier LN<br />SAM SA-19 Tunguska "Grison"<br />SAM SA-9 Strela 1 "Gaskin" TEL | 800ft
+AAA | Either | AAA 8,8cm Flak 18<br />SPAAA Vulcan M163<br />SPAAA ZSU-23-4 Shilka "Gun Dish" | 700ft
+Factory | Blue| Workshop A | Building should fit
+Ammo Depot | Either | Ammunition depot | 350ft
+Strike target | Either | Tech combine | 350ft
+Offshore strike target | Red | Oil Platform | 1000ft
+Missile Sites | Red | SSM SS-1C Scud-B | 800ft
+Coastal defenses | Red | AShM SS-N-2 Silkworm | 800ft
+Ship | Red | Arleigh Burke IIa | 5000ft
+Armor group | Either | MBT M1A2 Abrams | 500ft
+FOB | Either | Truck SKP-11 Mobile ATC | Building should fit
