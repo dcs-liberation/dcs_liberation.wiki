@@ -22,6 +22,7 @@ Syria | Full Map | @RoleplayingPleb
 Syria | Golan Heights | @Khopa
 Syria | Humble Helper | @Sir-Headiii
 Syria | Operation Allied Sword | @sgtfuzzle17
+Syria | Operation Atilla | @Malakhit
 Syria | Operation Mole Cricket 2010 | @Mustang-25
 Syria | Operation Peace Spring | @Starfire13
 Syria | Russian Intervention 2015 | @Malakhit
