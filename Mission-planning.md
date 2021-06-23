@@ -54,7 +54,7 @@ A BARCAP mission can be planned at any friendly objective area. Its purpose is t
 
 ### CAS
 
-A CAS mission can be planned at a front line. Its purpose is to provide support to ground forces. The flight will arrive at the target area at the package's TOT and begin searching for targets within a predefined range of the center of the front line. The flight will search for targets until it is either bingo or winchester.
+A CAS mission can be planned at a front line by right clicking on it. Its purpose is to provide support to ground forces. The flight will arrive at the target area at the package's TOT and begin searching for targets within a predefined range of the center of the front line. The flight will search for targets until it is either bingo or winchester.
 
 ### DEAD
 
