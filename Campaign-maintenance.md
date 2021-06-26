@@ -32,9 +32,9 @@ Syria | Russian Intervention 2015 | @Malakhit
 
 ### Unsupported campaigns
 
-Every other campaign has no owner. **When they break they will be removed from Liberation**. If you don't want to see those campaigns disappear from Liberation, you can volunteer to maintain them.
+These campaigns either have no owner or the owner has been to busy to maintain them. Please attempt to contact them on discord before submitting updates for them. **When they break they will be removed from Liberation**. If you can't contact the owner let us know in the campaign update form and we will change the owner to you, ff you don't want to see those campaigns disappear from Liberation.
 
-Map | Name | Last included in
+Map | Name | Owner | Last included in
 --- | --- | ---
 
 ### Retired campaigns
