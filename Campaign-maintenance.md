@@ -12,7 +12,7 @@ Caucasus | Multi-Part Georgia | @docofmur
 Caucasus | Multi-Part Russia | @docofmur
 Caucasus | Northern Russia | @RoleplayingPleb
 Caucasus | Operation Vectron's Claw | @Starfire13
-Caucasus | Russia Small | @Khopa
+Caucasus | From Mozdok to Maykop | @Khopa
 Normandy | From Caen to Evreux | @Khopa
 NTTR | Exercise Vegas Nerve | @Starfire13
 NTTR | Nevada Limited Air   | @docofmur
@@ -25,7 +25,7 @@ Syria | Operation Allied Sword | @sgtfuzzle17
 Syria | Operation Black Ball | @sgtfuzzle17
 Syria | Operation Mole Cricket 2010 | @Mustang-25
 Syria | Operation Peace Spring | @Starfire13
-
+Syria | Battle for Golan Heights | @Khopa
 
 
 ### Unsupported campaigns
@@ -41,7 +41,6 @@ These campaigns are broken and have no owner to fix them, so they have been remo
 
 Map   |         Name             | Last included in
 ---   |         ---              | ---
-Syria | Battle for Golan Heights | 3.0
 Syria | Inherent Resolve         | 3.0
 Syria | Operation Atilla         | 3.0
 Syria | Russian Intervention     | 3.0
