@@ -20,14 +20,12 @@ Persian Gulf | Battle of Abu Dhabi | @DanAlbert
 Persian Gulf | Battle for the UAE | @Mustang-25
 Persian Gulf | Road to Dubai | @docofmur
 Syria | Full Map | @RoleplayingPleb
-Syria | Golan Heights | @Khopa
 Syria | Humble Helper | @Sir-Headiii
 Syria | Operation Allied Sword | @sgtfuzzle17
-Syria | Operation Atilla | @Malakhit
 Syria | Operation Black Ball | @sgtfuzzle17
 Syria | Operation Mole Cricket 2010 | @Mustang-25
 Syria | Operation Peace Spring | @Starfire13
-Syria | Russian Intervention 2015 | @Malakhit
+
 
 
 ### Unsupported campaigns
@@ -41,8 +39,12 @@ Map | Name | Owner | Last included in
 
 These campaigns are broken and have no owner to fix them, so they have been removed. If you want to revive them, you can volunteer to maintain them.
 
-Map | Name | Last included in
---- | --- | ---
+Map   |         Name             | Last included in
+---   |         ---              | ---
+Syria | Battle for Golan Heights | 3.0
+Syria | Inherent Resolve         | 3.0
+Syria | Operation Atilla         | 3.0
+Syria | Russian Intervention     | 3.0
 
 
 ## Becoming a campaign maintainer
