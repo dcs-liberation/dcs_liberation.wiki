@@ -26,6 +26,7 @@ Syria | Operation Black Ball | @sgtfuzzle17
 Syria | Operation Mole Cricket 2010 | @Mustang-25
 Syria | Operation Peace Spring | @Starfire13
 Syria | Battle for Golan Heights | @Khopa
+The Channel | Operation Dynamo | @Khopa
 
 
 ### Unsupported campaigns
