@@ -4,6 +4,7 @@ Map | Campaign name | Liberation version | Author | Description | Download link
 --- | --- | --- | --- | --- | ---
 Caucasus | Some campaign | 2.5 | Someone | Describe your campaign. Include a screenshot if you want. Is it large or small? What part of the map does it take place on? | Upload your mission to a file sharing service and share the link here
 Syria | Operation Allied Sword | 2.5 | Fuzzle | A Syrian-Lebanese joint force has attacked Israel, attempting to cross the northern border. With the arrival of a US carrier group, Israel prepares its counterattack. BLUFOR must push from Ramat David north, with a split route inland for land-based and a coastal route for naval aircraft. Mid-size. Includes a custom faction file with livery overrides. | https://drive.google.com/file/d/17JH6X1dykYigB0v7DGkP7HCwNi5vzxtl/view?usp=sharing
+Syria | All Along the Orontes  | 4.0 | Sith1144 | In this fictional campaign you will take your force from Tripoli to Homs. From there, the front splits. One branch goes south, striking against enemy missile bases attacking your flank. The other turns north all the way down the Orontes river before turning south and taking Latakia airbase. It is aimed at helicopters, and thus quite dense and small in overall size. | [All Along the Orontes.zip](https://github.com/dcs-liberation/dcs_liberation/files/6721539/All.Along.the.Orontes.zip)
 
 You can (with some effort) use GitHub for file uploads:
 
