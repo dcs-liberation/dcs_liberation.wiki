@@ -40,6 +40,6 @@ If no capable aircraft in range can be purchased, the remaining budget will roll
 
 Airbases outside the enemy's threat zone will be preferred. This will result in more regular, safer, albeit longer flight plans.
 
-The best aircraft for the job will be purchased, with a random change of making a suboptimal decision to maintain unit variety. The preferences for each task type are defined in https://github.com/Khopa/dcs_liberation/blob/develop/gen/flights/ai_flight_planner_db.py.
+The best aircraft for the job will be purchased, with a random change of making a suboptimal decision to maintain unit variety. The preferences for each task type are defined in https://github.com/dcs-liberation/dcs_liberation/blob/develop/gen/flights/ai_flight_planner_db.py.
 
 (Work in progress) A reserve of aircraft for airbase defense BARCAP and CAS missions will be maintained before aircraft are purchased for other missions. The reserves will remain at the airbase. This ensures that even if every planned flight is destroyed the critical missions can still be deployed on the next turn.
