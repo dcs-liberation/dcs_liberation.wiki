@@ -30,25 +30,25 @@
 
 ## Additional content
 
-[Community campaigns](https://github.com/dcs-liberation/dcs_liberation/wiki/Community-campaigns)
+[Community campaigns](Community-campaigns)
 
 ## Dedicated Servers
 
-[Dedicated server guide](https://github.com/dcs_liberation/dcs_liberation/wiki/Dedicated-Server-Guide)
+[Dedicated server guide](Dedicated-Server-Guide)
 
-[WebUI for Dedicated Servers](https://github.com/dcs_liberation/dcs_liberation/wiki/Using-noVNC-and-Liberation-as-Web-Interface)
+[WebUI for Dedicated Servers](Using-noVNC-and-Liberation-as-Web-Interface)
 
 ## Modding Liberation
 
-[Custom campaigns](https://github.com/dcs_liberation/dcs_liberation/wiki/Custom-Campaigns)
+[Custom campaigns](Custom-Campaigns)
 
-[Custom factions](https://github.com/Khopa/dcs_liberation/wiki/Custom-Factions)
+[Custom factions](Custom-Factions)
 
-[Lua Plugins](https://github.com/Khopa/dcs_liberation/wiki/Lua-Plugins)
+[Lua Plugins](Lua-Plugins)
 
-[Custom Loadouts](https://github.com/Khopa/dcs_liberation/wiki/Custom-Loadouts)
+[Custom Loadouts](Custom-Loadouts)
 
-[Modded aircraft support](https://github.com/Khopa/dcs_liberation/wiki/Modded-Aircraft-Support)
+[Modded aircraft support](Modded-Aircraft-Support)
 
 ## Contributing
 
