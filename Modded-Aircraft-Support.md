@@ -120,7 +120,7 @@ See [Custom Factions](Custom-Factions) and create a faction that support the mod
 
 Add icons for the new plane there: https://github.com/dcs-liberation/dcs_liberation/tree/develop/resources/ui/units/aircrafts/icons
 
-And a banner, there: https://github.com/Khopa/dcs_liberation/tree/develop/resources/ui/units/aircrafts/banners
+And a banner, there: https://github.com/dcs-liberation/dcs_liberation/tree/develop/resources/ui/units/aircrafts/banners
 
 ## Step 7 : Playtest !
 
