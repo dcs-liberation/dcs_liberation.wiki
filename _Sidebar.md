@@ -12,21 +12,21 @@
 
 ## Manual
 
-[Mission Planning](https://github.com/dcs_liberation/dcs_liberation/wiki/Mission-planning)
+[Mission Planning](Mission-planning)
 
-[Frontline Stances](https://github.com/dcs_liberation/dcs_liberation/wiki/Frontline-Strategies-Stances)
+[Frontline Stances](Frontline-Strategies-Stances)
 
 [Frontline Movement](Frontline-Movement)
 
-[Base Capture](https://github.com/dcs_liberation/dcs_liberation/wiki/Base-Capture)
+[Base Capture](Base-Capture)
 
-[Performance Options](https://github.com/dcs_liberation/dcs_liberation/wiki/Performance-Options)
+[Performance Options](Performance-Options)
 
-[Auto purchase options](https://github.com/dcs_liberation/dcs_liberation/wiki/Auto-purchase-options)
+[Auto purchase options](Auto-purchase-options)
 
-[Unit Transfers](https://github.com/dcs_liberation/dcs_liberation/wiki/Unit-Transfers)
+[Unit Transfers](Unit-Transfers)
 
-[Squadrons and pilots](https://github.com/dcs-liberation/dcs_liberation/wiki/Squadrons-and-pilots)
+[Squadrons and pilots](Squadrons-and-pilots)
 
 ## Additional content
 
