@@ -55,4 +55,4 @@ Disabling Tacview has resulted in framerate increases for a number of Liberation
 
 # Use a Dedicated Server
 
-Users have also reported that setting up a dedicated server even on a local machine has helped improve their performance. Refer to the [Dedicated Server Guide wiki page](https://github.com/Khopa/dcs_liberation/wiki/Dedicated-Server-Guide) for more information on how to set a server up.
+Users have also reported that setting up a dedicated server even on a local machine has helped improve their performance. Refer to the [Dedicated Server Guide wiki page](Dedicated-Server-Guide) for more information on how to set a server up.
