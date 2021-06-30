@@ -11,5 +11,5 @@ You can join the discord here : [![Discord](https://img.shields.io/discord/59570
 
 And last but not least, you could also help developing new features. For this please refer to the developer's guide.
 
-Please also note that we have a [code of conduct](https://github.com/Khopa/dcs_liberation/wiki/Code-of-Conduct), please follow it in all your interactions with the project.
+Please also note that we have a [Code of Conduct](Code-of-Conduct), please follow it in all your interactions with the project.
 
