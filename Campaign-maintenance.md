@@ -56,5 +56,5 @@ We don't recommend anyone take on more than one or two campaigns, perhaps more i
 
 ## Resources
 
-* [Campaign design guide](https://github.com/dcs-liberation/dcs_liberation/wiki/Custom-campaigns-(3.0))
+* [Campaign design guide](Custom-Campaigns)
 * [Campaign format version details](https://github.com/dcs-liberation/dcs_liberation/blob/develop/game/version.py)
