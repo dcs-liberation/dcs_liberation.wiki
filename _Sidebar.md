@@ -1,6 +1,6 @@
 ## Tutorials
 
-[Getting Started](https://github.com/dcs_liberation/dcs_liberation/wiki/Getting-started)
+[Getting Started](Getting-started)
 
 [1 - DCS Liberation UI](https://github.com/dcs_liberation/dcs_liberation/wiki/Tutorial-01-:-UI)
 
