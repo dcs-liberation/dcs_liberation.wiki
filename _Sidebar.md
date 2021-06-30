@@ -52,15 +52,15 @@
 
 ## Contributing
 
-[Contributing to DCS Liberation](https://github.com/dcs_liberation/dcs_liberation/wiki/Contributing-to-DCS-Liberation)
+[Contributing to DCS Liberation](Contributing-to-DCS-Liberation)
 
-[Campaign maintenance](https://github.com/dcs-liberation/dcs_liberation/wiki/Campaign-maintenance)
+[Campaign maintenance](Campaign-maintenance)
 
-[Developer's Guide](https://github.com/dcs_liberation/dcs_liberation/wiki/Developer's-Guide)
+[Developer's Guide](Developer's-Guide)
 
-[Release process](https://github.com/dcs_liberation/dcs_liberation/wiki/Release-process)
+[Release process](Release-process)
 
 ## Misc
 
-[Code of Conduct](https://github.com/dcs_liberation/dcs_liberation/wiki/Code-of-Conduct)
+[Code of Conduct](Code-of-Conduct)
 
