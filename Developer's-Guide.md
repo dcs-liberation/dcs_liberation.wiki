@@ -81,7 +81,7 @@ The type checker is **not** run as part of pre-commit, since that makes it harde
 
 ## Making a release
 
-https://github.com/Khopa/dcs_liberation/wiki/Release-process
+[Release Process](Release-process)
 
 ## Pull requests
 
