@@ -9,7 +9,7 @@ Here is how to do it :
 
 ## Pre-requisites: 
 
-* A development environment for DCS Liberation, see https://github.com/Khopa/dcs_liberation/wiki/Developer's-Guide
+* A development environment for DCS Liberation, see [Developer's Guide](Developer's-Guide)
 * Basic Python programming knowledge
 * Basic Lua programming knowledge
 * A DCS World open beta installation
