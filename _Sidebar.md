@@ -4,11 +4,11 @@
 
 [1 - DCS Liberation UI](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-01-:-UI)
 
-[2 - Turn Zero](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-02:-Turn-Zero)
+[2 - Turn Zero](https://github.com/dcs-liberation/dcs_liberation/wiki/Tutorial-02:-Turn-Zero)
 
-[3 - First operation](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-03:-First-operation)
+[3 - First operation](https://github.com/dcs-liberation/dcs_liberation/wiki/Tutorial-03:-First-operation)
 
-[4 - Setting up a custom Strike mission](https://github.com/Khopa/dcs_liberation/wiki/Tutorial-04-:-Setting-up-a-custom-%22Strike%22-mission)
+[4 - Setting up a custom Strike mission](https://github.com/dcs-liberation/dcs_liberation/wiki/Tutorial-04-:-Setting-up-a-custom-%22Strike%22-mission)
 
 ## Manual
 
