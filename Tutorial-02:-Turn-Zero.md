@@ -6,7 +6,7 @@ This is a turn based simulation. Each turn, DCS Liberation will generate a DCS W
 
 ## Recruitment:
 
-**Note:** These actions can be automated. See the [Auto purchase options guide](https://github.com/Khopa/dcs_liberation/wiki/Auto-purchase-options) for more information.
+**Note:** These actions can be automated. See the [Auto purchase options guide](Auto-purchase-options) for more information.
 
 On the map, click on an airbase (or right click and select "Open base menu") to open the base management menu. For the full demonstration, choose an airbase that is connected to the active front line.
 
