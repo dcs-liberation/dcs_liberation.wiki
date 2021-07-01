@@ -202,10 +202,10 @@ Turn 0 is actually a "pre-game" turn, where we will do two things:
     By default, Liberation AI plans our side's missions every turn in addition to the enemy's.
     We can fine tune how players are assigned missions by selecting one of the options from the "Automatic package planning behavior" drop down box.
 
-    ![](https://i.imgur.com/1T7sC9e.jpg)
+    ![](https://i.imgur.com/cxPm4Gg.jpg)
 
     You can read about the various options available [here](https://github.com/dcs-liberation/dcs_liberation/wiki/Squadrons-and-pilots).
-    For now, we are going to ask Liberation to run the mission planning for us, and leave this setting at its default.
+    For now, we are going to ask Liberation to run the mission planning for us, and set this to "Prefer player pilots", to make sure that sorties get assigned to human pilots first, and only to AI after all human pilot slots are filled.
 
 4.  Select the "Mission Generator" page from the list on the left.
 
@@ -231,7 +231,7 @@ Turn 0 is actually a "pre-game" turn, where we will do two things:
     -   "SkynetIADS": we want this checked! The default SAM behavior in DCS is very dumb -- their radars are active all the time, and they instantly launch as soon as the tip of our aircraft pokes into their wildest maximum range.
         This makes them easy to detect and defeat by "cheesing" (just poke in and out of their maximum range until they run out of ammo).
         Skynet *greatly* improves their behavior in a range of ways, including: simulating an IADS (Integrated Air Defense System, by linking together information from multiple sensor platforms including EW radars); the radars being dark until something is in range; the missiles not firing until something has a decent probability of not escaping; radars going dark when they detect anti-radiation missiles heading their way, etc. etc.
-        It changes the gameplayer entire and for the better.
+        It changes the gameplayer entirely and for the better.
         SAM sites can actually be suppressed for example, by HARMs.
         Furthermore, it also improves performance as radars are a major resource hog.
     -   "EWRS": if we select this, you will be provided a sort of "super-AWACS-on-steroids" feed during the DCS mission.
