@@ -269,6 +269,10 @@ After we have selected all the settings and options you want, close the dialog b
     Left-click on the dark blue icon representing this base to call up the resource management dialog.
     This dialog has two tabs -- "Airfield Command" and "Ground Forces HQ".
 
+
+    ![](https://i.imgur.com/hEsqWPE.jpeg)
+
+
     ![](https://i.imgur.com/O05wq8c.jpeg)
 
     We click on "Ground Forces HQ" tab to switch to managing the ground forces.
