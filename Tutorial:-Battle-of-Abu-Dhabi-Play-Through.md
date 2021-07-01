@@ -267,11 +267,10 @@ After we have selected all the settings and options you want, close the dialog b
 
     "Khasab" is the Control Point just behind the front line.
     Left-click on the dark blue icon representing this base to call up the resource management dialog.
-    This dialog has two tabs -- "Airfield Command" and "Ground Forces HQ".
-
 
     ![](https://i.imgur.com/hEsqWPE.jpeg)
 
+    This dialog has two tabs -- "Airfield Command" and "Ground Forces HQ".
 
     ![](https://i.imgur.com/O05wq8c.jpeg)
 
@@ -371,6 +370,9 @@ Here, we are going to build up the turn from scratch, though.
 1.  We'll start by planning our AWACS patrol.
 
     Right-clicking on any blue Control Point (e.g., Qesh Island) will call up the Mission Package dialog.
+
+    ![](https://i.imgur.com/0MwGuYE.jpeg)
+
     Clicking on "Add Flight" on the botton left will call up the "Create Flight" dialog.
     From the "Task" drop down box, we select "AEW&C".
     From the "Aircraft" drop down box, we have two options available -- The E-3's out of Bandar Abbas Intl, or the E-2's out of our carrier.
