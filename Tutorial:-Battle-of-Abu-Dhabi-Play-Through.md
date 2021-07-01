@@ -554,12 +554,12 @@ In the cockpit, calling up the kneeboard and jumping back a few pages will give 
 -   Our flight plan, including our waypoint times, as well as ATC comms, TACANs, etc.
 -   Our support plan -- tanker and AWACS comms and TACANs
 The flight plan consists of *at least* (there may be more) the following waypoints:
--   **HOLD**: this will be the waypoint at which we will orbit or loiter with all the other flights of the package until the entire package is assembled. The kneeboard flight plan publishes the departure time, i.e. the time we leave the HOLD waypoint and start heading toward the JOIN waypoint.
--   **JOIN**: this is the waypoint where the entire package coalesces into a formation and pushes toward the INGRESS point.
--   **INGRESS**: this is the final point from which we push off into chute toward the target.
--   **TARGET**: this is the package objective
--   **EGRESS**
--   **SPLIT**
+    -   **HOLD**: this will be the waypoint at which we will orbit or loiter with all the other flights of the package until the entire package is assembled. The kneeboard flight plan publishes the departure time, i.e. the time we leave the HOLD waypoint and start heading toward the JOIN waypoint.
+    -   **JOIN**: this is the waypoint where the entire package coalesces into a formation and pushes toward the INGRESS point.
+    -   **INGRESS**: this is the final point from which we push off into chute toward the target.
+    -   **TARGET**: this is the package objective
+    -   **EGRESS**
+    -   **SPLIT**
 
 Regardless of our spawn time, it will be up to use to keep (or not keep!) the mission plan.
 If we spawn early, we can take the extra time to set up, look around, etc., before rolling up to take off.
