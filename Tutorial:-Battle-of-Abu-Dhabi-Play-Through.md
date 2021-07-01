@@ -471,6 +471,8 @@ Here, we are going to build up the turn from scratch, though.
 
 4.  Let's repeat the above to set up a DEAD strike against the second SA-6 site, again adjusting the route as needed.
 
+    ![](https://i.imgur.com/Xbv1MTO.jpeg)
+
     For this one, as can be seen by lack of player slots, we leave it to all AI.
 
 5.  Now let's set up the DEAD strike on the SA-3 site.
@@ -478,21 +480,42 @@ Here, we are going to build up the turn from scratch, though.
     Instead of choosing an ASAP TOT, we are going delay the time such that we are sure that the previous two DEAD strikes have completed the mission and destroyed the coastal SA-6's that are protecting the SA-3 site.
     So we uncheck the "ASAP" box and set at TOT for T+00:25:00.
 
+    ![](https://i.imgur.com/bQaNt1P.jpeg)
+
 
 6.  Next, let's get same CAS set up on the front lines.
     We right-click on the orange front line marker to call up the package editor and frag a CAS flight of Harriers from our helicopter carrier (with a player slot thrown in).
+
+    ![](https://i.imgur.com/f09nFyi.jpeg)
+
+    ![](https://i.imgur.com/1Au13b6.jpeg)
+
     Again, we double-click on the flight after we create it to modify the default payload, this time throwing in some GBU's into the mix for a little more impact.
+
+    ![](https://i.imgur.com/ccroNKu.jpeg)
 
     We frag a TARCAP flight to join the package to provide some protection against possible enemy air as well.
 
+    ![](https://i.imgur.com/gXkZAA7.jpeg)
+
     Crucially, we adjust the package TOT such that we are sure that our SA-3 strike mission would have done its job before any of the CAS elements get on station.
+
+    ![](https://i.imgur.com/CJUAgMg.jpeg)
 
 7.  Ok, now all our primary targets and missions are setup, we can set up some secondary and defensive missions.
     Clicking "AIR WING" pulls up a dialog showing all our assets, and the "Inventory" tab allows us to see at a glance all our unsed assets.
 
+    ![](https://i.imgur.com/cZJcJp2.jpeg)
+
+
 8.  Let's set up a BARCAP over the carrier.
     Right-click on carrier and use the package editor to frag a Tomcat BARCAP mission.
+
+    ![](https://i.imgur.com/Ek6zPvu.jpeg)
+
     Once the mission has been created, we can use adjust the "RACETRACK START" and "RACETRACK END" waypoints to adjust the geometry of the coverage.
+
+    ![](https://i.imgur.com/TTpCCjG.jpeg)
 
     We would probably want to frag a two more BARCAP missions, staring at T+00:20:00 and T+00:40:00, respectively, to ensure continuous coverage throughout the mission.
 
@@ -505,8 +528,11 @@ Here, we are going to build up the turn from scratch, though.
     We will typically want at least a recovery tanker (for flights to top up before landing on the carrier), and some mission support tankers (for flights to top up before they ingress, or for CAPs to refuel to extend their station time).
     Be aware that the AI will not behave for refueling, so all refueling is only to cater for human players.
 
-    We can right click on the carrier to frag refueling packages, and then adujust the tanker racetracks as needed.
+    We can right click on the carrier to frag refueling packages, and then adjust the tanker racetracks as needed.
 
+    ![](https://i.imgur.com/NyKhBhA.jpeg)
+    ![](https://i.imgur.com/hxKtK8P.jpeg)
+    
 11. Finally, let us arrange for "purchases" for the next turn.
     Here we would typically invest in replacing anticipated losses in addition to aircraft and vehicles that we want to carry out future operations.
 
