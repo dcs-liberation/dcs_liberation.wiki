@@ -413,6 +413,17 @@ We left-click on the Blue Control Point (base) next to the front line to call up
 
 ![](https://i.imgur.com/cazngXa.jpg)
 
+## "Purchasing" Replacement and New Forces for the Next Turn
+
+One final thing to do before proceeding: think about replacements for any forces we may lose in action during this turn, or to provide resources for more missions (or even mission types) the next turn.
+We see that our budget has been replenished somewhat:
+
+![](https://i.imgur.com/co0VvrE.jpg)
+
+This new "income" is based on various resources that we controlled in this turn (factories, oil fields, depots, etc.), and will vary from turn and turn as the the fortunes of war ebb and flow.
+
+We carry out this new force acquisition process as before -- left-clicking on a Control Point base or carrier, and "purchasing" units by clicking on the "+" key.
+
 ## Generating the Mission to Fly in DCS
 
 Before anything else, let us save the game in its current state so that we can always return to it if needed.
