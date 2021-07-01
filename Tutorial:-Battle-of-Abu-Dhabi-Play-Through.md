@@ -382,6 +382,8 @@ Here, we are going to build up the turn from scratch, though.
     The only reasons to change this from "Cold" is because of performance (some airfields can get buggy if many aircraft are on the taxiways at once) or timing.
     Here we are doing it for the latter: we want this mission up and running before any other flights are in the air.
 
+    ![](https://imgur.com/a/majbtHS)
+
     Clicking on "Create" will add the flight to the package.
     We could (and probably *should*) assign some sort of escort to this package, but we are going to ignore it for now.
 
