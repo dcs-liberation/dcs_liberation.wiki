@@ -10,6 +10,8 @@
 
 [4 - Setting up a custom Strike mission](https://github.com/dcs-liberation/dcs_liberation/wiki/Tutorial-04-:-Setting-up-a-custom-%22Strike%22-mission)
 
+[5 - "Battle of Abu Dhabi" Play Through Tutorial](https://github.com/dcs-liberation/dcs_liberation/wiki/Tutorial%3A-Battle-of-Abu-Dhabi-Play-Through)
+
 ## Manual
 
 [Mission Planning](Mission-planning)
