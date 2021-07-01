@@ -128,6 +128,8 @@
 
 Looking at the main interface of Liberation, we see a number of elements and panels.
 
+![](https://i.imgur.com/f4pbmiI.jpg)
+
 1.  This is the toolbar. From here we can create new campaigns, load saved ones, change the campaign and mission generation settings, etc.
 2.  This is our package window. Once we have planned some missions, we will see each package listed here.
 3.  This is our package flights window. Each package consists of one or more flights. For each package currently selected in the previous panel, the flights that make it up will be listed here.
@@ -139,6 +141,8 @@ Looking at the main interface of Liberation, we see a number of elements and pan
 ### The Map Window in Detail
 
 The main map window is what we will use primarily to visualize and plan our campaign.
+
+![](https://i.imgur.com/906NsC7.jpg)
 
 -   We can zoom in and out of the map by hovering over it and using our mouse scroll wheel.
     We can actually get some really nice terrain detail at the maximum zoom, allowing for some pretty fine-scale mission planning that exploits terrain.
