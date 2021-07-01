@@ -403,6 +403,16 @@ We can edit the routes of the flights, ours or AI, to exploit terrain features t
 
 ![](https://i.imgur.com/pbn6Kek.jpg)   
 
+## Setting the Front Line Stance
+
+Ultimately, success or failure in Liberation, as in the real world, comes from success or failure of the ground war.
+We can use our airpower to shape the battlespace in favor of the ground way in many ways, to a greater or lesser extent.
+But we can also change the style of ground war fought by setting the [front line stance](https://github.com/dcs-liberation/dcs_liberation/wiki/Frontline-Strategies-Stances).
+
+We left-click on the Blue Control Point (base) next to the front line to call up the asset manager, click on the Ground Forces HQ tab, and the use the drop box to select a  [front line stance](https://github.com/dcs-liberation/dcs_liberation/wiki/Frontline-Strategies-Stances).
+
+![](https://i.imgur.com/cazngXa.jpg)
+
 ## Generating the Mission to Fly in DCS
 
 Before anything else, let us save the game in its current state so that we can always return to it if needed.
