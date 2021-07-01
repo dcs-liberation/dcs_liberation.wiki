@@ -358,9 +358,9 @@ After we have selected all the settings and options you want, close the dialog b
 
     ![](https://i.imgur.com/wsJyKPH.jpeg)
 
-## Turn 1
+## Turn 1: Mission Planning
 
-Liberation works in the background for a while, crunches the numbers, and then gives us the entire plan for the next turn.
+Liberation works in the background for a while, crunches the numbers, and then shows us all the sorties, flights, and packages planned for the next turn.
 
 ![](https://i.imgur.com/4hrAJUs.jpg)    
 
@@ -403,17 +403,24 @@ We can edit the routes of the flights, ours or AI, to exploit terrain features t
 
 ![](https://i.imgur.com/pbn6Kek.jpg)   
 
-## Taking Off!
+## Generating the Mission to Fly in DCS
 
-Now we are all ready to fly the mission inside DCS with our fellow human and AI pilots!
+Before anything else, let us save the game in its current state so that we can always return to it if needed.
 
--   Before anything else, let us save the game in its current state so that we can always return to it if needed.
--   We click on the "Take Off" button in the toolbar on the upper right, and Liberation will generate a mission for us.
--   Liberation will create a file called "``liberation_nextturn.miz``" in our DCS saved missions directory (typically "``C:/Users/<Name>/Saved Games/DCS/Missions``").
--   Liberation then shows us window, indicating that it is now waiting for use to run and complete the mission in DCS.
+![](https://i.imgur.com/v6pN5IJ.jpg)   
+
+Then w click on the "Take Off" button in the toolbar on the upper right, and Liberation will generate a mission for us.
+
+![](https://i.imgur.com/OBcifEw.jpg)  
+
+Liberation will now  create a file called "``liberation_nextturn.miz``" in our DCS saved missions directory (typically "``C:/Users/<Name>/Saved Games/DCS/Missions``").
+Liberation then shows us a window, indicating that it is now waiting for use to run and complete the mission in DCS.
+
+![](https://i.imgur.com/NvTa5PS.jpg)  
 
 ## Flying the Mission in DCS
 
+Now, let us launch DCS so that we can actually fly the mission!
 Upon starting DCS, we will find the mission file located in the default Mission folder.
 When we load up the mission we will be offered all the client slots that we allocated during the Liberation planning phase.
 If we made sure to select "Player flights ignore TOT and spawn immediately" or our fragged start time is T+00:00:00, we will spawn in to our cockpit right away.
