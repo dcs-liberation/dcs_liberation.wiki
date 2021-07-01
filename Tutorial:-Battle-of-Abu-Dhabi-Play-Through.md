@@ -470,7 +470,7 @@ If we are unsatisfied with the outcome of the mission, ours or any other flights
 
 Once we have exited the mission, Liberation will automatically detect its completion, and it's dialog box will change to offer us chance to accept the results.
 (Note that we will have to Alt-Tab to switch focus to the Liberation window to see this dialog, especially if DCS is still running.)
-Here we can click on "Accept" if we are happy and want to proceed to the next turn, or just "Abort" if we want to try the same mission again (remembering that we need to click in "TAKE OFF" to generate the mission and get Liberation prepared to read the results).
+Here we can click on "Accept" if we are happy and want to proceed to the next turn, or just "Abort" if we want to try the same mission again (remembering that we need to click "TAKE OFF" to generate the mission and get Liberation prepared to read the results).
 
 If we accept the results of the mission by clicking on the appropriate button in the , then Liberation will present a summary of all the losses during the missions, including base capture events.
 Then these changes will be applied to the Liberation's version of the "world", new income generated is added to the budgets, and we are ready for the next turn!
