@@ -347,20 +347,35 @@ After we have selected all the settings and options you want, close the dialog b
     
     Once we have set up the human pilot assignments, we close the Air Wing dialog. 
 
-7.  We are now done with the Turn 0 and ready to begin the campaign!
-    Before doing anything else, though, let us quickly save the game in its current state, so that all our campaign setup does not get lost should something go wrong.
+7.  We are now done with the Turn 0 and *almost* ready to begin the campaign!
+    First, though, let us save the game in its current state, so that all our campaign setup does not get lost should something go wrong.
 
 
     ![](https://i.imgur.com/7mJoc8I.jpeg)
 
-    Now we click on "Begin Campaign" on the upper right hand corner of the Liberation window to proceed to Turn 1.
+8.  *Now* we click on "Begin Campaign" on the upper right hand corner of the Liberation window to proceed to Turn 1.
 
 
     ![](https://i.imgur.com/wsJyKPH.jpeg)
 
 ## Turn 1
 
-Now we are all ready to actually fly the mission inside DCS with our fellow human and AI pilots!
+Liberation works in the background for a while, crunches the numbers, and then gives us the entire plan for the next turn.
+
+![](https://i.imgur.com/4hrAJUs.jpg)    
+
+As noted above, the packages are listed in the Package window, with each package consisting of one or more flights with a particular objective. 
+All the routes for all the flights are shown with blue lines in the map window. 
+For each selected package, the flights that compose it show up in the Flights window below, and as we select the flight, its route gets highlighted in yellow.
+
+We can scroll down the package list till we find the packages that have human players assigned.
+
+![](https://i.imgur.com/gA502vM.jpg)  
+
+We see the number of Player Slots per package in the Packages window (1).
+Selecting a particular package shows the flights that make up the package listed in the Flights window, as well as the number of player slots in that flight (2).
+
+Now we are all ready to fly the mission inside DCS with our fellow human and AI pilots!
 
 -   Before anything else, let us save the game in its current state so that we can always return to it if needed.
 -   We click on the "Take Off" button in the upper right, and Liberation will generate a mission for us.
