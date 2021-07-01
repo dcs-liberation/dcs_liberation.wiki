@@ -10,13 +10,13 @@
 
     This will start the new game wizard.
 
-![](https://i.imgur.com/0R5s9bd.jpeg)
+    ![](https://i.imgur.com/0R5s9bd.jpeg)
 
     Click on "Next >" to continue.
 
 2.  The next page of the wizard will allow us to select a campaign as well as configure some context for the campaign.
 
-![](https://i.imgur.com/f4pbmiI.jpg)
+    ![](https://i.imgur.com/f4pbmiI.jpg)
 
     -   **Item 1**
 
