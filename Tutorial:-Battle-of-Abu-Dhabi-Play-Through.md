@@ -370,10 +370,20 @@ For each selected package, the flights that compose it show up in the Flights wi
 
 We can scroll down the package list till we find the packages that have human players assigned.
 
-![](https://i.imgur.com/gA502vM.jpg)  
+![](https://i.imgur.com/QLjUvol.jpg)  
 
-We see the number of Player Slots per package in the Packages window (1).
+We see the number of Player Slots per package in the Packages window (1): "DEAD PELICAN" and "DEAD PENGUIN".
+So, in this case, two DEAD packages (Destruction of Enemy Air Defenses -- strike against SAM targets) have been planned, each with one player slot assigned.
+
 Selecting a particular package shows the flights that make up the package listed in the Flights window, as well as the number of player slots in that flight (2).
+Here we see that the strike against PENGUIN has 2 Harriers fragged for the strike itself, 2 more Harriers to carry out SEAD (Suppression of Enemy Air Defenses, i.e. sending anti-radiation missiles toward the SAM controllers), while 2 Hornets have been fragged as fighter escort to protect the strike, with one player has assigned to the escort flight.
+
+The main map viewer now highlights the route of the selected flight in yellow (3).
+Note the map pins that show for each waypoint on the route of the selected flight (indicated by red arrows).
+We can adjust the route to our liking by clicking and dragging the pins.
+
+We can adjust the route of *any* flight, not just the player-assigned ones.
+
 
 Now we are all ready to fly the mission inside DCS with our fellow human and AI pilots!
 
