@@ -440,10 +440,16 @@ Here, we are going to build up the turn from scratch, though.
     ![](https://i.imgur.com/zg2kUaw.jpeg)
 
     Closing the package editor saves the package, and now we have two packages listed in our package listing: our earlier AEW&C package and the DEAD strike package.
+
+    ![](https://i.imgur.com/6NbrmQY.jpeg)
+
     Again, we can always edit the package composition by double-clicking them in the package list to call up the package editor, or the flights by double clicking them in the package editor.
 
     Before proceeding, let's adjust the strike package route.
     On the map, we see highlighted in yellow the route for the selected flight for the selected package.
+
+    ![](https://i.imgur.com/6QGH9zg.jpeg)
+
     The package is selected from the Packages window on the left, and the flight from the Flights window underneath it.
     The currently selected flights will have pins for each waypoint, with details on the altitude and timing for that way point.
     We can adjust any of these waypoints by dragging them.
@@ -452,9 +458,16 @@ Here, we are going to build up the turn from scratch, though.
     We almost certainly want to take out those ships eventually to give us access to that airspace, but for now we will adjust the route of the package to avoid them.
     We click and drag the "5 Egress" waypoint pin and move it such that the route goes further north.
 
+    ![](https://i.imgur.com/OHJoydH.jpeg)    
+
     Note that currently, we have to adjust the route of each flight in each package independently.
-    Above, we just edited the route of the the first flight in the package.
+    Here, we have just edited the route of the the first flight in the package.
+
+    ![](https://i.imgur.com/OHJoydH.jpeg)    
+
     We have to select the second flight in the Flight window on the left, and see then that *its* route gets highlighted in yellow (while the previous flight's route goes back to blue), and we get the waypoint pins show again, which, again, we can use to adjust the route to follow the first flight.
+
+    ![](https://i.imgur.com/HjGzf47.jpeg)   
 
 4.  Let's repeat the above to set up a DEAD strike against the second SA-6 site, again adjusting the route as needed.
 
