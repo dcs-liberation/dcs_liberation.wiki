@@ -142,6 +142,8 @@ Create a property for the objective definition with the value field set to any o
 * `comms`
 * `oil`
 * `derrick`
+* `village`
+* `allycamp`
 
 Each **structure** will generate its own income, not each **group**. This means that large groups of structures will generate large amounts of income. 
 
