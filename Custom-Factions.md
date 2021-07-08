@@ -249,3 +249,138 @@ Below is an example of a factions file :
 * *StraightFlushGenerator*
 * *HawkEwrGenerator*
 
+## Annex 4 - Possible Aircraft
+
+* *A-4E Skyhawk*
+* *A-10A Thunderbolt II*
+* *A-10C Thunderbolt II (Suite 7)*
+* *A-10C Thunderbolt II (Suite 3)*
+* *A-20G Havoc*
+* *Boston Mk.III*
+* *A-50*
+* *AH-1J SeaCobra*
+* *AH-1W SuperCobra*
+* *AH-64A Apache*
+* *AH-64D Apache Longbow*
+* *AJS-37 Viggen*
+* *An-26B*
+* *An-30M*
+* *AV-8B Harrier II Night Attack*
+* *B-1B Lancer*
+* *B-17G Flying Fortress*
+* *Fortress Mk.III*
+* *B-52H Stratofortress*
+* *Bf 109 K-4 Kurf\xFCrst*
+* *C-17A*
+* *C-101CC Aviojet*
+* *C-130*
+* *CH-47D*
+* *CH-53E*
+* *E-2C Hawkeye*
+* *E-3A*
+* *F-4E Phantom II*
+* *F-4EJ Kai Phantom II*
+* *F-4F Phantom II*
+* *Phantom F.3*
+* *F-5E Tiger II*
+* *F-14A Tomcat (Block 135-GR Late)*
+* *F-14B Tomcat*
+* *F-15C Eagle*
+* *F-15J Eagle*
+* *F-15E Strike Eagle*
+* *F-16A*
+* *F-16CM Fighting Falcon (Block 50)*
+* *F-2A*
+* *F-22A Raptor
+* *F-86F Sabre*
+* *F-117A Nighthawk*
+* *F/A-18C Hornet (Lot 20)*
+* *EF-18A+ Hornet*
+* *CF-188 Hornet*
+* *Fw 190 A-8 Anton*
+* *Fw 190 D-9 Dora*
+* *C-130J-30 Super Hercules*
+* *I-16 Ishak*
+* *IL-76MD*
+* *IL-78M*
+* *J-11A Flanker-L*
+* *JAS 39 Gripen A/G*
+* *JAS 39 Gripen*
+* *FC-1 Fierce Dragon*
+* *JF-17 Thunder*
+* *Ju 88 A-4*
+* *Ka-50 Hokum*
+* *KC-135 Stratotanker*
+* *KC-130*
+* *KC-135 Stratotanker MPRS*
+* *KJ-2000*
+* *L-39ZA Albatros*
+* *Mirage 2000C*
+* *Mi-8MTV2 Hip*
+* *Mi-24P Hind-F*
+* *Mi-24V Hind-EMi-24V Hind-E*
+* *Mi-26*
+* *Mi-28N Havoc*
+* *MiG-15bis Fagot*
+* *J-6A*
+* *MiG-19P Farmer-B*
+* *J-7B*
+* *MiG-21bis Fishbed-N*
+* *MiG-23ML Flogger-G*
+* *MiG-23MLD Flogger-K*
+* *MiG-25PD Foxbat-E*
+* *MiG-25RBT Foxbat-B*
+* *MiG-27K Flogger-J2*
+* *MiG-29A Fulcrum-A*
+* *MiG-29G Fulcrum-A*
+* *MiG-29S Fulcrum-C*
+* *MiG-31 Foxhound*
+* *Mirage 2000-5*
+* *MQ-9 Reaper*
+* *OH-58D Kiowa Warrior*
+* *P-47D-30 Thunderbolt (Late)*
+* *Thunderbolt Mk.II (Mid)*
+* *P-47D-30 Thunderbolt (Early)*
+* *Thunderbolt Mk.II (Early)*
+* *P-47D-40 Thunderbolt*
+* *Thunderbolt Mk.II (Late)*
+* *Mustang Mk.IV (Late)*
+* *P-51D-30-NA Mustang*
+* *Mustang Mk.IV (Early)*
+* *P-51D-25-NA Mustang*
+* *RQ-1A Predator*
+* *S-3B Tanker*
+* *S-3B Viking*
+* *SA 342L Gazelle*
+* *Gazelle AH.1*
+* *SA 342M Gazelle*
+* *SA342Minigun*
+* *SA 342M Gazelle Mistral*
+* *SH-60B Seahawk*
+* *Spitfire LF Mk IX*
+* *Spitfire LF Mk IX (Clipped Wings)*
+* *Su-17M4 Fitter-K*
+* *Su-22M4 Fitter-K
+* *Su-24M Fencer-D*
+* *Su-24MK Fencer-D*
+* *Su-24MR*
+* *Su-25 Frogfoot*
+* *Su-25T Frogfoot*
+* *Su-27 Flanker-B*
+* *Su-30 Flanker-C*
+* *Su-30MKK Flanker-G*
+* *J-15 Flanker X-2*
+* *Su-33 Flanker-D*
+* *Su-34 Fullback*
+* *Su-57 Felon*
+* *Tornado GR4*
+* *Tornado IDS*
+* *Tu-22M3 Backfire-C*
+* *Tu-95MS Bear-H*
+* *Tu-142 Bear-F*
+* *Tu-160 Blackjack*
+* *UH-1D Iroquois*
+* *UH-1H Iroquois*
+* *UH-60A*
+* *WingLoong-I*
+* *Yak-40*
