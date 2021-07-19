@@ -9,6 +9,7 @@ proceed to X:\DCS World OpenBeta\WebGUI
 
 double click index.html to open the webui on your default web browser! 
 
+Thanks to Mike and Decho on Discord
 
 bat file download via mediafire 
 https://www.mediafire.com/file/pfjh1gfsnisvi1u/dcs-server.bat/file
