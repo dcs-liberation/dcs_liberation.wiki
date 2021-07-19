@@ -100,3 +100,14 @@ Then download the `state.json` file on the mission computer, and enter it in dcs
 ![](https://i.imgur.com/Izml39p.jpg)
 
 If the "Waiting for mission completion" window is not visible anymore (you may have closed it, or the program), simply click the "Take off" button again.
+
+
+## Dedicated Server set up without DCS server files
+
+First download a premade .bat file and move it to "X:\DCS World OpenBeta\bin"
+https://www.mediafire.com/file/pfjh1gfsnisvi1u/dcs-server.bat/file
+
+To Start the server simply double click the .bat file provided, Which will now open an instance of dcs and it will stay on the "DCS" splash screen which is normal.
+
+to manage you server simply go to "G:\DCS World OpenBeta\WebGUI" and open "index.html" which now will open the WebUI server manager on your default internet browser. 
+
