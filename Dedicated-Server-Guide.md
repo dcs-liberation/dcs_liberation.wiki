@@ -108,7 +108,8 @@ First download a premade .bat file and move it to "X:\DCS World OpenBeta\bin"
 https://www.mediafire.com/file/pfjh1gfsnisvi1u/dcs-server.bat/file
 
 Don't wish to download? no problem!
-1. create a text file name it something on the lines of "DCS server start.bat" or which ever you prefer but make sure you edit the type of file by inserting .bat instead of "x.txt"  should look on the lines of "x.bat"
+1. create a text file name it something on the lines of "DCS server start.bat" or which ever you prefer but make sure you edit the type of file by 
+   inserting .bat instead of "x.txt"  should look on the lines of "x.bat"
 2. open text file and copy and paste this code (no quotes) "DCS.exe --server --norender -w DCS.server1" and hit save. 
 3. drag the just now created file in the same directory stated above "X:\DCS World OpenBeta\bin" and follow instructions below. 
 
