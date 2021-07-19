@@ -107,7 +107,7 @@ If the "Waiting for mission completion" window is not visible anymore (you may h
 First download a premade .bat file and move it to "X:\DCS World OpenBeta\bin"
 https://www.mediafire.com/file/pfjh1gfsnisvi1u/dcs-server.bat/file
 
-To Start the server simply double click the .bat file provided, Which will now open an instance of dcs and it will stay on the "DCS" splash screen which is normal.
+To Start the server simply double click the .bat file provided, which will now open an instance of dcs and it will stay on the "DCS" splash screen which is normal.
 
 to manage your server simply go to "G:\DCS World OpenBeta\WebGUI" and open "index.html" which now will open the WebUI server manager on your default internet browser. 
 
