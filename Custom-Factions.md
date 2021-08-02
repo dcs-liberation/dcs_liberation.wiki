@@ -219,6 +219,8 @@ Below is an example of a factions file :
 * *SA20Generator* (Requires High Digit Sam Mode)
 * *SA20BGenerator* (Requires High Digit Sam Mode)
 * *SA23Generator* (Requires High Digit Sam Mode)
+* *NasamBGenerator*
+* *NasamCGenerator*
 
 ## Annex 2 - Possible Navy group generators
 
