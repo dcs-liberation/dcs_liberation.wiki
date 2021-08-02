@@ -250,6 +250,7 @@ Below is an example of a factions file :
 * *SnowDriftGenerator*
 * *StraightFlushGenerator*
 * *HawkEwrGenerator*
+* *TinShieldGenerator*
 
 ## Annex 4 - Possible Aircraft
 
