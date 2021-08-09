@@ -1,4 +1,4 @@
-**For DCS Liberation 3.0 the campaign version is 8.0.**
+**For DCS Liberation 4.1 the campaign version is 8.0.**
 
 Campaigns in DCS Liberation can be modified using the mission editor. Each campaign is defined by a JSON file to provide metadata, and a DCS mission file (`.miz` file) to set up the theater.
 
