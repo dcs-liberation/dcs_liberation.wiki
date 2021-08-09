@@ -8,7 +8,7 @@ Given the wide amount of differences between systems, it will take some trial an
 
 Enabling "Culling of distant units" in the Mission Generator settings can improve performance by removing some distant units from the game.
 
-![Picture of culling options](https://i.imgur.com/g7rY3A9.png)
+![Picture of culling options](https://i.imgur.com/sDfpF5f.jpg)
 
 
 Distant unit culling removes all ground units (including buildings) that are beyond the set range from any culling exclusion zone. These culling exclusion zones are placed:
