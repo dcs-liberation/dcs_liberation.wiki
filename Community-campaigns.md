@@ -8,6 +8,7 @@ Syria | Invasion of Israel | 4.1 | Dank Williams | Syrian invasion of Israel dur
 Persian Gulf | Battle of Hormuz | 4.0 | Kea | Join a coalition of Western allies in a modern campaign to retake control of the Hormuz Strait following a small nuclear strike by Iran against the UAE.  | https://drive.google.com/drive/folders/1KKshtuu9upAmF5z6pGHbMCrFVc13FlJ2?usp=sharing
 Syria | Operation Syrian Salvation | 4.0 | CptBean | Protect the border crossing of Bab-Al Hawa from the Syrian Government, and relieve the country from their oppression by taking the fight all the way to Damascus, with the support of members from CJTF - Operation Inherent Resolve!| [Operation_Syrian_Salvation.zip](https://github.com/dcs-liberation/dcs_liberation/files/6824917/Operation_Syrian_Salvation.zip)
 Syria | Task Force Thunder | 4.1 | Sith1144 | US Invasion of Syria from Iraq and the Mediterranean. Based on Combat Mission: Shock Force. Comes with a custom Syria 2008 faction. | [Task Force Thunder.zip](https://github.com/dcs-liberation/dcs_liberation/files/6961313/Task.Force.Thunder.zip)
+Syria | All Along the Orontes | 4.1 | Sith1144 | Fictional campaign. Drive from Lebanon towards Homs, then follow the Orontes river north, then turn south at its mouth and besiege Latakia. Made to be helicopter-friendly.| [All_Along_the_Orontes.zip](https://github.com/dcs-liberation/dcs_liberation/files/6961403/All_Along_the_Orontes.zip)
 
 You can (with some effort) use GitHub for file uploads:
 
