@@ -81,7 +81,10 @@ The LOCALAPPDATA=. environment variable will result in settings files being put 
 
 You can run DCS Liberation from source with this configuration: (Adapt it to your env)
 
+TODO: Update pycharm screenshot.
+<!---
 ![](https://imgur.com/oXRAZpz.png)
+-->
 
 ## Type checkers and linters
 
