@@ -63,7 +63,9 @@ If you're using PyCharm, you can configure the project to use your virtualenv in
 
 Set up your virtual env (described above), activate your env, then:
 
+```
 PYTHONPATH=. python ./qt_ui/main.py
+```
 
 ### OS X terminal
 
