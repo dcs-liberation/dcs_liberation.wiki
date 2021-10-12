@@ -197,6 +197,7 @@ Below is an example of a factions file :
 * *FlakGenerator*
 * *SA2Generator*
 * *SA3Generator*
+* *SA5Generator*
 * *SA6Generator*
 * *SA8Generator*
 * *SA9Generator*
