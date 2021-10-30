@@ -2,4 +2,4 @@ The latest build of the development branch can be found [here](https://github.co
 
 **This is a development branch. Sometimes we break things, and plenty of things will be works in progress. Save games may not work across builds, and you should back up any save games you don't want to lose before loading them with a development build.**
 
-The latest builds of the 4.x release can be found [here](https://github.com/dcs-liberation/dcs_liberation/actions/workflows/build.yml?query=branch%3Adevelop-4.x+event%3Apush). Unlike the main branch, saves _should_ remain compatible with saves from prior versions of 4.x. However, check the date of the build before downloading, as the build on this page may be older than the released version.
+The latest builds of the 5.x release can be found [here](https://github.com/dcs-liberation/dcs_liberation/actions/workflows/build.yml?query=branch%3Adevelop-5.0+event%3Apush). Unlike the main branch, saves _should_ remain compatible with saves from prior versions of 5.x. However, check the date of the build before downloading, as the build on this page may be older than the released version.
