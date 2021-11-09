@@ -5,7 +5,7 @@
 You have two choices, either download a stable or a preview release:
 
 1. [Stable release](https://github.com/dcs-liberation/dcs_liberation/releases)
-2. [Preview release](https://github.com/dcs-liberation/dcs_liberation/actions/workflows/build.yml)
+2. [Preview release](https://github.com/dcs-liberation/dcs_liberation/wiki/Preview-builds)
 
 #
 ## Installation:
