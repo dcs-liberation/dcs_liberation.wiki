@@ -45,7 +45,7 @@ Theater configuration - choose your campaign/map and start date
 1. Choose your campaign (implies the DCS map)
 2. Campaign author & remarks
 3. Performance impact
-4. Invert the factions starting positions
+4. Invert Map - Inverts the factions starting positions
 5. Time period / starting date (start date will affect weapon availability if turned on via options at a later stage)
 
 
