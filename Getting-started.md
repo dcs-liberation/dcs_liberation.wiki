@@ -105,7 +105,7 @@ The list of available squadrons is affected by the following factors:
 * Chosen faction
 * Available squadrons (custom & auto generated)
 
-See (tbd <linkToSquadrons>) for more detailed information on squadrons
+See [squadrons](https://github.com/dcs-liberation/dcs_liberation/wiki/Squadrons-and-pilots) for more detailed information on pilots & squadrons
 
 
 If you are happy with your choices, close the squadrons window and trigger the campaign generation.
