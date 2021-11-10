@@ -1,5 +1,3 @@
-09.11.2021: **The tutorial is out of date for DCS Liberation >= 3.0. updates pending**
-
 # How to get DCS Liberation?
 ## Download:
 You have two choices, either download a stable or a preview release:
