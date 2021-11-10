@@ -137,7 +137,7 @@ You can **right** click on a friendly airbase to open the mission planning dialo
 
 You can **left** click on an enemy airbase to open the airfield dialogue
 - *Intel* - Attack airfield
-- *Departing convoys* - show departing convoys and order an attack that them
+- *Departing convoys* - show departing convoys and order an attack on them
 
 ### FOB
 
