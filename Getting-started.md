@@ -3,7 +3,7 @@
 You have two choices, either download a stable or a preview release:
 
 1. [Stable release](https://github.com/dcs-liberation/dcs_liberation/releases)
-2. [Preview builds](https://github.com/dcs-liberation/dcs_liberation/wiki/Preview-builds)
+2. [Preview builds](Preview-builds)
 
 #
 ## Installation:
@@ -27,16 +27,23 @@ If you don't, DCS will load the file before it is changed and DCS Liberation wil
 #
 # Start your first campaign 
 
+### New Game
+
 In the top left corner, click on **File** --> **New Game** to start the new campaign wizard.
 
 ![New Game screenshot](https://user-images.githubusercontent.com/67376231/140951212-056c6ff1-21f0-47f8-8846-d3698c4af6c6.png)
 
-Click on next to start campaign configuration :
+#
+### Introduction
+
+Click on next to start campaign configuration
 
 ![New game wizard](https://user-images.githubusercontent.com/67376231/140951605-5f377f3f-055d-4636-91e5-f63daa6066aa.png)
 
+#
+### Theater configuration
 
-Theater configuration - choose your campaign/map and start date
+Choose your campaign/map and start date
 
 ![Theater configuration](https://user-images.githubusercontent.com/67376231/140952505-bc3dbcc3-2cea-4cf9-b5a2-9fbd9c583c7a.png)
 
@@ -46,11 +53,15 @@ Theater configuration - choose your campaign/map and start date
 4. Invert Map - Inverts the factions starting positions
 5. Time period / starting date (start date will affect weapon availability if turned on via options at a later stage)
 
+#
+### Faction selection
 
 Choose your faction, and the enemy faction. Based on the campaign configuration, either chose the authors intended, or select any faction of your choosing.
 
 ![Faction selection](https://user-images.githubusercontent.com/67376231/140954024-397020b8-ce3f-4c67-b99b-6b71da71f205.png)
 
+#
+### Generator options
 
 Select any additional generation options you'd like to use. Note that the supercarrier option can be enabled or disabled later in the game settings.
 
@@ -67,12 +78,14 @@ Mod settings:
 * If you want any of these mods considered during your campaign generators, please select accordingly
 * You are required to have the selected mods already installed and operational prior to DCS Liberation campaign generation
 
+#
+### Difficulty and economy options
 
 ![Difficulty and economic options](https://user-images.githubusercontent.com/67376231/140956004-d4967da9-66ea-454f-a2ef-4e34eaf7d08f.png)
 
 Economy options:
-* Player income multiplier - defines the multiplier of the player per-round income which depends on the type and number of [objectives](https://github.com/dcs-liberation/dcs_liberation/wiki/Custom-Campaigns#objective-locations) held
-* Enemy income multiplier - defines the multiplier of the enemies per-round income which depends on the type and number of [objectives](https://github.com/dcs-liberation/dcs_liberation/wiki/Custom-Campaigns#objective-locations) held
+* Player income multiplier - defines the multiplier of the player per-round income which depends on the type and number of [objectives](Custom-Campaigns#objective-locations) held
+* Enemy income multiplier - defines the multiplier of the enemies per-round income which depends on the type and number of [objectives](Custom-Campaigns#objective-locations) held
 * Player starting budget - amount of available money at the beginning of the campaign, to procure aircraft / ground units 
 * Enemy starting budget - amount of available money at the beginning of the campaign, to procure aircraft / ground units
 
@@ -87,15 +100,15 @@ _the system currently will spend 50% on aircraft and 50% on ground unit purchase
 
 Adjust difficulty and economic options as desired. Increasing enemy income and budget can increase the campaign difficulty, while reducing it can improve mission performance by reducing the number of units that the enemy can use at once.
 
-The player assists section allows the player to enable automatic economic management for their faction so they can focus on other aspects of the campaign. These options can be toggled later in the game settings. These options are described in detail in [the manual](https://github.com/Khopa/dcs_liberation/wiki/Auto-purchase-options).
+The player assists section allows the player to enable automatic economic management for their faction so they can focus on other aspects of the campaign. These options can be toggled later in the game settings. These options are described in detail in [the manual](Auto-purchase-options).
 
-
-Conclusion
+#
+### Conclusion
 
 ![image](https://user-images.githubusercontent.com/67376231/140957674-45cfd319-a2dc-4f96-b109-4bf6c0387b77.png)
 
-
-Air Wing Configuration aka Squadrons
+#
+### Air Wing Configuration aka Squadrons
 
 ![Squadrons](https://user-images.githubusercontent.com/67376231/140958086-897dab55-f9e7-43a7-87fe-703afa32bf9e.png)
 
@@ -104,8 +117,9 @@ The list of available squadrons is affected by the following factors:
 * Chosen faction
 * Available squadrons (custom & auto generated)
 
-See [squadrons](https://github.com/dcs-liberation/dcs_liberation/wiki/Squadrons-and-pilots) for more detailed information on pilots & squadrons
+See [squadrons](Squadrons-and-pilots) for more detailed information on pilots & squadrons
 
+#
 
 If you are happy with your choices, close the squadrons window and trigger the campaign generation.
 
