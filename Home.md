@@ -1,6 +1,6 @@
-Welcome to the DCS Liberation wiki!
+![Logo](https://camo.githubusercontent.com/ecf9838babf2252f0067393d57a1aeaccaba238877b4753eb59133d117febd03/68747470733a2f2f692e696d6775722e636f6d2f63326b313845312e706e67)
 
-# What is DCS Liberation Campaign?
+# What is DCS: Liberation Dynamic Campaign?
 
 In it's essence, it's a DCS mission generator, consisting of the following building blocks:
 
