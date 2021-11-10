@@ -2,7 +2,7 @@
 
 [Getting Started](Getting-started)
 
-1. [DCS Liberation UI](https://github.com/dcs-liberation/dcs_liberation/wiki/DCS-Liberation-UI)
+1. [DCS Liberation UI](Tutorial-UI)
 2. [Turn Zero](https://github.com/dcs-liberation/dcs_liberation/wiki/Turn-Zero)
 3. [First operation](https://github.com/dcs-liberation/dcs_liberation/wiki/First-operation)
 4. [Setting up a custom Strike mission](https://github.com/dcs-liberation/dcs_liberation/wiki/Setting-up-a-custom-Strike-mission)
