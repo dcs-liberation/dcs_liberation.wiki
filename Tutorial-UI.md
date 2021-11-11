@@ -30,7 +30,7 @@ Buttons from left to right
 Displays information about ...
 - selected factions
 - current turn number including date and time
-- weather forcast
+- weather forecast
 
 #
 ### 3 - Actions panel 
@@ -58,7 +58,7 @@ Lets you ...
 
 read the information given in this dialogue carefully
 
-3 - Info Panel / Event Message Panel : Important informations about the campaign progression will be logged here.
+3 - Info Panel / Event Message Panel : Important information about the campaign progression will be logged here.
 
 #
 ### 5 - Planning panel
@@ -94,7 +94,7 @@ Package aka Mission types
 
 ![Map and Overlays](https://user-images.githubusercontent.com/67376231/141206019-417edc37-cac3-4d1d-8c7a-39f833e8d593.png)
 
-Here you can see the campaign map with the following elemtens
+Here you can see the campaign map with the following elements
 - A - Ruler
 - B - Overlays
 - C - Display filters
@@ -151,7 +151,7 @@ You can **left** click on a friendly FOB to open FOB management dialogue
 - buy/sell ground units (HQ static defences)
 - buy/sell rotorwing aircraft (Heliport)
 - initiate unit transfers
-- **IF** he FOB is the control point closest to the frontline, you can set the frontline ground units stance, e.g. defining their speed of advancement
+- **IF** the FOB is the control point closest to the frontline, you can set the frontline ground units stance, e.g. defining their speed of advancement
 
 Lines to and from a FOB:
 - red line indicates route to the frontline
