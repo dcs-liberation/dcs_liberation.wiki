@@ -61,11 +61,11 @@ Lets you ...
 #
 ### 5 - Planning panel
 
-Here you can add/remove/edit packages and flights of various types
+Here you can edit/remove packages and flights of various types
 
-![Packages planing](https://user-images.githubusercontent.com/67376231/141204682-51a70759-5f19-48ec-b833-40f2d94d4e70.png)
+![Packages planning](https://user-images.githubusercontent.com/67376231/141204682-51a70759-5f19-48ec-b833-40f2d94d4e70.png)
 
-![Flights planing](https://user-images.githubusercontent.com/67376231/141204631-dcdd581f-21c9-445b-b19f-c0bfbc98ba01.png)
+![Flights planning](https://user-images.githubusercontent.com/67376231/141204631-dcdd581f-21c9-445b-b19f-c0bfbc98ba01.png)
 
 *Check out the details on available [task types](Mission-planning#task-types)*
 
