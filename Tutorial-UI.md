@@ -32,6 +32,8 @@ Displays information about ...
 - current turn number including date and time
 - weather forcast
 
+*pro tip: If you mouse hover over the weather forecast, you will get information about the cloud base altitude*
+
 #
 ### 3 - Actions panel 
 
