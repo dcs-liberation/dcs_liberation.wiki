@@ -156,7 +156,7 @@ You can **left** click on a friendly FOB to open FOB management dialogue
 - buy/sell ground units (HQ static defences)
 - buy/sell rotorwing aircraft (Heliport)
 - initiate unit transfers
-- **IF** he FOB is the control point closest to the frontline, you can set the frontline ground units stance, e.g. defining their speed of advancement
+- **IF** he FOB is the control point closest to the frontline, you can set the [frontline ground units stance](Frontline-Strategies-Stances), e.g. defining their speed of advancement
 
 Lines to and from a FOB:
 - red line indicates route to the frontline
