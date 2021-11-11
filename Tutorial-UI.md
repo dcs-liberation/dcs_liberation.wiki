@@ -5,10 +5,10 @@ Now that you have started a new campaign, let's go through the UI to get an unde
 
 ![Overview-numbered](https://user-images.githubusercontent.com/67376231/141204221-fb9ed33d-9eb9-413e-bdd8-47fd88676be3.png)
 
+*use browser zoom function to see all details on the picture above*
+
 #
 ### 1 - Toolbar
-
-Here you can start a new campaign, or save the current one
 
 ![Toolbar](https://user-images.githubusercontent.com/67376231/141199508-8c5bc375-8ba9-47f1-ab08-7f17cd471cd1.png)
 
@@ -48,7 +48,7 @@ Provides access to ...
 ![Turn panel](https://user-images.githubusercontent.com/67376231/141202526-65f53aaa-acd9-4bc5-bf0e-ca711d7ab986.png)
 
 Lets you ...
-- check the number of maximum human players, as set up
+- check the number of available human player slots, as set up via the [planning panel](#5---planning-panel)
 - *Pass turn* - skip turn
 - *Take off* - opens the mission dialogue
 
@@ -56,9 +56,7 @@ Lets you ...
 
 ![Mission dialogue](https://user-images.githubusercontent.com/67376231/141202987-6a9c4746-e6f8-4d7c-bfc8-b274cfc5ed1e.png)
 
-read the information given in this dialogue carefully
-
-3 - Info Panel / Event Message Panel : Important informations about the campaign progression will be logged here.
+*Read the information given in this dialogue carefully!*
 
 #
 ### 5 - Planning panel
@@ -69,25 +67,7 @@ Here you can add/remove/edit packages and flights of various types
 
 ![Flights planing](https://user-images.githubusercontent.com/67376231/141204631-dcdd581f-21c9-445b-b19f-c0bfbc98ba01.png)
 
-Package aka Mission types
-  - Anti-ship
-  - BAI
-  - BARCAP
-  - CAS
-  - DEAD
-  - Escort
-  - Intercept
-  - OCA/Aircraft
-  - OCA/Runway
-  - SEAD
-  - SEAD Escort
-  - Strike
-  - Fighter sweep
-  - TARCAP
-  - AEWC
-  - Transport
-  - Refueling
-  - Ferry
+*Check out the details on available [task types](Mission-planning#task-types)*
 
 #
 ### 6 - Map & Overlays
@@ -95,9 +75,9 @@ Package aka Mission types
 ![Map and Overlays](https://user-images.githubusercontent.com/67376231/141206019-417edc37-cac3-4d1d-8c7a-39f833e8d593.png)
 
 Here you can see the campaign map with the following elemtens
-- A - Ruler
-- B - Overlays
-- C - Display filters
+- A - *Ruler* - meassure distances, similar to the DCS F10 map feature
+- B - *Overlays* - enable/disable various overlays as shown below
+- C - *Display filters* - enable/disable various filters
 
 #### Overlays
 
