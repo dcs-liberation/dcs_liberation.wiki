@@ -41,7 +41,7 @@ Map   |         Name             | Last included in
 Syria | Inherent Resolve         | 3.0.0
 Syria | Operation Atilla         | 4.0.0
 Syria | Russian Intervention     | 4.0.0
-
+Syria | Humble Helper            | 4.1.1
 
 ## Becoming a campaign maintainer
 
