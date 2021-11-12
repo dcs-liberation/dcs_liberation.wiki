@@ -21,7 +21,6 @@ Persian Gulf | Battle for the UAE | @Mustang-25
 Persian Gulf | Road to Dubai | @docofmur
 Syria | Battle for Golan Heights | @Khopa
 Syria | Full Map | @RoleplayingPleb
-Syria | Humble Helper | @Sir-Headiii
 Syria | Operation Allied Sword | @sgtfuzzle17
 Syria | Operation Black Ball | @sgtfuzzle17
 Syria | Operation Mole Cricket 2010 | @Mustang-25
