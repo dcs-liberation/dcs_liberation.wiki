@@ -38,10 +38,10 @@ These campaigns are broken and have no owner to fix them, so they have been remo
 
 Map   |         Name             | Last included in
 ---   |         ---              | ---
+Syria | Humble Helper            | 4.1.1
 Syria | Inherent Resolve         | 3.0.0
 Syria | Operation Atilla         | 4.0.0
 Syria | Russian Intervention     | 4.0.0
-Syria | Humble Helper            | 4.1.1
 
 ## Becoming a campaign maintainer
 
