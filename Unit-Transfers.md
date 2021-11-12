@@ -2,9 +2,17 @@
 
 Air units can currently only be transferred by assigning them to a mission and setting their arrival airbase to their new location. Units will relocate to their arrival airbase for the next turn regardless of where they land.
 
-# Transferring Ground Units
+**This feature is new in DCS Liberation 5.0.**
 
-**This feature is new in DCS Liberation 3.0.**
+In Liberation 5.0, squadrons can be transferred through the Air Wing pane by double-clicking on a squadron.
+
+![](https://i.imgur.com/a4KU76h.jpg)
+
+The transfer destination can then be selected from the pulldown menu at the bottom of the pane.
+
+![](https://i.imgur.com/1fX0Lef.jpg)
+
+# Transferring Ground Units
 
 Ground units can be moved between bases following the available transit routes. Transfers move along the transit route toward their destination at a speed of one control point per turn.
 
