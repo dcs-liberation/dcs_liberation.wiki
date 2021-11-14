@@ -8,7 +8,7 @@ You have two choices, either download a stable or a preview release:
 #
 ## Installation:
 
-1. Extract the zip file to a new directory. DCS Liberation does not need to be separately installed; the extracted directory _is_ your DCS Liberation install. This can be extracted anywhere, but it should be a directory that you can access without Administrator privileges to ensure that Liberation runs correctly.
+1. Extract the zip file to any directory. This _will be_ the install directory. It should preferably be a directory that's accessible without requiring Administrator privileges. Otherwise, in the shortcut's compatibility tab, select "Run this program as an administrator". 
 2. Then launch `liberation_main.exe` to launch DCS Liberation.
 
 First launch splash screen
@@ -56,7 +56,7 @@ Choose your campaign/map and start date
 #
 ### Faction selection
 
-Choose your faction, and the enemy faction. Based on the campaign configuration, either chose the authors intended, or select any faction of your choosing.
+You can use the default factions shown (what the author intended) or choose your Player and Enemy factions. Note that the list of available aircraft is what's available for the campaign designer and not necessarily what will be available in the campaign.
 
 ![Faction selection](https://user-images.githubusercontent.com/67376231/140954024-397020b8-ce3f-4c67-b99b-6b71da71f205.png)
 
