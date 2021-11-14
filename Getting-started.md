@@ -79,9 +79,9 @@ Mod settings:
 * You are required to have the selected mods already installed and operational prior to DCS Liberation campaign generation
 
 #
-### Difficulty and economy options
+### Difficulty and automation options
 
-![Difficulty and economic options](https://user-images.githubusercontent.com/67376231/140956004-d4967da9-66ea-454f-a2ef-4e34eaf7d08f.png)
+![Difficulty and automation options](https://user-images.githubusercontent.com/67376231/140956004-d4967da9-66ea-454f-a2ef-4e34eaf7d08f.png)
 
 Economy options:
 - *Player income multiplier* - defines the multiplier of the player per-round income which depends on the type and number of [objectives](Custom-Campaigns#objective-locations) held
@@ -98,7 +98,7 @@ Player assists:
 *The system currently will spend 50% on aircraft and 50% on ground unit purchases*
 
 
-Adjust difficulty and economic options as desired. Note that increasing Player/Enemy income can result in the campaign becoming busier as more units such as aircraft and vehicles will appear during play. If this affects FPS, try reducing the income multipliers. 
+Adjust difficulty and economy options as desired. A greater budget and income multiplier for the enemy will increase campaign difficulty. Note that more purchasing power can result in the campaign becoming busier as more units such as aircraft and vehicles appear during play. If this affects FPS, try reducing the income multipliers. 
 
 The player assists section allows the player to enable automatic economic management for their faction so they can focus on other aspects of the campaign. These options can be toggled later in the game settings. These options are described in detail in [the manual](Auto-purchase-options).
 
