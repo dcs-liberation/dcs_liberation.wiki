@@ -127,7 +127,7 @@ At **Gazipasa** we would like to cover the following mission types:
 
 That automatically rules out the placement of any combat focused aircraft/squadron.
 
-The example below also shows, that even if an aircraft is defined, that is not available to the chosen faction, the planer will look for the best suiting airframe and place it.
+The example below also shows, that even if an aircraft is defined, that is not available to the chosen faction, the planner will look for the best suiting airframe and place it.
 
 #
 #### Gazipasa
@@ -186,7 +186,7 @@ The same patterns apply to the last two player owned control points, **FOB Bozdo
         - UH-1H Iroquois
 ```
 
-Since both FOBs have Heliports, even w/o the defintion of a specific aircraft, the planer would onlyhave rotorwing aircraft availble to fill the set mission types.
+Since both FOBs have Heliports, even w/o the defintion of a specific aircraft, the planner would only have rotorwing aircraft availble to fill the set mission types.
 
 UH-1H Iroquois
 ![image](https://user-images.githubusercontent.com/67376231/141744056-fe2cb453-aeb3-4060-b07f-7a70ed79ec9d.png)
