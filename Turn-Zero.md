@@ -17,7 +17,7 @@ For better illustration, the corresponding files will be shown as well
 - [Faction configuration](#Faction-configuration)
 - [Squadron example](#Squadron-example)
 
-_Pro tip: for more information on the format, go to [custom campaings](Custom-campaigns)_
+_Pro tip: for more information on the format, go to [custom campaigns](Custom-campaigns)_
 
 #
 As shown in the campaign example below, the author designed it around a specific map/region/timeline and factions, to create the desired scenario.
