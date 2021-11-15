@@ -22,7 +22,7 @@ _Pro tip: for more information on the format, go to [custom campaings](Custom-ca
 #
 As shown in the campaign example below, the author designed it around a specific map/region/timeline and factions, to create the desired scenario.
 
-Players have full freedom, changing those, but will have to handle the consequences of their choices.
+Players have full freedom to change those, but will have to handle the consequences of their choices.
 
 Default factions define the general availibilty of **aircraft** for a campaign. However, the final list of aircraft shown in the _Air Wing Configuration_ dialogue depends on a few things.
 
