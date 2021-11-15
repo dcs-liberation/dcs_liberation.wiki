@@ -11,8 +11,8 @@ Select a campaign / theater
 
 As shown on the screenshot, the campaign author set a few defaults:
 
-- default factions
-- suggested start date
+- _default factions_ - Player = "US Navy 1985" vs Enemy = "Syria 1982"
+- _recommended start date_ - in this case it's May 12th 1986
 
 For better illustration, the corresponding files will be shown as well
 - [Campaign configuration](#Campaign-configuration)
