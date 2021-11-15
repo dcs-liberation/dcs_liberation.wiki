@@ -13,10 +13,13 @@ As shown on the screenshot, the campaign auther set a few defaults:
 - suggested start date
 
 For better illustration, the corresponding files will be shown as well
+- [Campaign configuration](#Campaign-configuration)
+- [Faction configuration](#Faction-configuration)
+- [Squadron example](#Squadron-example)
 
 _Pro tip: for more information on the format, go to [custom campaings](Custom-campaigns)_
 
-
+#
 As shown in the campaign example below, the author designed it around a specific map/region/timeline and factions, to create the desired scenario.
 
 Players have full freedom, changing those, but will have to handle the consequences of their choices.
