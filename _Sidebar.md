@@ -3,10 +3,11 @@
 [Getting Started](Getting-started)
 
 1. [DCS Liberation UI](Tutorial-UI)
-2. [Turn Zero](https://github.com/dcs-liberation/dcs_liberation/wiki/Turn-Zero)
-3. [First operation](https://github.com/dcs-liberation/dcs_liberation/wiki/First-operation)
-4. [Setting up a custom Strike mission](https://github.com/dcs-liberation/dcs_liberation/wiki/Setting-up-a-custom-Strike-mission)
-5. [Campaign "Battle of Abu Dhabi" Play Through Tutorial](https://github.com/dcs-liberation/dcs_liberation/wiki/Campaign-Battle-of-Abu-Dhabi-Play-Through)
+2. [Air Wing Configuration](Air-Wing-Configuration)
+3. [Turn Zero](Turn-Zero)
+4. [First operation](First-operation)
+5. [Setting up a custom Strike mission](Setting-up-a-custom-Strike-mission)
+6. [Campaign "Battle of Abu Dhabi" Play Through Tutorial](Campaign-Battle-of-Abu-Dhabi-Play-Through)
 
 ## Manual
 
@@ -61,4 +62,3 @@
 ## Misc
 
 [Code of Conduct](Code-of-Conduct)
-
