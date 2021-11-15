@@ -75,7 +75,7 @@ the BARCAP slots already have preferred aircraft defined, either via:
 - the aircraft name itself, or
 - the squadron name, implicitly matching the aircraft
 
-VF-101 and VF-101 are both F-14B squadron, so the planer already got enoguth input to make a choice --> F-14B
+VF-101 and VF-101 are both F-14B squadron, so the planner already has enough input to make a choice --> F-14B
 
 See [Squadron example](#Squadron-example)
 
