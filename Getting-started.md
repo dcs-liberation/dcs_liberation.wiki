@@ -117,7 +117,7 @@ The list of available squadrons is affected by the following factors:
 * Chosen faction
 * Available squadrons (custom & auto generated)
 
-See [squadrons](Squadrons-and-pilots) for more detailed information on pilots & squadrons
+See [Air wing configuration](Air-Wing-Configuration) for more details.
 
 #
 
