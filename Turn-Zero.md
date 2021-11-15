@@ -42,6 +42,9 @@ Well - let's look at it step by step:
 
 First of all, let's look at the [campaign configuration](Turn-Zero#Campaign-configuration)
 
+![image](https://user-images.githubusercontent.com/67376231/141750048-6987efbc-c50f-4fd9-b3f6-d16c0c030ecd.png)
+
+
 The players owned control points, at the start of the campaign are:
 
 - the carrier group defined as **Naval-1**
