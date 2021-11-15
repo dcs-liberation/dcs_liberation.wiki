@@ -11,7 +11,9 @@ Select a campaign / theater
 
 As shown on the screenshot, the campaign author set a few defaults:
 
-- _default factions_ - Player = "US Navy 1985" vs Enemy = "Syria 1982"
+- _default factions_
+  - Player: [US Navy 1985](#US-Navy-1985)
+  - Enemy: [Syria 1982](#Syria-1982)
 - _recommended start date_ - in this case it's May 12th 1986
 
 For better illustration, the corresponding files will be shown as well
@@ -212,7 +214,7 @@ AH-1W SuperCobra
 #
 ## Faction configuration
 
-US Navy 1985
+### US Navy 1985
 ```
 {
   "country": "USA",
@@ -310,7 +312,7 @@ US Navy 1985
 }
 ```
 
-Syria 1982
+### Syria 1982
 
 ```
 {
