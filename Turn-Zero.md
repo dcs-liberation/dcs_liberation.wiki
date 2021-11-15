@@ -49,7 +49,7 @@ The players owned control points, at the start of the campaign are:
 - the FOB **Bozdogan**
 - the FOB **Latchi**
 
-Every of those control points consists of _squadron slots_ that need to be filled by the best suited airframe for that task.
+Every of those control points consists of mission profiles aka _squadron slots_ that need to be filled by the best suited airframe for that task.
 
 So at **Naval-1** we would like to cover the following mission types:
 
