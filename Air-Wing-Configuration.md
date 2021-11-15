@@ -1,5 +1,7 @@
 Now that we have a good basic understanding of what DCS Liberation is, thanks to the [Getting started guide](Getting-started) and we covered the basic [UI elements](Tutorial-UI), let's start a campaign.
 
+An important, if not the most important aspect of a campaign, is the _air wing configuration_
+
 For the example of this tutorial, a custom campaign has been picked by the author to illustrate the different building blocks and how they depend on each other.
 
 
@@ -16,8 +18,6 @@ For better illustration, the corresponding files will be shown as well
 - [Campaign configuration](#Campaign-configuration)
 - [Faction configuration](#Faction-configuration)
 - [Squadron example](#Squadron-example)
-
-_Pro tip: for more information on the format, go to [custom campaigns](Custom-campaigns)_
 
 #
 As shown in the campaign example below, the author designed it around a specific map/region/timeline and factions, to create the desired scenario.
@@ -667,3 +667,9 @@ squadrons:
       aircraft:
         - Mi-8MTV2 Hip
 ```
+
+
+_Pro tip: for more information on the structure and format of the shown examples, go to:_
+- [custom campaigns](Custom-campaigns)
+- [custom factions](Custom-Factions)
+- [custom squadrons & pilots](Squadrons-and-pilots)
