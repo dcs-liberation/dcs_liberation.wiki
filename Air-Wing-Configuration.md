@@ -78,9 +78,9 @@ the BARCAP slots already have preferred aircraft defined, either via:
 - the aircraft name itself, or
 - the squadron name, implicitly matching the aircraft
 
-VF-101 and VF-102 are both F-14B squadron, so the planer already got enough input to make a choice --> F-14B
+[VF-101](#VF-101) and [VF-102](#VF-102) are both F-14B squadron, so the planer already got enough input to make a choice -> F-14B
 
-See [Squadron example](#Squadron-example)
+See [squadron example](#Squadron-example) for more details.
 
 That rules out the F14-A and since the F-4E Phantom II is not CVN compatible, it's out as well.
 
@@ -391,6 +391,7 @@ Syria 1982
 
 #
 ## Squadron example
+### VF-101
 ```
 ---
 name: VF-101
@@ -413,7 +414,29 @@ mission_types:
   - Fighter sweep
   - TARCAP
 ```
-
+### VF-102
+```
+---
+name: VF-102
+nickname: Diamond Backs
+country: USA
+role: Strike Fighter
+aircraft: F-14B Tomcat
+livery: VF-102 Diamondbacks 102 (2000)
+mission_types:
+  - BAI
+  - BARCAP
+  - CAS
+  - DEAD
+  - Escort
+  - Intercept
+  - OCA/Aircraft
+  - OCA/Runway
+  - SEAD
+  - Strike
+  - Fighter sweep
+  - TARCAP
+```
 
 #
 ## Campaign configuration
