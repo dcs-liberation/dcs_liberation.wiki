@@ -142,4 +142,4 @@ This can be used for creating Marine Hornet squadrons as in the example above.
 
 ### Generated squadrons
 
-Squadrons will be generated if the campaign includes aircraft that do not have predefined squadrons available.
+If the campaign includes an aircraft type that does not have predefined squadrons available, a squadron with a randomised name will be generated for it.
