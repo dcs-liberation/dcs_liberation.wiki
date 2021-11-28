@@ -11,6 +11,7 @@ Nevada | Irregular Warfare Exercise | 5.0 | Nosaj stole this from Doc | USMC COI
 Caucasus | The Tblisi Gap | 5.0 | Sith1144 | Helicopter focused campaign about breaking through the 'Tblisi gap' between the mountains, pushing from Tblisi to Senaki. Made for 1980s cold war gone hot with the hind and hip; but also comes with baked in support for blufor, both cold war and modern. | [The Tblisi Gap](https://github.com/dcs-liberation/dcs_liberation/files/7605260/Tblisi.Gap.zip)
 Syria | Task Force Thunder | 5.0 | Sith1144 | US Invasion of Syria from Iraq and the Mediterranean. Based on Combat Mission: Shock Force. | [Task Force Thunder](https://github.com/dcs-liberation/dcs_liberation/files/7605273/Task.Force.Thunder.zip)
 Caucasus | Operation Lighthouse | 5.0 | Sith1144 | Large Caucasus campaign attacking it from the northwest. the autopurchaser logic is flawed and will presently not buy as many planes as it could, especially at the airfields in the starting area. | [Operation Lighthouse](https://github.com/dcs-liberation/dcs_liberation/files/7605278/Operation.Lighthouse.zip)
+Syria | Cyprus East | 5.0 | Bat1 | Syrian forces supported by Russian Federation have taken eastern Cyprus and a US and Uk force retain land to the west. Re-enforce Cyprus. Suits both fast jet and helicopter Ops. | [Cyprus East](https://github.com/dcs-liberation/dcs_liberation/files/7613716/CyprusEast.zip)
 
 
 
