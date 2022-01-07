@@ -24,6 +24,11 @@ This file will be modified whenever DCS Liberation is opened and the original wi
 **You must always launch DCS Liberation before you launch DCS.**
 
 If you don't, DCS will load the file before it is changed and DCS Liberation will not be able to retrieve mission progress.
+
+Experienced users can also disable the automatic modification of the `MissionScripting.lua`. This can be achieved by leaving the `DCS Installation Directory` preference empty.
+
+**Warning**: You have to manually edit the `MissionScripting.lua`. Otherwise DCS Liberation can not work properly. This is only recommended for expert users. A description on how to manually edit the file can be found in the [Dedicated-Server-Guide](https://github.com/dcs-liberation/dcs_liberation/wiki/Dedicated-Server-Guide#modding-missionscriptinglua).
+
 #
 # Start your first campaign 
 
