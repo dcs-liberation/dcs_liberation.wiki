@@ -70,7 +70,7 @@ class A_4E_C(PlaneType):
     ...
 ```
 
-If this is a vehicle, add it to vehicle_map instead.
+Make sure your mod is imported in `pydcs_extensions/__init__.py`.
 
 ## Step 2 : Campaign start setup
 
