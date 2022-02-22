@@ -75,7 +75,7 @@ Ground units use the same format, but are located in `resources/units/ground_uni
 
 **New in DCS Liberation 6.0**
 
-TODO Describe the new preset groups which are located in `resources/groups` and replace the previous Generators. They will be used by adding the name from the preset group in the list `preset_groups`
+With Liberation 6.0 the ground objects were reworked and the generators were migrated to a layout system. Therefore it is not necassary to define generators in the faction file. Instead you can now define so called Preset Groups in the Faction file. All available preset groups are located in `resources/groups`. They can be added to the faction by adding the name from the preset group in the list `preset_groups`. All units from the preset group will then be available to the faction. A more detailed description of the preset groups and the new layout system can be found in the corresponding wiki page.
 
 ```yaml
 name: Patriot # This name will be placed in the faction json
