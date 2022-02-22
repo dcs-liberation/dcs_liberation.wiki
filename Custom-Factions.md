@@ -56,6 +56,8 @@ It is recommended, that your faction has access to all unit types, e.g. at least
 
 **New in DCS Liberation 4.0**
 
+_Since DCS Liberation 6.0 this also includes naval units_
+
 Ground, naval and air units are now named by the name of the unit in Liberation rather than the name in DCS. This was done so DCS updates no longer break custom factions. Previously, if ED improved the name of a unit in DCS it would require an update to custom factions. Instead the faction files now use the Liberation names so we can prevent breakages from occurring.
 
 The names used are taken from the `variants` section of the unit info files in the `resources/units` directory. For example, `units/aircraft/FA-18C_hornet.yaml` contains the following:
