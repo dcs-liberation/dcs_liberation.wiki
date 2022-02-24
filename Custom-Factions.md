@@ -18,6 +18,9 @@ If there is an error with the file it will not appear, please check the content 
 
 # File format
 
+**The file format changed with DCS Liberation 6.0**\
+For Version 5.1.X you can find the documentation here [Custom Factions](https://github.com/dcs-liberation/dcs_liberation/wiki/Custom-Factions/591260356de497450fce073bb5baf20c035a768e)
+
 This json file should contain a json object, with the following parameters :
 
 * **country** : The country to be used in DCS. Careful, if it is not a valid country name in DCS, the mission generation will not work.
