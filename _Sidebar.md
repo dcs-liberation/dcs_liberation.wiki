@@ -59,7 +59,11 @@
 
 [Campaign maintenance](Campaign-maintenance)
 
+### Core development guides
+
 [Developer's Guide](Developer's-Guide)
+
+[[Adding a new aircraft module|New-aircraft-module-checklist]]
 
 [Release process](Release-process)
 
