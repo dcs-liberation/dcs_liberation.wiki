@@ -44,7 +44,7 @@ To add a new template a new yaml has to be created as every yaml can only define
 The most important part is to use a new Group for every different Unit Type. It is not possible to mix Unit Types in one group within a template. For example it is not possible to have a logistic truck and a AAA in the same group. The miz file will only be used to get the exact position and orientation of the units, therefore it is irrelevant which type of unit will be used. The unit type will be later defined inside the yaml file.
 For the next step all Group names have to be added to the yaml file. Take care to that these names match exactly! Assign the unit_types or unit_classes properties to math the needs.
 
-**Important**: Whenever changes were made to layouts they have to be re-imported into Liberation. See below.
+**Important**: Whenever changes were made to layouts they have to be re-imported into Liberation. See [Import Layouts](#import-layouts-into-liberation).
 
 
 ### The Layout miz
