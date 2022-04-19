@@ -1,5 +1,5 @@
 **For DCS Liberation 5.0 the campaign version is 9.1.**\
-**For DCS Liberation 6.0 the campaign version is 10.1.**
+**For DCS Liberation 6.0 the campaign version is 10.2.**
 
 Campaigns in DCS Liberation can be modified using the mission editor. Each campaign is defined by a JSON file to provide metadata, and a DCS mission file (`.miz` file) to set up the theater.
 
@@ -78,14 +78,14 @@ When choosing preferred aircraft, although the property is optional, it is best 
 A best practice to follow is to set up one base per side as a transit hub. This is preferably a large airfield near the rear of the conflict (not easily captured or destroyed), that has the ability to produce ground units (has a factory), has a cargo aircraft squadron, and optionally has a port. Depending on the location of this base it may also be a good home for AEW&C and refueling squadrons (and a BARCAP squadron to defend those other squadrons).
 
 ### IADS configuration
-_Will be available in DCS Liberation 6.0_\
+_Will be available in DCS Liberation 6.0 with Campaign Version 10.2_\
 Liberation can automatically generate the IADS network for you but if you want to have more control about the network and which assets are connected with each other it is possible to define the whole IADS network in the campaign.yaml. The iads configuration will only be used when the campaign supports the advanced iads (set `advanced_iads` to true) and the checkbox to use the Advanced mode is checked during campaign generation.
 
 To define the iads network in the campaign.yaml one has to add all connections to the `iads_config` property. Every primary node (SAM, EWR, Command Center, Naval Unit) which should participate to the network has to be added to the list with the exact Group Name used in the campaign.miz. AWACs should not be added to this list!. Every primary node can have 0..N connections (Comms, Power Source, Point Defense) which have to be added as a list to the primary node with the exact group name used in the campaign.miz. If no connections are added to a primary node it will participate to the IADS Network without requiring Comms or Power (equal to the functionality of the Basic mode).
 
 Example of the IADS Configuration used in the Golan Heights campaign:
 ```yaml
-version: "10.1" # Campaign Version 10.1 allows the advanced iads network config
+version: "10.2" # Campaign Version 10.2 allows the advanced iads network config
 advanced_iads: true # Campaign has connection_nodes / power_sources / command_centers
 iads_config:
   - Aircraft Carrier # A naval group participating to the IADS network without any connections
