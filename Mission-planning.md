@@ -36,6 +36,19 @@ A split point is added after the egress point. This is where flights will split 
 
 Below is a list of all the currently available task types for flights. More will be added in future updates. Subscribe to [Issue 277](https://github.com/dcs-liberation/dcs_liberation/issues/277) for updates.
 
+### Air Assault
+An Air Assault mission mission is a helo mission which can be planned against enemy control points to extract troops and capture the point. The flights will fly to the pickup point to load troops and continue to the drop off location where they will extract the units. The units will then head to the center of the Zone created by the Assault Waypoint. It is important that the drop off waypoint is within the boundary of this assault waypoint zone. Otherwise the troops will not head to the target zone. When this mission is tasked from a carrier then there will be no pick up needed as the troops can be loaded directly from the deck of the carrier.
+
+This mission type is only available when the CTLD plugin is enabled as it is required for the troop loading and extracting.\
+_This mission will be introduced with Liberation 6.0.0_
+
+### Airlift (Transport)
+An Airlift is a transport mission for a unit transfer and can be created from the Unit transfer dialog. It will also be automatically created for transfers if there is no other transport route (convoy, ship) available. To enforce an airlift the user has to choose Airlift as the requested transport type within the unit transfer dialog.
+
+When the CTLD plugin is enabled liberation will automatically create the necessary pickup and drop off zones as well as a special logisitc unit which allows to spawn crates which can then be sling loaded. It is important to check the actual position of the Pickup and Drop off Waypoint as the CTLD zones will be placed at these locations. The actual result of this mission will not have any effect on the transfer within liberation.
+
+_The option to enforce an airlift from the Unit Transfer dialog will be introduced with Liberation 6.0.0_
+
 ### Anti-ship
 
 An anti-ship mission can be planned against enemy ships. The flight will rendezvous with the rest of its package and proceed to its ingress point, where it will fire its weapons at the enemy naval group. AI flights targeting a group of ships may split their weapons across multiple ships. After firing, the flight will RTB.
