@@ -1,6 +1,6 @@
 # Transferring Air Units
 
-Squadrons can be transferred through the Air Wing pane by double-clicking on a squadron.
+Squadrons can be transferred through the Air Wing pane by double-clicking on a squadron. For those used to the old method (4.x and prior) of transferring individual flights piecemeal by diverting them, this is no longer available now that persistent squadrons have been implemented. You will have to transfer the squadron itself, not individual aircraft.
 
 ![](https://i.imgur.com/a4KU76h.jpg)
 
