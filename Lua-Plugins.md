@@ -39,6 +39,18 @@ Here's a quick rundown of the file's components :
 The *base* plugin contains the scripts that are going to be injected in every dcs-liberation missions.
 It is mandatory.
 
+### CTLD plugin
+Complete Troops and Logistics Deployment for DCS World written by ciribob (https://github.com/ciribob/DCS-CTLD)
+
+The CTLD plugin allows special options to pickup and deploy troops as well as spawn and sling load cargo crates. The CTLD plugin also provides the JTAC Autolase function which allows a JTAC Drone to be used to lase enemy targets at the front line.
+
+Special options in the LUA Options dialog allow to customize this plugin to the personal needs. This plugin is tailored to the special needs of DCS Liberation using a lua script. It is possible to disable the liberation specific adoptions which allows all default functionialities of the CTLD plugin like spawning any type of crate or adding custom units or zones within the Mission Editor which will be used by CTLD. Please read the [GitHub Documentation](https://github.com/ciribob/DCS-CTLD) of CTLD if you want to use these special options.
+
+_This plugin will be introduced with Liberation 6.0.0_
+
+### Skynet plugin
+An IADS (Integrated Air Defence System) script for DCS (Digital Combat Simulator) written by walder (https://github.com/walder/Skynet-IADS)
+
 ### The *JTACAutolase* plugin
 
 This plugin replaces the vanilla JTAC functionality in dcs-liberation.
