@@ -1,8 +1,6 @@
 # Transferring Air Units
 
-Air units (in Liberation 4.x) can only be transferred by assigning them to a mission and setting their arrival airbase to their new location. Units will relocate to their arrival airbase for the next turn regardless of where they land.
-
-In Liberation 5.0, squadrons can be transferred through the Air Wing pane by double-clicking on a squadron.
+squadrons can be transferred through the Air Wing pane by double-clicking on a squadron.
 
 ![](https://i.imgur.com/a4KU76h.jpg)
 
