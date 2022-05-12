@@ -45,7 +45,7 @@
 
 [Custom factions](Custom-Factions)
 
-[Layouts](Layouts)
+[Layouts](Layouts-(WIP))
 
 [Lua Plugins](Lua-Plugins)
 
