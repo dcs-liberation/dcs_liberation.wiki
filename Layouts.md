@@ -2,6 +2,9 @@
 
 **New with DCS Liberation 6.0**
 
+**Note: The documentation of the layout system is still WIP and not complete as the development of this feature involves a major refactoring of the base code. Therefore this documentation is currently used for development purpose primarly. The documentation will be updated soon. Any help in updating this wiki page is appreciated!**
+
+
 The Layout System is a new way of defining how ground objects like SAM Sites or other Vehicle / Ship Groups will be generated (which type of units, how many units, alignment and orientation). It is a complete rework of the previous generator-based logic which was written in python code. The new system allows to define layouts with easy to write yaml code and the use of the DCS Mission Editor for easier placement of the units. The layout system also introduced a new logical grouping of Units and layouts for them, the Armed Forces, which will allow major improvements to the Ground Warfare in upcoming features.
 
 **Armed Forces**\
