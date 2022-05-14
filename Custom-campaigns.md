@@ -318,6 +318,9 @@ To define a shipping lane, place a CJTF Blue Bulker Handy Wind. Shipping lanes s
 
 Objective locations are automatically associated with their closest control point.
 
+**New in DCS Liberation 6.0:** The heading of the unit placed as spawn location will be maintained in the generated mission if the heading is not 0. In case the heading is 0 then Liberation will calculate the final heading during campaign generation so that the group will head directly to the center of the conflict. This new feature allows the campaign designer to fine tune the orientation of all the objectives to the campaign needs.
+This automatic calculation will only be used for Anti Air, Missile, Coastal and Vehicle Groups. In previous versions of Liberation the orientation of these objects was always random.
+
 #### Strike targets
 
 Strike targets are buildings that generate income for the owning coalition. These come in a variety of types depending on the faction:
@@ -477,6 +480,9 @@ Documentation about each setting can be found at the Skynet GitHub page which is
 SAM locations are split into four types: long range, medium range, short range, and AAA. Each type of position will prefer to be filled by its exact type, but if the faction has no air defenses of that type available the generator will continue to downgrade the site until it finds a match. For example, a medium range SAM may be used in place of a long range SAM. _Upgrades_ are not allowed.
 
 Note that the exact type of SAM or EWR that will be placed depends on the faction definition (SAM/EWR generators). However, when designing a campaign with specific factions in mind (such as Syria defending on the Syria map), this allows the designer to see the coverage of the SAMs used by the intended faction. This way the designer can be sure that sufficient coverage will be present in the campaign when a faction using a specific type of SAM is used.
+
+_New with DCS Liberation 6.0:_\
+The heading set for the unit placed in the mission will be maintained in the generated mission if the heading is not 0. If the heading is 0 then Liberation will calculate the heading during campaign generation so that the group will head directly to the center of the conflict. This allows the campaign designer to fine tune the orientation of the SAM System or EWR to the campaign needs.
 
 
 #### Early Warning Radars
