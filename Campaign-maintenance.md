@@ -14,6 +14,7 @@ Caucasus | Northern Russia | @RoleplayingPleb
 Caucasus | Operation Vectron's Claw | @Starfire13
 Caucasus | From Mozdok to Maykop | @Khopa
 Caucasus | Up the Coast | @holyorangejuice
+Falklands | Operation Grabthar's Hammer | @Starfire13
 Normandy | From Caen to Evreux | @MetalStormGhost
 NTTR | Exercise Vegas Nerve | @Starfire13
 NTTR | Nevada Limited Air   | @docofmur
