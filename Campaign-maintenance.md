@@ -13,7 +13,7 @@ Caucasus | Multi-Part Russia | @docofmur
 Caucasus | Northern Russia | @RoleplayingPleb
 Caucasus | Operation Vectron's Claw | @Starfire13
 Caucasus | From Mozdok to Maykop | @Khopa
-Caucasus | Up the Coast | @HolyOrangeJuice
+Caucasus | Up the Coast | @holyorangejuice
 Normandy | From Caen to Evreux | @MetalStormGhost
 NTTR | Exercise Vegas Nerve | @Starfire13
 NTTR | Nevada Limited Air   | @docofmur
