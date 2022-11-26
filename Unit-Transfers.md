@@ -1,6 +1,6 @@
 # Transferring Air Units
 
-Squadrons can be transferred through the Air Wing pane by double-clicking on a squadron. For those used to the old method (4.x and prior) of transferring individual flights piecemeal by diverting them, this is no longer available now that persistent squadrons have been implemented. You will have to transfer the squadron itself, not individual aircraft.
+Squadrons can be transferred through the Air Wing pane by double-clicking on a squadron. You will have to transfer the squadron itself, not individual aircraft.
 
 ![](https://i.imgur.com/a4KU76h.jpg)
 
@@ -56,6 +56,6 @@ Ground units can be moved between bases by opening a base's menu and clicking th
 
 Note that manual creation of transfers is only needed when redeploying existing units. Transfer orders for purchased units will automatically be created to move them from the factory to their destination.
 
-Further work that's planned for 3.0:
+Further work that's planned:
 * Redeployment of reserves from non-front line bases: https://github.com/dcs-liberation/dcs_liberation/issues/823
 * Transfer via rail for alternate ground transportation networks: https://github.com/dcs-liberation/dcs_liberation/issues/826
