@@ -7,28 +7,19 @@ These campaigns have owners that will to keep them up to date for each release o
 Map | Name | Owner (GitHub user name)
 --- | --- | ---
 Caucasus | Black Sea | @DanAlbert
-Caucasus | Full | @docofmur
-Caucasus | Multi-Part Georgia | @docofmur
-Caucasus | Multi-Part Russia | @docofmur
 Caucasus | Northern Russia | @RoleplayingPleb
 Caucasus | Operation Vectron's Claw | @Starfire13
-Caucasus | From Mozdok to Maykop | @Khopa
 Caucasus | Up the Coast | @holyorangejuice
 Falklands | Operation Grabthar's Hammer | @Starfire13
 Normandy | From Caen to Evreux | @MetalStormGhost
 NTTR | Exercise Vegas Nerve | @Starfire13
-NTTR | Nevada Limited Air   | @docofmur
 Persian Gulf | Battle of Abu Dhabi | @DanAlbert
-Persian Gulf | Battle for the UAE | @Mustang-25
-Persian Gulf | Road to Dubai | @docofmur
 Syria | Battle for Golan Heights | @Khopa
 Syria | Full Map | @RoleplayingPleb
 Syria | Operation Allied Sword | @sgtfuzzle17
 Syria | Operation Black Ball | @sgtfuzzle17
-Syria | Operation Mole Cricket 2010 | @Mustang-25
 Syria | Operation Peace Spring | @Starfire13
 The Channel | Operation Dynamo | @Khopa
-
 
 ### Unsupported campaigns
 
@@ -38,12 +29,20 @@ Every other campaign has no owner. **When they break they will be removed from L
 
 These campaigns are broken and have no owner to fix them, so they have been removed. If you want to revive them, you can volunteer to maintain them.
 
-Map   |         Name             | Last included in
----   |         ---              | ---
-Syria | Humble Helper            | 4.1.1
-Syria | Inherent Resolve         | 3.0.0
-Syria | Operation Atilla         | 4.0.0
-Syria | Russian Intervention     | 4.0.0
+Map | Name | Last included in
+--- | --- | ---
+Caucasus | Full | 5.2.1
+Caucasus | Multi-Part Georgia | 5.2.1
+Caucasus | Multi-Part Russia | 5.2.1
+Caucasus | From Mozdok to Maykop | 5.2.1
+NTTR | Nevada Limited Air   | 4.1.1
+Persian Gulf | Road to Dubai | 4.1.1
+Persian Gulf | Battle for the UAE | 4.1.1
+Syria | Humble Helper | 4.1.1
+Syria | Inherent Resolve | 3.0.0
+Syria | Operation Atilla | 4.0.0
+Syria | Russian Intervention | 4.0.0
+Syria | Operation Mole Cricket 2010 | 4.1.1
 
 ## Becoming a campaign maintainer
 
