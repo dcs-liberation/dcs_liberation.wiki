@@ -1,4 +1,4 @@
-DCS Liberation 2.3 adds automatic procurement options for players. There are three aspects which can each be enabled individually:
+Auto-purchase options are available for players. There are three aspects which can each be enabled individually:
 
 * Runway repair
 * Front line reinforcement
