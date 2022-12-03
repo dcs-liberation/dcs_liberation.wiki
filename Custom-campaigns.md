@@ -375,7 +375,7 @@ To define a map object strike target, right click the building in the mission ed
 
 Create new _circular_ trigger zone through the Mission Editor's sidebar, and give it the color of blue  (`0 Red`, `0 Green`, `255 Blue`; there is a shortcut button that is blue in case you do not want to type the RGB numbers in manually). Place this trigger zone such that it encloses each of the centers of the objective's white trigger zones. This defines the objective area (named, targetable group of buildings), whereas the white zones define the individual buildings of the objective location. Each group zone must have a unique name.
 
-Create a property for the objective definition with the value field set to any of the entries listed in `game/db.py : REWARDS` (listed below for convenience, but may be out of date). **This must be the first property in the group zone.** This field defines the category (objective type) of the group, which impacts income generation per building.
+Create a property for the objective definition with the value field set to any of the entries listed in `game/config.py : REWARDS`. **This must be the first property in the group zone.** This field defines the category (objective type) of the group, which impacts income generation per building.
 
 * `power`
 * `ware`
