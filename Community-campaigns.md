@@ -17,7 +17,6 @@ Caucasus | Operation Lighthouse | 5.0 | Sith1144 | Large Caucasus campaign attac
 Syria | Cyprus East | 5.0 | Bat1 | Syrian forces supported by Russian Federation have taken eastern Cyprus and a US and Uk force retain land to the west. Re-enforce Cyprus. Suits both fast jet and helicopter Ops. | [Cyprus East](https://github.com/dcs-liberation/dcs_liberation/files/7613716/CyprusEast.zip)
 Syria | The Falcon went over the mountain | 5.0 | Sith1144 | "Limited scope" (I am bad at this) Syria campaign. Invade syria from incirlik, with a large wall of SAMs across the Taurus mountains and the Iskanderun bay. As the name suggests I made it for the F-16, but theres carriers and stuff too. | [The Falcon Went Over The Mountain](https://github.com/dcs-liberation/dcs_liberation/files/7676503/TheFalconWentOverTheMountain.zip) 
 Persian Gulf | The Valley of Rotary | 5.0 | Sith1144 | Helicopter counterinsurgency ops in Southern Iran. | [The Valley Of Rotary](https://github.com/dcs-liberation/dcs_liberation/files/7676516/TheValleyOfRotary.zip)
-Caucasus (Landmap) | Forested region landmap | 5.1 | Ghosti | Alternate landmap for campaigns set in the forested regions of Caucasus. There are corridors for ground forces from Apsheronsk to Tuapse and from Maykop to Sochi. | [caulandmap.zip](https://github.com/dcs-liberation/dcs_liberation/files/8078820/caulandmap.zip)
 
 You can (with some effort) use GitHub for file uploads:
 
