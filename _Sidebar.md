@@ -23,6 +23,8 @@
 
 [Auto purchase options](Auto-purchase-options)
 
+[Fast forward](Fast forward)
+
 [Unit Transfers](Unit-Transfers)
 
 [Squadrons and pilots](Squadrons-and-pilots)
