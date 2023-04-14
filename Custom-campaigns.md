@@ -519,7 +519,7 @@ Currently the only two long range SAM systems are the Patriot and the SA-10 (S-3
 
 To define a long range SAM location, place a CJTF Red unit of any of the following types:
 
-* SAM Patriot LN M901
+* SAM Patriot LN
 * SAM SA-10 S-300PS LN 5P85C
 * SAM SA-10 S-300PS LN 5P85D
 
