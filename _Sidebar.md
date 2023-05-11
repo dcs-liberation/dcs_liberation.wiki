@@ -47,7 +47,7 @@
 
 [Custom factions](Custom-Factions)
 
-[Layouts (WIP)](Layouts-(WIP))
+[Layouts (WIP)](https://dcs-liberation.readthedocs.io/en/latest/modding/layouts.html)
 
 [Lua Plugins](Lua-Plugins)
 
