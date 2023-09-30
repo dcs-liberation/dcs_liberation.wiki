@@ -11,13 +11,17 @@ Caucasus | Northern Russia | @RoleplayingPleb
 Caucasus | Operation Vectron's Claw | @Starfire13
 Caucasus | Up the Coast | @holyorangejuice
 Falklands | Operation Grabthar's Hammer | @Starfire13
+Falklands | Gran Polvorin | @tmz42
+Marianas | Pacific Repartee | @tmz42
 Normandy | From Caen to Evreux | @MetalStormGhost
 NTTR | Exercise Vegas Nerve | @Starfire13
 Persian Gulf | Battle of Abu Dhabi | @DanAlbert
+Persian Gulf | Scenic Route | @tmz42
+Persian Gulf | Scenic Route | @tmz42
 Syria | Battle for Golan Heights | @Khopa
 Syria | Full Map | @RoleplayingPleb
-Syria | Operation Allied Sword | @sgtfuzzle17
-Syria | Operation Black Ball | @sgtfuzzle17
+Syria | Operation Allied Sword | @tmz42
+Syria | Operation Black Ball | @tmz42
 Syria | Operation Peace Spring | @Starfire13
 The Channel | Operation Dynamo | @Khopa
 
