@@ -17,7 +17,7 @@ Normandy | From Caen to Evreux | @MetalStormGhost
 NTTR | Exercise Vegas Nerve | @Starfire13
 Persian Gulf | Battle of Abu Dhabi | @DanAlbert
 Persian Gulf | Scenic Route | @tmz42
-Persian Gulf | Scenic Route | @tmz42
+Persian Gulf | Scenic Route 2 - Dust to Dust | @tmz42
 Syria | Battle for Golan Heights | @Khopa
 Syria | Full Map | @RoleplayingPleb
 Syria | Operation Allied Sword | @tmz42
