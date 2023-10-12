@@ -23,6 +23,7 @@ Syria | Full Map | @RoleplayingPleb
 Syria | Operation Allied Sword | @tmz42
 Syria | Operation Black Ball | @tmz42
 Syria | Operation Peace Spring | @Starfire13
+Syria | Tripoint Hostility | @tmz42
 The Channel | Operation Dynamo | @Khopa
 
 ### Unsupported campaigns
