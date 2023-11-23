@@ -73,7 +73,7 @@ This will be stated in the DCS log file (accessible in `<saved games>\dcs\logs\d
 2020-10-20 20:44:52.652 INFO    SCRIPTING: DCSLiberation|87: DCS Liberation state will be written as json to [[D:\dev\_VEAF\dcs_liberation\state.json]]
 ```
 
-You can (and should) set the `%LIBERATION_EXPORT_DIR%` environment variable on your server. Please note that you'll have to restart DCS, and maybe even your server, depending on your configuration, before it's taken into account.
+You can (and should) set the `%LIBERATION_EXPORT_DIR%` environment variable on your server. Please note that you'll have to restart DCS, and maybe even your server, depending on your configuration, before it's taken into account. Setting the environment variable is a standard Windows server feature and there are multiple guides online for this.
 
 ## Preparing the mission
 
