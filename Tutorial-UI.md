@@ -174,8 +174,6 @@ Damaged SAM sites will show a "health bar" underneath the icon.
 
 ![tut12_frontline](https://user-images.githubusercontent.com/67376231/141211061-ef8ce09f-c5ca-43ec-8499-d6418f400baa.png)
 
-In the example above, you can see the friendly FOB in dark blue, surrounded by SAM sites and static defences. A red line leading up to the front (orange bar), going further to the right, leading to the next enemy control point.
-
-The orange bar indicates a fronline. A campaign can have multiple frontlines, depending on the campaign setup.
+In the example above, you can see the friendly FOB in dark blue, surrounded by SAM sites and static defences. A red line leading up to the front (orange bar), going further to the right, leading to the next enemy control point. This red line is a representation of the supply route to the frontline. Note that the actual route taken by convoys has nothing to do with where the red line is placed. That is purely for aesthetics. The orange bar indicates a frontline. A campaign can have multiple frontlines, depending on the campaign setup.
 
 You can **right** click on a frontline to open the mission planning dialogue.
