@@ -23,19 +23,11 @@ Culling exclusion zones can be displayed on the map using the "Display Culling Z
 
 The starting budget and income multiplier not only affects the difficulty of your campaign but it can have a dramatic impact on performance in your campaign. If you are finding that the default values are causing too much of a burden on your campaign, try adjusting them down. If you already see a negative performance impact in your first turn flying a mission, try lowering the starting budget and re-generating the campaign.
 
-The starting budget and income multiplier is set during the initial campaign generation:
-
-![](https://imgur.com/alzVngc.jpg)
-
-During the campaign, you can still adjust both your and the enemy's income multiplier in the settings menu:
-
-![](https://imgur.com/GYMTsYU.jpg)
+The starting budget and income multiplier is set during the initial campaign generation. During the campaign, you can still adjust both your and the enemy's income multiplier in the settings menu.
 
 # Miscellaneous Performance Options
 
 In addition to unit culling and budget management, the mission generator page in the settings menu gives you a few more options.
-
-![](https://imgur.com/fgDgTfy.jpg)
 
 **Smoke visual effect on frontline:** can have a big framerate impact if you are looking directly at it. If you regularly perform CAS and notice a drop in framerates while you are over the frontlines, consider turning this option off.
 
