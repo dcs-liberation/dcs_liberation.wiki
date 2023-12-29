@@ -4,7 +4,7 @@ Given the wide amount of differences between systems, it will take some trial an
 
 # Distant Unit Culling
 
-Enabling "Culling of distant units" in the Mission Generator settings can improve performance by removing some distant units from the game.
+Enabling "Culling of distant units" in the Mission Generator settings can improve performance by removing some distant units from the game. Note that with the implementation of multi-threading in DCS, culling is no longer as necessary nor as impactful of a performance boost as it once was, as baseline performance has improved significantly. If you are having performance problems, the most effective way to improve performance is by reducing the number of air units (reduce number of squadrons and/or reduce number of aircraft in squadrons) rather than using culling.
 
 ![Picture of culling options](https://i.imgur.com/sDfpF5f.jpg)
 
