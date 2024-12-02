@@ -18,7 +18,7 @@ Flights will have their takeoff delayed long enough that all flights can arrive 
 * All other shore player flight start types will spawn immediately. Use delayed runway and air starts with caution, as there is no way to prevent the player from being spawned into the path of another flight.
 * Player flights from the boat will spawn immediately (https://github.com/dcs-liberation/dcs_liberation/issues/375).
 
-To prevent player flights from being delayed, use the "Never delay player flights" option in the campaign settings. **This does not alter your mission time. It only lets you sit in a cockpit while you wait.**
+To prevent player flights from being delayed, use the "Player flights ignore TOT and spawn immediately" option in the campaign settings. **This does not alter your mission time. It only lets you sit in a cockpit while you wait.**
 
 When planning a mission, if you do not care specifically when the package reaches the target but instead want to plan the mission to begin as soon as possible, use the "ASAP" button next to the TOT in the package UI.
 
