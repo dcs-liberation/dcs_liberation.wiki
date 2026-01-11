@@ -20,4 +20,7 @@ If your take-off time is later than first contact, FF stops before your take-off
 * `Resolving combat (WIP)`, where Liberation simulates combat and mission starts at your take-off time. Note that this system is not fully implemented yet and right now, is essentially a coin flip to determine if your in-combat aircraft survive or die. You will likely end up losing more aircraft than usual if you use this WIP feature.
 * `Skipping combat`, where no combat occurs and units ignore each other.
 
+# Turn-less Mode
+
+Turn-less mode allows the player the choice to jump into another mission without ending the turn. Any flight packages that are airborne at the end of the mission will be persisted to the next mission, based on the where their flight plan has the package at the time the first mission finished. Liberation will continue to generate new missions for Blue and Red and the player is able to edit the ATO.
 
