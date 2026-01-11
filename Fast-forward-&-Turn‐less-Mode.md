@@ -24,3 +24,7 @@ If your take-off time is later than first contact, FF stops before your take-off
 
 Turn-less mode allows the player the choice to jump into another mission without ending the turn. Any flight packages that are airborne at the end of the mission will be persisted to the next mission, based on the where their flight plan has the package at the time the first mission finished. Liberation will continue to generate new missions for Blue and Red and the player is able to edit the ATO.
 
+The `End Turn` button on the main screen will start a new turn. Unit purchases and economy updates require a new turn.
+
+To enable Turn-less mode, enable the checkbox in the `Mission Generator` section of the settings.
+
