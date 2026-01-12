@@ -23,7 +23,7 @@
 
 [Auto purchase options](Auto-purchase-options)
 
-[Fast forward](Fast-forward)
+[Fast forward & Turn-less mode](Fast-forward-&-Turn‐less-Mode)
 
 [Unit Transfers](Unit-Transfers)
 
