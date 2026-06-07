@@ -336,6 +336,10 @@ The begin and end waypoints of the path defining the front line route define the
 **Work in Progress**
 Exclusion zones are being updated to try and allow frontlines to follow or at least be in the general area of convoy routes. Frontlines need to follow the center of these Exclusion zone corridors. The frontline will shrink down to a small area, based on the size of the corridor and the frontline.  (# of units) The frontline might not render correctly if the line is to large, (# of units) limiting the ammo depots (explained below) on these frontlines will help limit this issue.
 
+### Exclusion zones
+
+Exclusion zones define areas where front line units cannot be placed e.g. in the middle of lakes. Each map may have default exclusion zones, but campaign creators can specify campaign-specific exclusion zones by drawing Free-form Polygons.
+
 ### Shipping lanes
 
 Shipping lanes define routes for transporting units between control points via cargo ships.
@@ -579,3 +583,4 @@ Comms | Either | Comms tower M | Building should fit
 Power | Either | GeneratorF | 350ft
 Command Center | Either | Command Center | Building should fit
 Supply route/front line | Blue | M-113 | N/A
+Campaign-specific exclusion zones | N/A | Free-form polygon | N/A
