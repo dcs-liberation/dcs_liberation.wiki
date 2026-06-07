@@ -583,4 +583,5 @@ Comms | Either | Comms tower M | Building should fit
 Power | Either | GeneratorF | 350ft
 Command Center | Either | Command Center | Building should fit
 Supply route/front line | Blue | M-113 | N/A
+Shipping route | Blue | Bulker Handy Wind | N/A
 Campaign-specific exclusion zones | N/A | Free-form polygon | N/A
