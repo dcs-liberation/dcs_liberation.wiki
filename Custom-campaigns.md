@@ -325,7 +325,9 @@ To specify that an airbase should be owned by the player when the campaign is in
 
 Supply routes are defined by placing a CJTF Blue M-113 at an airfield and defining a route to the connected control point. Front lines progress along supply routes, and supply routes also define road networks for ground unit transit.
 
-The supply route will follow the _waypoints_ of the vehicle group (not the path, so using on-road waypoints will not cause the front line to follow roads automatically), so waypoints should be placed at each location that the front line should turn to avoid terrain. The route beginning and end points will be used as the origin and destination endpoints for convoys, so each end point of the route should be placed on a road. The beginning and ending waypoints will associate with the nearest airfields when the campaign is generated.
+The supply route will follow the _waypoints_ of the vehicle group, so waypoints should be placed at each location that the front line should turn to avoid terrain. The route beginning and end points will be used as the origin and destination endpoints for convoys, so each end point of the route should be placed on a road. The beginning and ending waypoints will associate with the nearest airfields when the campaign is generated.
+
+If supply route waypoints are defined as "On Road" in the mission editor, front line units will use roads to drive from their start point (which will be away from roads) to their destination (which will also be away from roads). Otherwise, front line units will travel off road. Convoy units will always travel on roads.
 
 The begin and end waypoints of the path defining the front line route define the origin and destination for convoy routes. Endpoints of the route should be placed on or near roads so that convoys can get moving quickly. If far from a road, units will move from their location off-road to the road one at a time until they have all reached the road.
 
@@ -576,3 +578,4 @@ FOB | Either | Truck SKP-11 Mobile ATC | 100ft
 Comms | Either | Comms tower M | Building should fit
 Power | Either | GeneratorF | 350ft
 Command Center | Either | Command Center | Building should fit
+Supply route/front line | Blue | M-113 | N/A
