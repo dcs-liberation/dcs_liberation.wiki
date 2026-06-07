@@ -584,5 +584,6 @@ Power | Either | GeneratorF | 350ft
 Command Center | Either | Command Center | Building should fit
 Supply route/front line | Blue | M-113 | N/A
 Shipping lane | Blue | Bulker Handy Wind | N/A
-Carrier/LHA | Red for red side, Blue for blue side | CVN-74 | N/A
+Carrier | Red for red side, Blue for blue side | CVN-74 | N/A
+LHA | Red for red side, Blue for blue side | LHA-1 | N/A
 Campaign-specific exclusion zones | N/A | Free-form polygon | N/A
